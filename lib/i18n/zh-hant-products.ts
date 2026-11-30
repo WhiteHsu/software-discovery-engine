@@ -1,4 +1,10 @@
 export const zhHantProductText:Record<string,string> = {
+  "Personal Note Portability Scope": "個人筆記可攜性實測範圍",
+  "Editable text portability in a versioned Windows desktop sample. Attachments, links and folder structure are reported separately.": "以指定版本的 Windows 桌面應用程式測試可編輯文字的移轉。附件、連結及資料夾結構另行記錄。",
+  "Windows desktop 0.27.4. Signed-out per-page Markdown retained headings, task states and a table. Native text attachment was absent and relative links kept fixture paths. Batch export and native page links remain untested.": "Windows 桌面版 0.27.4。未登入時逐頁匯出的 Markdown 保留了標題、待辦勾選狀態及表格。匯出檔未包含在應用程式內加入的文字附件，相對連結仍沿用測試樣本的路徑。批次匯出及應用程式內建的頁面連結尚未測試。",
+  "Windows desktop 1.15.0. Opened the original Markdown sample as a vault. Both sample note links and the text file opened within Obsidian. Transfer to another app remains unverified.": "Windows 桌面版 1.15.0。將原始 Markdown 樣本作為 Obsidian 的筆記庫開啟後，樣本中的兩條筆記連結與文字檔都能在 Obsidian 內開啟。尚未驗證轉移到其他應用程式的結果。",
+  "Windows desktop 3.7.22. Markdown export opened in Obsidian 1.15.0. A native text attachment exported separately. One heading needed a blank line.": "Windows 桌面版 3.7.22。匯出的 Markdown 可在 Obsidian 1.15.0 開啟。在 Joplin 內加入的文字附件另存成獨立檔案。有一個標題需要補一行空白。",
+  "Windows desktop 3.202.11. Signed-out backup ZIP contained two matching editable text files. Referenced files and folders were absent. Native attachments remain untested.": "Windows 桌面版 3.202.11。未登入時建立的備份 ZIP 包含兩份與來源一致的可編輯文字檔。筆記所引用的檔案與資料夾未包含在備份中。應用程式內建的附件功能尚未測試。",
   "Software worth a closer look": "值得進一步了解的軟體",
   "Why it’s worth discovering": "值得探索的原因",
   "Start with the supported features below, then compare the limits with your workflow.": "先了解以下有來源支持的功能，再將限制與你的工作流程比較。",
