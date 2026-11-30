@@ -1,0 +1,41 @@
+name: Check deployed indexing
+
+on:
+  deployment_status:
+  workflow_dispatch:
+    inputs:
+      preview_url:
+        description: Optional Vercel preview URL. Leave empty to check production.
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  indexing:
+    if: github.event_name == 'workflow_dispatch' || (github.event.deployment_status.state == 'success' && github.event.deployment_status.creator.login == 'vercel[bot]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Verify deployed indexing directives
+        env:
+          EVENT: ${{ github.event_name }}
+          MANUAL_PREVIEW_URL: ${{ inputs.preview_url }}
+          ENVIRONMENT: ${{ github.event.deployment.environment }}
+          PRODUCTION: ${{ github.event.deployment.production_environment }}
+          DEPLOYMENT_URL: ${{ github.event.deployment_status.environment_url }}
+        run: |
+          if [[ "$EVENT" == workflow_dispatch ]]; then
+            node scripts/check-deployed-indexing.mjs "$MANUAL_PREVIEW_URL"
+          elif [[ "$PRODUCTION" == true || "${ENVIRONMENT,,}" == production ]]; then
+            node scripts/check-deployed-indexing.mjs
+          else
+            : "${DEPLOYMENT_URL:?Missing preview deployment URL}"
+            node scripts/check-deployed-indexing.mjs "$DEPLOYMENT_URL"
+          fi
