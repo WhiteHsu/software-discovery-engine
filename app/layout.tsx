@@ -8,7 +8,7 @@ import VercelWebAnalytics from "@/components/VercelWebAnalytics";
 import {vercelAnalyticsEnabled} from "@/lib/analytics/vercel-policy";
 import "./globals.css";
 import {headers} from "next/headers";
-import {chinesePath,pilotSlugs} from "@/lib/i18n/pilot";
+import {pilotSlugs} from "@/lib/i18n/pilot";
 import {getChineseEscape,availableChineseProducts,getChineseHiddenGems} from "@/lib/i18n/server";
 
 export async function generateMetadata():Promise<Metadata>{
@@ -31,7 +31,7 @@ export default async function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const h=await headers(),path=h.get("x-toolelse-path")??"/",isChinese=h.get("x-toolelse-language")==="zh-Hant"&&chinesePath(path);
+  const isChinese = (await headers()).get("x-toolelse-language") === "zh-Hant";
   const availableSlugs=(await Promise.all(pilotSlugs.map(async slug=>{try{return await getChineseEscape(slug)?slug:null;}catch{return null;}}))).filter((slug):slug is NonNullable<typeof slug>=>slug!==null);
   return (
     <html lang={isChinese?"zh-Hant":"en"}>

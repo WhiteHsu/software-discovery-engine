@@ -25,7 +25,7 @@ export async function migrationMetadata(locale: Locale): Promise<Metadata> {
 export function MigrationArticle({ locale }: { locale: Locale }) {
   const { title, intro, checklistTitle, checklist, passLabel, download, zipLead, zipLink, resultsTitle, headers, rows, details } = copy[locale];
   return (
-    <main lang={locale} className={styles.page}>
+    <div lang={locale} className={styles.page}>
       <article>
         <nav className={styles.languages} aria-label={locale === 'en' ? 'Languages' : '語言'}>
           <Link href={paths[locale === 'en' ? 'zh-Hant' : 'en']}>
@@ -76,6 +76,6 @@ export function MigrationArticle({ locale }: { locale: Locale }) {
           </Link>
         </p>
       </article>
-    </main>
+    </div>
   );
 }

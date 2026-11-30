@@ -26,7 +26,7 @@ export function Guide({ locale }: { locale: Locale }) {
   const guide = copy[locale];
   const other = locale === 'en' ? 'zh-Hant' : 'en';
   return (
-    <main lang={locale} className={styles.page}>
+    <div lang={locale} className={styles.page}>
       <article>
         <nav className={styles.languages} aria-label={locale === 'en' ? 'Languages' : '語言'}>
           <Link href={paths[other]} hrefLang={other}>{locale === 'en' ? '繁體中文' : 'English'}</Link>
@@ -69,6 +69,6 @@ export function Guide({ locale }: { locale: Locale }) {
           </Link>
         </p>
       </article>
-    </main>
+    </div>
   );
 }
