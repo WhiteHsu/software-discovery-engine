@@ -20,7 +20,7 @@ export function PortabilityPreview({ traditionalChinese = false, localPreview = 
     : '/preview/note-portability/zh-hant';
 
   return (
-    <main lang={traditionalChinese ? 'zh-Hant' : 'en'} style={{ maxWidth: '72rem', margin: '3rem auto', padding: '0 1.5rem' }}>
+    <div lang={traditionalChinese ? 'zh-Hant' : 'en'} style={{ maxWidth: '72rem', margin: '3rem auto', padding: '0 1.5rem' }}>
       {localPreview && <p>{traditionalChinese ? '本機編輯預覽' : 'Local editorial preview'}</p>}
       <Link href={languagePath} lang={traditionalChinese ? 'en' : 'zh-Hant'}>
         {traditionalChinese ? 'English' : '繁體中文'}
@@ -58,7 +58,7 @@ export function PortabilityPreview({ traditionalChinese = false, localPreview = 
           {traditionalChinese ? 'Notion 搬到 Obsidian 或 Joplin 的實測結果' : 'Notion to Obsidian or Joplin: tested migration results'}
         </Link>
       </p>
-    </main>
+    </div>
   );
 }
 

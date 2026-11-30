@@ -53,7 +53,7 @@ export function ExportGuide({ locale }: { locale: Locale }) {
   const prefix = locale === 'en' ? '' : zhHome;
 
   return (
-    <main lang={locale} className={styles.page}>
+    <div lang={locale} className={styles.page}>
       <article>
         <nav className={styles.languages} aria-label={locale === 'en' ? 'Languages' : '語言'}>
           <Link href={paths[other]} hrefLang={other} lang={other}>
@@ -79,6 +79,6 @@ export function ExportGuide({ locale }: { locale: Locale }) {
           <li><Link href={prefix + notionTroubleshootingPath}>{guide.troubleshooting}</Link></li>
         </ul>
       </article>
-    </main>
+    </div>
   );
 }
