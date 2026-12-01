@@ -14,6 +14,24 @@ test('product graph uses factual software identity, linked routes and matching b
  assert.deepEqual(graph[0].relatedLink,['https://example.test/escape/offline-notion-alternatives']);
  assert.equal(graph[2].itemListElement[1].item,'https://example.test/software/example');
 });
+test('software operating systems require a dated and sourced claim with only explicit system names', () => {
+ const platforms = {...claim('supported-platforms'), value: 'Windows, macOS, Linux, iOS, Android'};
+ const software = platformClaim => productData('https://example.test', {
+  ...p,
+  attributes: [...p.attributes, platformClaim],
+ })['@graph'][1];
+ assert.equal(software(platforms).operatingSystem, platforms.value);
+ for (const patch of [
+  {value: 'Windows, browser'},
+  {value: 'Windows and macOS on paid plans'},
+  {value: 'Windows,'},
+  {verificationStatus: 'likely'},
+  {lastVerifiedAt: null},
+  {sources: []},
+ ]) {
+  assert.equal(software({...platforms, ...patch}).operatingSystem, undefined);
+ }
+});
 test('route graph preserves qualified order and route review date; invalid dates are omitted',()=>{
  const route={slug:'offline-notion-alternatives',name:'Offline alternatives',description:'Scope',lastVerifiedAt:'2026-10-12T00:00:00Z'};
  const graph=routeData('https://example.test',route,[p,{...p,slug:'second'}])['@graph'];
