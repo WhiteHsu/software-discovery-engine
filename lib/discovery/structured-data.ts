@@ -11,11 +11,21 @@ export function breadcrumbData(origin:string,path:string,name:string){
   {'@type':'ListItem',position:2,name,item:origin+path},
  ]};
 }
+const operatingSystems = new Set(['Windows', 'macOS', 'Linux', 'iOS', 'iPadOS', 'Android', 'ChromeOS']);
+
 export function productData(origin:string,p:ProductPage){
  const path='/software/'+p.slug,url=origin+path;
+ const platforms = p.attributes.find(claim => claim.slug === 'supported-platforms');
+ const names = platforms?.verificationStatus === 'verified' && supported(platforms)
+  && isoDate(platforms.lastVerifiedAt) && typeof platforms.value === 'string'
+  ? platforms.value.split(',').map(name => name.trim())
+  : [];
+ const operatingSystem = names.length && names.every(name => operatingSystems.has(name))
+  ? names.join(', ')
+  : undefined;
  return {'@context':'https://schema.org','@graph':[
   {'@type':'WebPage','@id':url+'#page',url,name:p.name,description:p.description,mainEntity:{'@id':url+'#software'},breadcrumb:{'@id':url+'#breadcrumbs'},relatedLink:p.routes.map(r=>origin+'/escape/'+r.slug)},
-  {'@type':'SoftwareApplication','@id':url+'#software',name:p.name,description:p.description,url:safeUrl(p.websiteUrl),mainEntityOfPage:{'@id':url+'#page'}},
+  {'@type':'SoftwareApplication','@id':url+'#software',name:p.name,description:p.description,url:safeUrl(p.websiteUrl),...(operatingSystem ? { operatingSystem } : {}),mainEntityOfPage:{'@id':url+'#page'}},
   breadcrumbData(origin,path,p.name),
  ]};
 }
