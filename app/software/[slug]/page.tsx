@@ -1,3 +1,4 @@
+import { productSourceTitle } from '@/lib/discovery/product-source-title';
 import {productWorkflowCopy} from "@/lib/discovery/product-workflow-copy";
 import {getChineseProduct} from '@/lib/i18n/server';
 import {languageAlternates} from '@/lib/i18n/pilot';
@@ -42,7 +43,7 @@ function date(d:string|null) { return d && Number.isFinite(Date.parse(d)) ? new 
 function Evidence({claim}:{claim:Claim}) {
   const state=supported(claim)?claim.verificationStatus:"unknown";
   return <div className={styles.evidence}><span className={styles.badge}>{state}</span><span>{state==="unknown"?"Verification date unknown":<>Checked <time dateTime={isoDate(claim.lastVerifiedAt)??undefined}>{date(claim.lastVerifiedAt)}</time></>}</span>
-    {claim.sources.map((s,i)=>safeUrl(s.url)?<a key={i} href={safeUrl(s.url)!} target="_blank" rel="noopener noreferrer">{s.title} ↗</a>:null)}
+    {claim.sources.map((s,i)=>safeUrl(s.url)?<a key={i} href={safeUrl(s.url)!} target="_blank" rel="noopener noreferrer">{productSourceTitle(s, 'en')} ↗</a>:null)}
   </div>;
 }
 function Claims({items,empty,showDescriptions=true}:{items:Claim[];empty:string;showDescriptions?:boolean}) {
