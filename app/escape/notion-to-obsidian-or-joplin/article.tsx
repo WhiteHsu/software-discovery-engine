@@ -5,6 +5,7 @@ import { notionMigrationPath } from '@/lib/discovery/notion-migration-path';
 import { notionTroubleshootingPath } from '@/lib/discovery/notion-troubleshooting-path';
 import { notionExportFormatsPath } from '@/lib/discovery/notion-export-formats-path';
 import { requestSeo } from '@/lib/discovery/seo-server';
+import { jsonLd } from '@/lib/discovery/structured-data';
 import copy from './copy.json';
 
 type Locale = keyof typeof copy;
@@ -22,11 +23,25 @@ export async function migrationMetadata(locale: Locale): Promise<Metadata> {
   };
 }
 
-export function MigrationArticle({ locale }: { locale: Locale }) {
+export async function MigrationArticle({ locale }: { locale: Locale }) {
   const { title, intro, checklistTitle, checklist, passLabel, download, zipLead, zipLink, resultsTitle, headers, rows, details } = copy[locale];
+  const seo = await requestSeo();
+  const articleUrl = seo.origin + paths[locale];
+  const articleData = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    '@id': articleUrl + '#article',
+    mainEntityOfPage: articleUrl,
+    headline: title,
+    description: copy[locale].description,
+    inLanguage: locale,
+  };
   return (
     <div lang={locale} className={styles.page}>
       <article>
+        {seo.indexable && (
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(articleData) }} />
+        )}
         <nav className={styles.languages} aria-label={locale === 'en' ? 'Languages' : '語言'}>
           <Link href={paths[locale === 'en' ? 'zh-Hant' : 'en']}>
             {locale === 'en' ? '繁體中文' : 'English'}
