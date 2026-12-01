@@ -2,7 +2,7 @@
   "en": {
     "title": "Notion to Obsidian or Joplin: What carries over?",
     "description": "See what happened to note links, subpages, checklists, images, and TXT attachments when we moved a Notion sample to Obsidian and Joplin.",
-    "intro": "In our three-page Notion test, both Obsidian and Joplin kept the notes editable and their internal links working. The TXT attachment behaved differently. Obsidian’s Notion ZIP importer kept the file byte for byte, while Joplin’s Markdown directory importer opened its contents as a note. The table below shows how each route handled subpages, checklists, and images.",
+    "intro": "If you need to keep the original TXT file as an attachment, start by testing Obsidian’s Notion ZIP importer. It preserved the file byte for byte in our three-page Windows test. If you mainly need the text to stay readable, Joplin’s Markdown directory importer opened it as a note. Both tested routes kept the notes editable and their internal links working.",
     "headers": [
       "What we checked",
       "Obsidian · Notion → File import",
@@ -71,7 +71,7 @@
   "zh-Hant": {
     "title": "Notion 搬到 Obsidian 或 Joplin：連結、附件與子頁實測",
     "description": "實測 Notion 筆記搬到 Obsidian 或 Joplin 後，內部連結能否跳轉、子頁如何排列，以及圖片、勾選清單和 TXT 附件是否保留。",
-    "intro": "這次用三頁 Notion 筆記實測。搬到 Obsidian 或 Joplin 後，兩邊的筆記都能編輯，內部連結也能跳轉。差異在 TXT 附件：Obsidian 的 Notion ZIP 匯入保留了逐位元組相同的檔案，Joplin 的 Markdown 資料夾匯入則把文字存成可讀的筆記。下表也列出兩邊如何處理子頁、勾選清單與圖片。",
+    "intro": "需要把原始 TXT 檔保留為附件，可以先試 Obsidian 的 Notion ZIP 匯入。我們用三頁筆記在 Windows 實測，匯入後的 TXT 與原檔逐位元組相同。如果主要想保留可讀文字，Joplin 的 Markdown 資料夾匯入會將這次測試的 TXT 轉為筆記。兩種匯入方式都保留了可編輯的筆記與可跳轉的內部連結。",
     "headers": [
       "驗證項目",
       "Obsidian · Notion → File import",

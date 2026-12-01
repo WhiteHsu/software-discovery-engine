@@ -52,6 +52,21 @@ export async function MigrationArticle({ locale }: { locale: Locale }) {
         </nav>
         <h1>{title}</h1>
         <p>{intro}</p>
+        <h2>{resultsTitle}</h2>
+        <div className={styles.tableWrap}>
+          <table className={styles.table} aria-label={resultsTitle}>
+            <thead><tr>{headers.map(header => <th key={header} scope="col">{header}</th>)}</tr></thead>
+            <tbody>
+              {rows.map(([label, obsidian, joplin]) => (
+                <tr key={label}>
+                  <th scope="row">{label}</th>
+                  <td>{obsidian}</td>
+                  <td>{joplin}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
         <section>
           <h2>{checklistTitle}</h2>
           <ol>
@@ -69,21 +84,6 @@ export async function MigrationArticle({ locale }: { locale: Locale }) {
             <Link href={(locale === 'en' ? '' : '/zh-hant') + notionExportFormatsPath}>{zipLink}</Link>
           </p>
         </section>
-        <h2>{resultsTitle}</h2>
-        <div className={styles.tableWrap}>
-          <table className={styles.table} aria-label={resultsTitle}>
-            <thead><tr>{headers.map(header => <th key={header} scope="col">{header}</th>)}</tr></thead>
-            <tbody>
-              {rows.map(([label, obsidian, joplin]) => (
-                <tr key={label}>
-                  <th scope="row">{label}</th>
-                  <td>{obsidian}</td>
-                  <td>{joplin}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
         {details.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
         <p>
           <Link href={(locale === 'en' ? '' : '/zh-hant') + notionTroubleshootingPath}>
