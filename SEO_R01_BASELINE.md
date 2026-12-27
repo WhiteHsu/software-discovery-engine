@@ -2,7 +2,7 @@
 
 Read-only technical baseline for the #61 recovery cohorts. It records what the public site returned. It does not show that Google indexed any page.
 
-- Observed: 2026-12-27T14:10:08.532Z to 2026-12-27T14:10:47.603Z
+- Observed: 2026-12-27T14:15:44.556Z to 2026-12-27T14:16:20.946Z
 - Production commit: `c980184dae01bbb6017e6aae923f0dee7d414b89` (GitHub deployment 8185694608, created 2026-12-01T03:51:30Z)
 - Frozen inventory: [`scripts/seo/frozen-inventory.json`](./scripts/seo/frozen-inventory.json), 96 paths. It was taken from the live sitemap on 2026-12-27, because the PM's own list is not in the repository. **PM must confirm that it matches the original 96.**
 - Raw observations, one timestamped record per URL with link sources: [`seo/baseline-2026-12-27.json`](./seo/baseline-2026-12-27.json)
@@ -11,7 +11,7 @@ Read-only technical baseline for the #61 recovery cohorts. It records what the p
 
 96/96 pages observed, 0 failures. No row is missing a status.
 
-Each page was checked for: HTTP 200 without a redirect; robots.txt, robots meta and X-Robots-Tag; one self-referencing canonical; an exact en/zh-Hant pair that is reciprocal and matches the sitemap; HTML language; one H1; and a same-language route from its homepage through raw HTML links. Sitemap entries were compared as an exact set, including duplicates. The seven excluded URLs (privacy, discover, previews and a filtered homepage) are absent from the sitemap and either return 404 or carry noindex.
+Each page was checked for: HTTP 200 without a redirect; robots.txt for Googlebot and the wildcard group, robots meta and X-Robots-Tag; one self-referencing canonical; an exact en/zh-Hant pair that is reciprocal and matches the sitemap; HTML language; one H1; and a same-language route from its homepage through raw HTML links. Sitemap entries were compared as an exact set, including duplicates. The seven excluded URLs (privacy, discover, previews and a filtered homepage) are absent from the sitemap and either return 404 or carry noindex.
 
 ## Fixed cohorts
 
@@ -41,12 +41,12 @@ node --test scripts/seo/inventory-audit.test.mjs
 node scripts/check-deployed-indexing.mjs --inventory output.json
 ```
 
-The second command runs the existing smoke check first, then the full audit with at most six concurrent GET requests. It exits non-zero on any failure. Run it before and after a separately approved release. The deployment workflow keeps its existing smoke check, so preview protection behavior is unchanged.
+The second command runs the existing smoke check, then the full audit with at most six concurrent GET requests. A smoke failure, or an unreadable sitemap or robots.txt, is recorded as a failure and the pages are still observed. It exits non-zero on any failure. Run it before and after a separately approved release. The deployment workflow keeps its existing smoke check, so preview protection behavior is unchanged.
 
 ## Pending PM
 
 - [ ] Confirm the 96 paths against the original list.
-- [ ] Private Search Console baseline: URL Inspection verdict, coverage, user and Google canonical, crawl date, impressions and clicks. None of it is in this public repository, and none was collected here.
+- [ ] Private Search Console baseline: URL Inspection verdict, coverage, user and Google canonical, crawl date, and settled Web impressions and clicks with the exact date window. None of it is in this public repository, and none was collected here.
 - [ ] Approve this gate.
 
 No page, route or production setting was changed, and no indexing request or sitemap submission was made.

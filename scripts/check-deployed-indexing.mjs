@@ -81,6 +81,10 @@ async function checkPreview() {
   console.log('PASS public preview homepage noindex and robots.txt disallow all');
 }
 
-if (preview) await checkPreview();
+if (fullInventory) {
+  // A failed smoke check is reported with the full observations, never instead of them.
+  const smokeFailures = await checkProduction().then(() => [], error => [{ path: '/', check: 'smoke', detail: error.message }]);
+  const { runInventoryAudit } = await import('./seo/run-inventory-audit.mjs');
+  await runInventoryAudit(process.argv[3], smokeFailures);
+} else if (preview) await checkPreview();
 else await checkProduction();
-if (fullInventory) await (await import('./seo/run-inventory-audit.mjs')).runInventoryAudit(process.argv[3]);
