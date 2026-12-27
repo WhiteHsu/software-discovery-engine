@@ -2,7 +2,7 @@
 
 Read-only technical baseline for the #61 recovery cohorts. It records what the public site returned. It does not show that Google indexed any page.
 
-- Observed: 2026-12-27T14:28:03.256Z to 2026-12-27T14:28:38.485Z
+- Observed: 2026-12-27T14:31:53.561Z to 2026-12-27T14:32:29.022Z
 - Production commit: `c980184dae01bbb6017e6aae923f0dee7d414b89` (GitHub deployment 8185694608, created 2026-12-01T03:51:30Z)
 - Frozen inventory: [`scripts/seo/frozen-inventory.json`](./scripts/seo/frozen-inventory.json), 96 paths. It was taken from the live sitemap on 2026-12-27, because the PM's own list is not in the repository. **PM must confirm that it matches the original 96.**
 - Raw observations, one timestamped record per URL with link sources: [`seo/baseline-2026-12-27.json`](./seo/baseline-2026-12-27.json)
@@ -42,7 +42,7 @@ node --test scripts/seo/inventory-audit.test.mjs
 node scripts/check-deployed-indexing.mjs --inventory output.json
 ```
 
-The second command runs the existing smoke check, then the full audit with at most six concurrent GET requests. A smoke failure, or an unreadable sitemap or robots.txt, is recorded as a failure and the pages are still observed. It exits non-zero on any failure. Run it before and after a separately approved release. The deployment workflow keeps its existing smoke check, so preview protection behavior is unchanged.
+The last command runs the existing smoke check, then the full audit with at most six concurrent GET requests. A smoke failure, or an unreadable sitemap or robots.txt, is recorded as a failure and the pages are still observed. It exits non-zero on any failure. Run it before and after a separately approved release. The deployment workflow keeps its existing smoke check, so preview protection behavior is unchanged.
 
 ## Pending PM
 

@@ -48,7 +48,7 @@ export async function runInventoryAudit(outputFile, priorFailures = []) {
     frozen: inventory.paths.length, observed: pages.filter(page => !page.error).length, sitemapEntries: sitemap?.length ?? null,
     failures, robots, sitemap,
     pages: pages.map(page => ({ cohort: cohort(page.path), ...page, ...graph.get(page.path) })),
-    excluded: excluded.map(({ path, status, robotsMeta, robotsHeader, error, fetchedAt }) => ({ path, status, robotsMeta, robotsHeader, error, fetchedAt })),
+    excluded: excluded.map(({ path, status, contentType, robotsMeta, robotsHeader, error, fetchedAt }) => ({ path, status, contentType, robotsMeta, robotsHeader, error, fetchedAt })),
   };
   if (outputFile) writeFileSync(outputFile, JSON.stringify(report, null, 1) + '\n');
   for (const failure of failures) console.log('FAIL', failure.path, failure.check, failure.detail);
