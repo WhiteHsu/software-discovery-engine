@@ -1,3 +1,4 @@
+import OfficialHelp from '@/components/OfficialHelp';
 import Link from 'next/link';
 import styles from './article.module.css';
 import type { Metadata } from 'next';
@@ -24,7 +25,7 @@ export async function migrationMetadata(locale: Locale): Promise<Metadata> {
 }
 
 export async function MigrationArticle({ locale }: { locale: Locale }) {
-  const { title, intro, checklistTitle, checklist, passLabel, download, zipLead, zipLink, resultsTitle, headers, rows, details } = copy[locale];
+  const { title, intro, checklistTitle, checklist, passLabel, download, zipLead, zipLink, resultsTitle, headers, rows, details, detailTitles, databases } = copy[locale];
   const seo = await requestSeo();
   const articleUrl = seo.origin + paths[locale];
   const articleData = {
@@ -81,7 +82,14 @@ export async function MigrationArticle({ locale }: { locale: Locale }) {
             <Link href={(locale === 'en' ? '' : '/zh-hant') + notionExportFormatsPath}>{zipLink}</Link>
           </p>
         </section>
-        {details.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+        {details.map((paragraph, index) => (
+          <section key={paragraph}>
+            <h2>{detailTitles[index]}</h2>
+            <p>{paragraph}</p>
+          </section>
+        ))}
+        <p>{databases}</p>
+        <OfficialHelp locale={locale} sources={['obsidianImport', 'notionExport']} />
         <p>
           <Link href={(locale === 'en' ? '' : '/zh-hant') + notionTroubleshootingPath}>
             {locale === 'en' ? 'Troubleshoot missing Notion attachments and broken links' : '排查 Notion 匯出後遺失的附件與失效連結'}

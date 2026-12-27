@@ -17,6 +17,9 @@
       ["Markdown & CSV re-export", "On", "On", "The parent .md is at the root. A and B share a subfolder, and the attachments are in a folder for A."],
       ["Earlier Markdown & CSV export", "On", "Off", "All three .md files, the PNG, and the TXT are at the root."]
     ],
+    "finding": "In this sample, the layout followed the folder setting. With both options on, the HTML and Markdown & CSV exports had the same layout. The flat layout came from the one export with subpage folders off. We did not test HTML with folders off.",
+    "folderTitle": "Should you create folders for subpages?",
+    "folder": "Turn it on for Obsidian. Its help recommends HTML with subpage folders for the ZIP import. If Windows cannot extract the ZIP because file paths are too long, Notion suggests two fixes: extract it with 7-Zip, or export again with the option off, which puts everything in one folder. Try 7-Zip first if you want to keep the folders. For Joplin, our tested import used an export with folders off, so the parent and child pages arrived as peer notes in one notebook.",
     "evidence": "The PNG and TXT each had the same SHA-256 hash across all three ZIPs. Both Markdown & CSV exports contained three .md files. This sample produced no .csv files.",
     "checklistTitle": "Before you import",
     "checklist": [
@@ -47,6 +50,9 @@
       ["Markdown & CSV 複測", "開啟", "開啟", "父頁 .md 在根目錄，A 和 B 在子資料夾，附件在 A 對應的資料夾。"],
       ["先前的 Markdown & CSV 匯出", "開啟", "關閉", "三篇 .md、PNG 和 TXT 都在根目錄。"]
     ],
+    "finding": "在這份樣本裡，ZIP 的結構取決於資料夾設定。兩個選項都開啟時，HTML 和 Markdown & CSV 的結構相同；只有關閉子頁資料夾的那一份是平面結構。HTML 搭配關閉資料夾的組合沒有測過。",
+    "folderTitle": "要不要建立子頁資料夾？",
+    "folder": "要匯入 Obsidian 就開啟。官方說明建議 ZIP 匯入使用 HTML，並建立子頁資料夾。如果 Windows 因為檔案路徑太長而無法解壓縮，Notion 提供兩種做法：改用 7-Zip 解壓縮，或關閉這個選項重新匯出，讓所有檔案放在同一個資料夾。想保留資料夾結構，可以先試 7-Zip。至於 Joplin，我們實測匯入的是關閉資料夾的匯出檔，所以父頁和子頁在同一本筆記本中並列。",
     "evidence": "三份 ZIP 的 PNG 和 TXT 各自具有相同的 SHA-256。兩份 Markdown & CSV 匯出都包含三個 .md，樣本中沒有 .csv。",
     "checklistTitle": "匯入前檢查清單",
     "checklist": [
