@@ -2,7 +2,7 @@
 
 Read-only technical baseline for the #61 recovery cohorts. It records what the public site returned. It does not show that Google indexed any page.
 
-- Observed: 2026-12-27T14:19:20.061Z to 2026-12-27T14:19:52.332Z
+- Observed: 2026-12-27T14:28:03.256Z to 2026-12-27T14:28:38.485Z
 - Production commit: `c980184dae01bbb6017e6aae923f0dee7d414b89` (GitHub deployment 8185694608, created 2026-12-01T03:51:30Z)
 - Frozen inventory: [`scripts/seo/frozen-inventory.json`](./scripts/seo/frozen-inventory.json), 96 paths. It was taken from the live sitemap on 2026-12-27, because the PM's own list is not in the repository. **PM must confirm that it matches the original 96.**
 - Raw observations, one timestamped record per URL with link sources: [`seo/baseline-2026-12-27.json`](./seo/baseline-2026-12-27.json)

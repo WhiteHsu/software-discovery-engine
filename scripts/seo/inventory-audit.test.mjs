@@ -15,7 +15,8 @@ function html(path, { links = [], canonical = origin + path, extraHead = '', nav
     + `<body><header>${nav}<a href="${partnerOf(path)}" hrefLang="x">switch</a></header><main><h1>t</h1>${links.map(l => `<a class="x" href="${l}">l</a>`).join('')}</main>`
     + `<script>self.x='<a href="/software/only-in-script">'</script><!-- <a href="/commented">--></body></html>`;
 }
-const sitemapOf = paths => parseSitemap('<urlset>' + paths.map(p => {
+const urlset = '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">';
+const sitemapOf = paths => parseSitemap(urlset + paths.map(p => {
   const en = p.startsWith('/zh-hant') ? partnerOf(p) : p;
   return `<url><loc>${origin + p}</loc><xhtml:link rel="alternate" hreflang="en" href="${origin + en}"/><xhtml:link rel="alternate" hreflang="zh-Hant" href="${origin + partnerOf(en)}"/></url>`;
 }).join('') + '</urlset>');
@@ -87,9 +88,11 @@ test('robots rules use the wildcard group and longest match', () => {
 });
 
 test('excluded pages must stay noindex and out of the sitemap', () => {
-  const page = robotsMeta => ({ path: '/privacy', status: 200, robotsMeta });
+  const page = robotsMeta => ({ path: '/privacy', status: 200, contentType: 'text/html', robotsMeta });
   assert.deepEqual(audit({}, { excluded: [page('noindex, follow')] }).failures, []);
-  assert.deepEqual(checks(audit({}, { excluded: [page('index, follow')] })), ['/privacy excluded-indexable']);
+  for (const open of [page('index, follow'), page('index, follow, max-image-preview:none'), { ...page('noindex'), contentType: 'text/plain' }]) {
+    assert.deepEqual(checks(audit({}, { excluded: [open] })), ['/privacy excluded-indexable']);
+  }
 });
 
 test('alternates need rel=alternate, absolute URLs and no conflicting duplicate', () => {
@@ -105,18 +108,23 @@ test('sitemap entries must be exact absolute URLs and alternates need rel', () =
   for (const loc of ['/escape/a', origin + '/escape/a#part', origin + '/escape/a?x=1', 'http://toolelse.com/escape/a']) {
     const sitemap = sitemapOf(frozenPaths);
     const entry = sitemap.find(e => e.path === '/escape/a');
-    Object.assign(entry, { loc, path: parseSitemap(`<urlset><url><loc>${loc}</loc></url></urlset>`)[0].path });
+    Object.assign(entry, { loc, path: parseSitemap(`${urlset}<url><loc>${loc}</loc></url></urlset>`)[0].path });
     assert.deepEqual(checks(audit({}, { sitemap })), [loc + ' sitemap-invalid', '/escape/a sitemap-missing'], loc);
   }
-  const noRel = parseSitemap(`<urlset><url><loc>${origin}/escape/a</loc><xhtml:link hreflang="en" href="${origin}/escape/a"/></url></urlset>`);
+  const noRel = parseSitemap(`${urlset}<url><loc>${origin}/escape/a</loc><xhtml:link hreflang="en" href="${origin}/escape/a"/></url></urlset>`);
   assert.deepEqual(noRel[0].alternates, []);
   assert.throws(() => parseSitemap('not a sitemap'));
+  const complete = `${urlset}<url><loc>${origin}/escape/a</loc></url></urlset>`;
+  assert.equal(parseSitemap(complete).length, 1);
+  assert.throws(() => parseSitemap(complete.replace('</urlset>', '')), /incomplete/);
+  assert.throws(() => parseSitemap(complete.replace('http://www.w3.org/1999/xhtml', 'urn:wrong')), /namespace/);
 });
 
 test('Googlebot-specific blocks and partial API exclusions are caught', () => {
   assert.ok(checks(audit({}, { robots: robots + '\nUser-agent: Googlebot\nDisallow: /escape/\nDisallow: /api/\n' })).includes('/escape/a robots'));
   assert.ok(checks(audit({}, { robots: robots.replace('Disallow: /api/', 'Disallow: /api/health') })).includes('/api/ robots'));
   assert.equal(apiExcluded(robots, 'googlebot'), true);
+  assert.deepEqual(audit({}, { robots: robots + 'Allow: /software/*\n' }).failures, []);
   for (const rule of ['Allow: /api/discover/', 'Allow: /*/discover']) assert.deepEqual([...new Set(checks(audit({}, { robots: robots.replace('Disallow: /api/', 'Disallow: /api/\n' + rule) })))], ['/api/ robots'], rule);
 });
 
@@ -161,7 +169,7 @@ test('X-Robots-Tag scope decides whether Google is blocked', () => {
     [null, 'no'], ['noindex', 'yes'], ['nofollow, none', 'yes'], ['googlebot: noindex', 'yes'], ['googlebot: nofollow, noindex', 'yes'],
     ['bingbot: noindex', 'no'], ['bingbot: nofollow, noindex', 'ambiguous'], ['max-snippet: 20, noindex', 'yes'], ['index, follow', 'no'],
   ]) assert.equal(headerBlocksIndexing(header), expected, header);
-  const privacy = robotsHeader => ({ path: '/privacy', status: 200, robotsMeta: null, robotsHeader });
+  const privacy = robotsHeader => ({ path: '/privacy', status: 200, contentType: 'text/html', robotsMeta: null, robotsHeader });
   assert.deepEqual(checks(audit({}, { excluded: [privacy('bingbot: noindex')] })), ['/privacy excluded-indexable']);
   assert.deepEqual(checks(audit({}, { excluded: [privacy('noindex')] })), []);
   assert.ok(checks(audit({ '/escape/a': { robotsHeader: 'bingbot: nofollow, noindex' } })).includes('/escape/a noindex'));
@@ -180,4 +188,12 @@ test('an unparseable sitemap is a recorded failure, not a crash', async () => {
     for (const path of ['/sitemap.xml', '/robots.txt']) assert.ok(report.failures.some(f => f.path === path && f.check === 'unverified'), path);
     assert.equal(process.exitCode, 1);
   } finally { Object.assign(globalThis, { fetch }); console.log = log; process.exitCode = exitCode; }
+});
+
+test('language links in the body do not count, and only <a> elements are links', () => {
+  const moved = html('/escape/a').replace(/<link rel="alternate"[^>]*>/g, '').replace('<main>', `<main><link rel="alternate" hreflang="en" href="${origin}/escape/a"/><link rel="alternate" hreflang="zh-Hant" href="${origin}/zh-hant/escape/a"/>`);
+  const found = checks(audit({ '/escape/a': { html: moved, status: 200 } }));
+  for (const expected of ['/escape/a hreflang', '/zh-hant/escape/a hreflang-reciprocal']) assert.ok(found.includes(expected), expected);
+  const fake = html('/').replace('</main>', '<anchor href="/escape/a">x</anchor></main>');
+  assert.deepEqual(checks(audit({ '/': { status: 200, html: fake } })), ['/escape/a unreachable', '/escape/a orphan']);
 });

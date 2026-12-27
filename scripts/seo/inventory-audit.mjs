@@ -21,7 +21,7 @@ export function headerBlocksIndexing(header) {
   }
   return ambiguous ? 'ambiguous' : 'no';
 }
-const metaBlocksIndexing = value => /\b(?:noindex|none)\b/i.test(value ?? '');
+const metaBlocksIndexing = value => (value ?? '').toLowerCase().split(',').some(part => ['noindex', 'none'].includes(part.trim()));
 
 export const isChinese = path => path === '/zh-hant' || path.startsWith('/zh-hant/');
 export const partnerOf = path => path === '/' ? '/zh-hant'
@@ -48,11 +48,13 @@ const alternatesMatch = (entries, path) => {
 };
 
 export function parseSitemap(xml) {
+  if (!/<\/urlset>\s*$/.test(xml)) throw Error('sitemap is incomplete');
   const entries = [], stack = [];
   let entry = null;
   const parser = new Parser({
     onopentag(name, attributes) {
       stack.push(name);
+      if (stack.length === 1 && (attributes.xmlns !== 'http://www.sitemaps.org/schemas/sitemap/0.9' || attributes['xmlns:xhtml'] !== 'http://www.w3.org/1999/xhtml')) throw Error('unexpected sitemap namespace');
       if (stack.join('>') === 'urlset>url') entries.push(entry = { loc: '', links: [] });
       else if (entry && name === 'xhtml:link') entry.links.push(attributes);
     },
@@ -70,19 +72,24 @@ export function parseSitemap(xml) {
 }
 
 export function parsePage(path, { status, contentType = null, location = null, robotsHeader = null, html }) {
-  const found = { link: [], meta: [], html: [], h1: [], anchor: [], mainAnchor: [], base: [] };
-  let main = 0, template = 0;
+  const found = { link: [], meta: [], html: [], h1: [], a: [], base: [] }, mainAnchors = [];
+  let main = 0, template = 0, head = false;
   const parser = new Parser({
     onopentag(name, attributes) {
       if (name === 'template') template++;
       if (template) return;
       if (name === 'main') main++;
-      if (name === 'a') { found.anchor.push(attributes); if (main) found.mainAnchor.push(attributes); }
-      else if (Object.hasOwn(found, name)) found[name].push(attributes);
+      if (name === 'head') head = true;
+      if (name === 'body') head = false;
+      // Canonical and hreflang links only count inside the document head.
+      if (name === 'link' && !head) return;
+      if (name === 'a' && main) mainAnchors.push(attributes);
+      if (Object.hasOwn(found, name)) found[name].push(attributes);
     },
     onclosetag(name) {
       if (name === 'template') template--;
       else if (name === 'main' && !template) main--;
+      else if (name === 'head') head = false;
     },
   });
   parser.end(html);
@@ -96,7 +103,7 @@ export function parsePage(path, { status, contentType = null, location = null, r
     }
     return split;
   };
-  const all = targets(found.anchor);
+  const all = targets(found.a);
   return {
     path, status, contentType, location, robotsHeader,
     robotsMeta: found.meta.filter(m => /^(robots|googlebot)$/i.test(m.name ?? '')).map(m => m.content).join(', ') || null,
@@ -105,7 +112,7 @@ export function parsePage(path, { status, contentType = null, location = null, r
     lang: found.html[0]?.lang ?? null,
     h1: found.h1.length,
     links: [...all.sameLanguage].sort(),
-    contextualLinks: [...targets(found.mainAnchor).sameLanguage].sort(),
+    contextualLinks: [...targets(mainAnchors).sameLanguage].sort(),
     languageLinks: [...all.languageSwitch].sort(),
   };
 }
@@ -144,7 +151,10 @@ export function apiExcluded(robots, agent) {
   const rules = robotsRules(robots, agent);
   return rules.some(({ allow, value }) => !allow && ['/', '/api', '/api/', '/api*', '/api/*'].includes(value))
     && !robotsAllows(robots, '/api/', agent)
-    && !rules.some(({ allow, value }) => allow && (value.startsWith('/api') || /[*$]/.test(value)));
+    && !rules.some(({ allow, value }) => {
+      const prefix = value.split(/[*$]/, 1)[0];
+      return allow && (prefix.startsWith('/api/') || (prefix !== value && '/api/'.startsWith(prefix)));
+    });
 }
 
 export function linkGraph(pages) {
@@ -218,7 +228,7 @@ export function auditInventory({ frozenPaths, sitemap, robots, pages, excluded =
   }
   for (const page of excluded) {
     if (page.error) fail(page.path, 'excluded-fetch', page.error);
-    else if (page.status === 200 && headerBlocksIndexing(page.robotsHeader) !== 'yes' && !metaBlocksIndexing(page.robotsMeta)) fail(page.path, 'excluded-indexable', 'missing noindex');
+    else if (page.status === 200 && headerBlocksIndexing(page.robotsHeader) !== 'yes' && !(isHtml(page) && metaBlocksIndexing(page.robotsMeta))) fail(page.path, 'excluded-indexable', 'missing noindex');
     else if (![200, 404].includes(page.status)) fail(page.path, 'excluded-status', page.status);
     if (sitemapByPath.has(page.path)) fail(page.path, 'excluded-in-sitemap', 'must not be published');
   }
