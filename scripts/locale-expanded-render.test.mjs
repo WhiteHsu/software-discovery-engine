@@ -49,8 +49,8 @@ try{
  const product=products[0],guide='offline-notion-alternatives',site='https://toolelse.com';
  const state=async path=>{
   const [en,zh,map]=await Promise.all([get(path),get('/zh-hant'+path),get('/sitemap.xml')]);
-  const listed=p=>map.html.includes('<loc>'+site+p+'</loc>'),alternate=(h,p)=>new RegExp('rel="alternate" hreflang="[^"]+" href="'+site+p+'"','i').test(h);
-  return {en,zh,map,enListed:listed(path),zhListed:listed('/zh-hant'+path),enToZh:alternate(en.html,'/zh-hant'+path),zhToEn:alternate(zh.html,path)};
+  const listed=p=>map.html.includes('<loc>'+site+p+'</loc>'),alternate=(h,l,p)=>new RegExp('rel="alternate" hreflang="'+l+'" href="'+site+p+'"','i').test(h);
+  return {en,zh,map,enListed:listed(path),zhListed:listed('/zh-hant'+path),enToZh:alternate(en.html,'zh-Hant','/zh-hant'+path)&&alternate(zh.html,'zh-Hant','/zh-hant'+path),zhToEn:alternate(zh.html,'en',path)&&alternate(en.html,'en',path)};
  };
  const published=(s,path)=>{
   assert.deepEqual([s.en.response.status,s.zh.response.status,s.map.response.status],[200,200,200],path);
@@ -64,6 +64,12 @@ try{
  product.description=wording;product.attributes.push({...structuredClone(product.attributes[0]),slug:'new-claim',name:wording,description:wording,value:wording});
  for(const path of paths){const s=await state(path);published(s,path);assert.match(visible(s.zh.html),/data-translation-pending/,path);assert.ok(!s.zh.html.includes(wording),path);if(path.startsWith('/software/')){assert.match(visible(s.zh.html),/中文翻譯待查核/,path);assert.ok(s.en.html.includes(wording),path);}checks++;}
  Object.assign(product,structuredClone(saved));
+ // Hand-written guide copy must not keep showing a superseded quota as reviewed.
+ const quota=products.find(p=>p.slug==='prowritingaid').attributes.find(c=>c.slug==='pricing-model'),quotaText=quota.value,quotaPath='/escape/grammarly-alternatives-without-a-subscription';
+ assert.match(visible((await get('/zh-hant'+quotaPath)).html),/500 個英文單字/);
+ quota.value=quotaText.replace('500 words','400 words');assert.notEqual(quota.value,quotaText);
+ const changedQuota=await state(quotaPath);published(changedQuota,quotaPath);assert.doesNotMatch(changedQuota.zh.html,/500 個英文單字/);assert.match(visible(changedQuota.zh.html),/中文翻譯待查核/);checks++;
+ quota.value=quotaText;
  // Temporary read failures are retryable errors, never a 404, noindex or a shorter sitemap.
  let calls=0;
  for(const [label,inject] of [['all product reads',p=>p.endsWith('/rpc/product_discovery_page')],['all route reads',p=>p.endsWith('/escape_routes')],['partial product reads',p=>p.endsWith('/rpc/product_discovery_page')&&++calls%7===0]]){

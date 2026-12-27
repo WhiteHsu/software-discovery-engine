@@ -22,6 +22,8 @@ The previous rendered-page test asserted this as intended behavior ("A live evid
 | Not registered for Chinese | 404 | 200 | English only |
 
 - The Chinese page never shows English text as Chinese, an older translation as current, or a silent gap. Sources, dates, order and eligibility still come from the live record.
+- Hand-written Chinese guide copy (comparison cells, workflow tips, product introductions) restates prices, quotas and limits. It is shown only while the product text it was reviewed against is unchanged. After an edit it is replaced by the pending label until someone reviews it.
+- The English guide pages have the same kind of hand-written copy and are not covered by this check. That is existing behavior and is not changed here. When a price, quota or limit changes, update the English guide copy in the same edit.
 - A stored "last verified snapshot" was not added. It could present withdrawn or outdated facts as current, and it would need new storage and an expiry policy.
 - Chinese search still fails closed when a result is not fully translated. It is a noindex feature, not a published route.
 - Editorial guards are unchanged: publication status, approval, evidence confidence and the three-product minimum.

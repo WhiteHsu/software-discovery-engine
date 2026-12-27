@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { products } from './locale-products-fixtures.mjs';
 import { localizedProductAvailable, localizedProductReady, translateProduct } from '../lib/i18n/product-localized.ts';
-import { localizedAvailable, localizedReady, pendingTranslation, zhOrPending, zhRouteName } from '../lib/i18n/localized.ts';
+import { localizedAvailable, localizedReady, pendingTranslation, reviewedCopyCurrent, zhOrPending, zhRouteName } from '../lib/i18n/localized.ts';
 import { rankCandidates, escapeDefinitions } from '../lib/discovery/escape-model.ts';
 
 const english = 'Brand new unreviewed English wording';
@@ -48,4 +48,20 @@ test('comparison availability follows publication, not translation', () => {
   assert.equal(zhRouteName({ ...page, name: english }), zhRouteName(page));
   assert.equal(zhOrPending(english), pendingTranslation);
   assert.equal(zhOrPending(null), undefined);
+});
+
+test('hand-written guide copy is withheld when a price, quota or limit changes', () => {
+  for (const product of products) {
+    assert.equal(reviewedCopyCurrent(product), true, product.slug);
+    for (const slug of ['pricing-model', 'trade-off-summary', 'supported-platforms']) {
+      const changed = structuredClone(product), claim = changed.attributes.find(c => c.slug === slug);
+      if (typeof claim?.value !== 'string' || !['verified', 'probable'].includes(claim.verificationStatus)) continue;
+      claim.value = claim.value.replace(/\d+/, '7') + ' Changed';
+      assert.equal(reviewedCopyCurrent(changed), false, product.slug + ' ' + slug);
+    }
+  }
+  const quota = structuredClone(products.find(p => p.slug === 'prowritingaid')), pricing = quota.attributes.find(c => c.slug === 'pricing-model');
+  assert.match(pricing.value, /500 words/);
+  pricing.value = pricing.value.replace('500 words', '400 words');
+  assert.equal(reviewedCopyCurrent(quota), false);
 });

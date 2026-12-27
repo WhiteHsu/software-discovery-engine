@@ -1,7 +1,7 @@
 import {zhHantProductText} from './zh-hant-products.ts';
 import type {EscapePage} from '../discovery/escape-model.ts';
 import {publishable,escapeDefinitions} from '../discovery/escape-model.ts';
-import {claimValue} from '../discovery/model.ts';
+import {claimValue,supported,type ProductPage} from '../discovery/model.ts';
 import {pilotSlugs} from './pilot.ts';
 import {zhHantText} from './zh-hant-content.ts';
 export function zh(value:string|null|undefined){return value?zhHantText[value]??zhHantProductText[value]:undefined;}
@@ -15,8 +15,15 @@ export function zhValue(claim:Parameters<typeof claimValue>[0]){const v=claimVal
 export function localizedAvailable(page:EscapePage|null):page is EscapePage{
  return !!page&&pilotSlugs.some(s=>s===page.slug)&&publishable(page);
 }
+// Route names are fixed topic names, so the registered name stays valid while a rename is translated.
 const reviewedNames=new Map<string,string>(escapeDefinitions.map(d=>[d.slug,d.name]));
 export function zhRouteName(route:{slug:string;name:string}){return zh(route.name)??zh(reviewedNames.get(route.slug))??route.slug;}
+// Hand-written Chinese guide copy restates prices, quotas and limits. Show it only while the
+// product text it was reviewed against is unchanged.
+export function reviewedCopyCurrent(product:ProductPage){
+ return !!zh(product.description)&&[...product.attributes,...product.anchors].filter(supported).every(c=>
+  (typeof c.value!=='string'||!!zhValue(c))&&(!c.relationshipType||!c.description||!!zh(c.description)));
+}
 // True only when every displayed string has a reviewed translation.
 // Never silently publish stale translations or remove a qualified candidate to fit a dictionary.
 export function localizedReady(page:EscapePage|null):page is EscapePage{

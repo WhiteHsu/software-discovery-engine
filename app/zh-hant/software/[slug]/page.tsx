@@ -39,7 +39,7 @@ export default async function Product({params}:Props) {
   const seo=await requestSeo();
   const translatedRoutes=new Set((await Promise.all(p.routes.map(async route=>await getChineseEscape(route.slug)?route.slug:null))).filter(Boolean));
   const preview=localPreview(); const url=safeUrl(p.websiteUrl);
-  const workflowCopy = !preview && p.status === "published" ? productWorkflowCopy(slug, "zh") : undefined;
+  const workflowCopy = !preview && p.status === "published" && localizedProductReady(original) ? productWorkflowCopy(slug, "zh") : undefined;
   const attribute=(slug:string)=>p.attributes.find(c=>c.slug===slug);
   const pricing=attribute("pricing-model"),platforms=attribute("supported-platforms"),tradeoffs=attribute("trade-off-summary");
   const facts=p.attributes.filter(c=>!["pricing-model","supported-platforms","trade-off-summary"].includes(c.slug));
