@@ -1,7 +1,7 @@
 {
  "origin": "https://toolelse.com",
- "startedAt": "2026-12-27T14:15:44.556Z",
- "finishedAt": "2026-12-27T14:16:20.946Z",
+ "startedAt": "2026-12-27T14:19:20.061Z",
+ "finishedAt": "2026-12-27T14:19:52.332Z",
  "frozen": 96,
  "observed": 96,
  "sitemapEntries": 96,
@@ -1358,6 +1358,7 @@
    "cohort": "rest",
    "path": "/",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -1410,7 +1411,7 @@
    "languageLinks": [
     "/zh-hant"
    ],
-   "fetchedAt": "2026-12-27T14:15:49.825Z",
+   "fetchedAt": "2026-12-27T14:19:23.536Z",
    "depth": 0,
    "incoming": [
     "/escape/account-free-note-taking-apps",
@@ -1511,6 +1512,7 @@
    "cohort": "rest",
    "path": "/escape/account-free-note-taking-apps",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -1547,7 +1549,7 @@
    "languageLinks": [
     "/zh-hant/escape/account-free-note-taking-apps"
    ],
-   "fetchedAt": "2026-12-27T14:15:49.826Z",
+   "fetchedAt": "2026-12-27T14:19:23.537Z",
    "depth": 1,
    "incoming": [
     "/",
@@ -1566,6 +1568,7 @@
    "cohort": "B",
    "path": "/escape/grammarly-alternatives-without-a-subscription",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -1604,7 +1607,7 @@
    "languageLinks": [
     "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
    ],
-   "fetchedAt": "2026-12-27T14:15:49.827Z",
+   "fetchedAt": "2026-12-27T14:19:23.538Z",
    "depth": 1,
    "incoming": [
     "/",
@@ -1627,6 +1630,7 @@
    "cohort": "rest",
    "path": "/escape/meditation-apps-without-a-subscription",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -1663,7 +1667,7 @@
    "languageLinks": [
     "/zh-hant/escape/meditation-apps-without-a-subscription"
    ],
-   "fetchedAt": "2026-12-27T14:15:49.830Z",
+   "fetchedAt": "2026-12-27T14:19:23.542Z",
    "depth": 1,
    "incoming": [
     "/",
@@ -1684,6 +1688,7 @@
    "cohort": "rest",
    "path": "/escape/notion-alternatives-without-ai",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -1720,7 +1725,7 @@
    "languageLinks": [
     "/zh-hant/escape/notion-alternatives-without-ai"
    ],
-   "fetchedAt": "2026-12-27T14:15:49.833Z",
+   "fetchedAt": "2026-12-27T14:19:23.544Z",
    "depth": 1,
    "incoming": [
     "/",
@@ -1739,6 +1744,7 @@
    "cohort": "A",
    "path": "/escape/notion-export-html-vs-markdown",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -1770,7 +1776,7 @@
    "languageLinks": [
     "/zh-hant/escape/notion-export-html-vs-markdown"
    ],
-   "fetchedAt": "2026-12-27T14:15:49.834Z",
+   "fetchedAt": "2026-12-27T14:19:23.546Z",
    "depth": 4,
    "incoming": [
     "/escape/notion-export-missing-attachments-broken-links",
@@ -1785,6 +1791,7 @@
    "cohort": "A",
    "path": "/escape/notion-export-missing-attachments-broken-links",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -1816,7 +1823,7 @@
    "languageLinks": [
     "/zh-hant/escape/notion-export-missing-attachments-broken-links"
    ],
-   "fetchedAt": "2026-12-27T14:15:50.244Z",
+   "fetchedAt": "2026-12-27T14:19:23.951Z",
    "depth": 4,
    "incoming": [
     "/escape/notion-export-html-vs-markdown",
@@ -1831,6 +1838,7 @@
    "cohort": "A",
    "path": "/escape/notion-to-obsidian-or-joplin",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -1864,7 +1872,7 @@
    "languageLinks": [
     "/zh-hant/escape/notion-to-obsidian-or-joplin"
    ],
-   "fetchedAt": "2026-12-27T14:15:50.643Z",
+   "fetchedAt": "2026-12-27T14:19:24.257Z",
    "depth": 3,
    "incoming": [
     "/escape/notion-export-html-vs-markdown",
@@ -1881,6 +1889,7 @@
    "cohort": "A",
    "path": "/escape/offline-notion-alternatives",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -1917,7 +1926,7 @@
    "languageLinks": [
     "/zh-hant/escape/offline-notion-alternatives"
    ],
-   "fetchedAt": "2026-12-27T14:15:50.969Z",
+   "fetchedAt": "2026-12-27T14:19:24.576Z",
    "depth": 1,
    "incoming": [
     "/",
@@ -1938,6 +1947,7 @@
    "cohort": "rest",
    "path": "/escape/pdf-editors-without-a-subscription",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -1978,7 +1988,7 @@
    "languageLinks": [
     "/zh-hant/escape/pdf-editors-without-a-subscription"
    ],
-   "fetchedAt": "2026-12-27T14:15:51.449Z",
+   "fetchedAt": "2026-12-27T14:19:24.936Z",
    "depth": 1,
    "incoming": [
     "/",
@@ -2005,6 +2015,7 @@
    "cohort": "B",
    "path": "/escape/photoshop-alternatives-without-a-subscription",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -2039,7 +2050,7 @@
    "languageLinks": [
     "/zh-hant/escape/photoshop-alternatives-without-a-subscription"
    ],
-   "fetchedAt": "2026-12-27T14:15:51.689Z",
+   "fetchedAt": "2026-12-27T14:19:25.093Z",
    "depth": 1,
    "incoming": [
     "/",
@@ -2060,6 +2071,7 @@
    "cohort": "rest",
    "path": "/escape/portable-personal-notes",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -2089,7 +2101,7 @@
    "languageLinks": [
     "/zh-hant/escape/portable-personal-notes"
    ],
-   "fetchedAt": "2026-12-27T14:15:51.775Z",
+   "fetchedAt": "2026-12-27T14:19:25.154Z",
    "depth": 2,
    "incoming": [
     "/escape/account-free-note-taking-apps",
@@ -2106,6 +2118,7 @@
    "cohort": "rest",
    "path": "/escape/privacy-friendly-grammarly-alternatives",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -2140,7 +2153,7 @@
    "languageLinks": [
     "/zh-hant/escape/privacy-friendly-grammarly-alternatives"
    ],
-   "fetchedAt": "2026-12-27T14:15:51.938Z",
+   "fetchedAt": "2026-12-27T14:19:25.595Z",
    "depth": 1,
    "incoming": [
     "/",
@@ -2159,6 +2172,7 @@
    "cohort": "rest",
    "path": "/escape/productivity-apps-you-can-buy-once",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -2193,7 +2207,7 @@
    "languageLinks": [
     "/zh-hant/escape/productivity-apps-you-can-buy-once"
    ],
-   "fetchedAt": "2026-12-27T14:15:52.142Z",
+   "fetchedAt": "2026-12-27T14:19:25.702Z",
    "depth": 1,
    "incoming": [
     "/",
@@ -2212,6 +2226,7 @@
    "cohort": "rest",
    "path": "/escape/simple-notion-alternatives",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -2246,7 +2261,7 @@
    "languageLinks": [
     "/zh-hant/escape/simple-notion-alternatives"
    ],
-   "fetchedAt": "2026-12-27T14:15:52.328Z",
+   "fetchedAt": "2026-12-27T14:19:25.869Z",
    "depth": 1,
    "incoming": [
     "/",
@@ -2267,6 +2282,7 @@
    "cohort": "rest",
    "path": "/escape/todoist-alternatives-with-a-one-time-purchase",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -2301,7 +2317,7 @@
    "languageLinks": [
     "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase"
    ],
-   "fetchedAt": "2026-12-27T14:15:52.930Z",
+   "fetchedAt": "2026-12-27T14:19:26.090Z",
    "depth": 1,
    "incoming": [
     "/",
@@ -2320,6 +2336,7 @@
    "cohort": "rest",
    "path": "/hidden-gems",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -2360,7 +2377,7 @@
    "languageLinks": [
     "/zh-hant/hidden-gems"
    ],
-   "fetchedAt": "2026-12-27T14:15:53.448Z",
+   "fetchedAt": "2026-12-27T14:19:26.264Z",
    "depth": 1,
    "incoming": [
     "/"
@@ -2373,6 +2390,7 @@
    "cohort": "rest",
    "path": "/software/2do",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -2405,7 +2423,7 @@
    "languageLinks": [
     "/zh-hant/software/2do"
    ],
-   "fetchedAt": "2026-12-27T14:15:53.501Z",
+   "fetchedAt": "2026-12-27T14:19:26.637Z",
    "depth": 2,
    "incoming": [
     "/escape/productivity-apps-you-can-buy-once",
@@ -2420,6 +2438,7 @@
    "cohort": "rest",
    "path": "/software/affine",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -2454,7 +2473,7 @@
    "languageLinks": [
     "/zh-hant/software/affine"
    ],
-   "fetchedAt": "2026-12-27T14:15:53.543Z",
+   "fetchedAt": "2026-12-27T14:19:26.913Z",
    "depth": 1,
    "incoming": [
     "/",
@@ -2473,6 +2492,7 @@
    "cohort": "rest",
    "path": "/software/anytype",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -2505,7 +2525,7 @@
    "languageLinks": [
     "/zh-hant/software/anytype"
    ],
-   "fetchedAt": "2026-12-27T14:15:53.718Z",
+   "fetchedAt": "2026-12-27T14:19:26.978Z",
    "depth": 2,
    "incoming": [
     "/escape/notion-alternatives-without-ai",
@@ -2520,6 +2540,7 @@
    "cohort": "rest",
    "path": "/software/appflowy",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -2552,7 +2573,7 @@
    "languageLinks": [
     "/zh-hant/software/appflowy"
    ],
-   "fetchedAt": "2026-12-27T14:15:53.746Z",
+   "fetchedAt": "2026-12-27T14:19:27.526Z",
    "depth": 2,
    "incoming": [
     "/escape/notion-alternatives-without-ai",
@@ -2567,6 +2588,7 @@
    "cohort": "rest",
    "path": "/software/foxit-pdf-editor",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -2597,7 +2619,7 @@
    "languageLinks": [
     "/zh-hant/software/foxit-pdf-editor"
    ],
-   "fetchedAt": "2026-12-27T14:15:54.702Z",
+   "fetchedAt": "2026-12-27T14:19:28.171Z",
    "depth": 2,
    "incoming": [
     "/escape/pdf-editors-without-a-subscription"
@@ -2610,6 +2632,7 @@
    "cohort": "rest",
    "path": "/software/gimp",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -2640,7 +2663,7 @@
    "languageLinks": [
     "/zh-hant/software/gimp"
    ],
-   "fetchedAt": "2026-12-27T14:15:54.973Z",
+   "fetchedAt": "2026-12-27T14:19:28.578Z",
    "depth": 2,
    "incoming": [
     "/escape/photoshop-alternatives-without-a-subscription"
@@ -2653,6 +2676,7 @@
    "cohort": "rest",
    "path": "/software/grazie-free-browser",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -2683,7 +2707,7 @@
    "languageLinks": [
     "/zh-hant/software/grazie-free-browser"
    ],
-   "fetchedAt": "2026-12-27T14:15:55.528Z",
+   "fetchedAt": "2026-12-27T14:19:28.598Z",
    "depth": 2,
    "incoming": [
     "/escape/grammarly-alternatives-without-a-subscription"
@@ -2696,6 +2720,7 @@
    "cohort": "rest",
    "path": "/software/healthy-minds-program",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -2726,7 +2751,7 @@
    "languageLinks": [
     "/zh-hant/software/healthy-minds-program"
    ],
-   "fetchedAt": "2026-12-27T14:15:55.544Z",
+   "fetchedAt": "2026-12-27T14:19:28.727Z",
    "depth": 2,
    "incoming": [
     "/escape/meditation-apps-without-a-subscription"
@@ -2739,6 +2764,7 @@
    "cohort": "rest",
    "path": "/software/hemingway-classic",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -2769,7 +2795,7 @@
    "languageLinks": [
     "/zh-hant/software/hemingway-classic"
    ],
-   "fetchedAt": "2026-12-27T14:15:55.751Z",
+   "fetchedAt": "2026-12-27T14:19:28.962Z",
    "depth": 2,
    "incoming": [
     "/escape/grammarly-alternatives-without-a-subscription"
@@ -2782,6 +2808,7 @@
    "cohort": "rest",
    "path": "/software/hemingway-free-web",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -2812,7 +2839,7 @@
    "languageLinks": [
     "/zh-hant/software/hemingway-free-web"
    ],
-   "fetchedAt": "2026-12-27T14:15:55.783Z",
+   "fetchedAt": "2026-12-27T14:19:29.458Z",
    "depth": 2,
    "incoming": [
     "/escape/grammarly-alternatives-without-a-subscription"
@@ -2825,6 +2852,7 @@
    "cohort": "rest",
    "path": "/software/insight-timer",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -2855,7 +2883,7 @@
    "languageLinks": [
     "/zh-hant/software/insight-timer"
    ],
-   "fetchedAt": "2026-12-27T14:15:56.669Z",
+   "fetchedAt": "2026-12-27T14:19:29.660Z",
    "depth": 2,
    "incoming": [
     "/escape/meditation-apps-without-a-subscription"
@@ -2868,6 +2896,7 @@
    "cohort": "rest",
    "path": "/software/joplin",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -2898,7 +2927,7 @@
    "languageLinks": [
     "/zh-hant/software/joplin"
    ],
-   "fetchedAt": "2026-12-27T14:15:56.897Z",
+   "fetchedAt": "2026-12-27T14:19:30.102Z",
    "depth": 2,
    "incoming": [
     "/escape/simple-notion-alternatives",
@@ -2913,6 +2942,7 @@
    "cohort": "rest",
    "path": "/software/krita",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -2943,7 +2973,7 @@
    "languageLinks": [
     "/zh-hant/software/krita"
    ],
-   "fetchedAt": "2026-12-27T14:15:57.194Z",
+   "fetchedAt": "2026-12-27T14:19:30.108Z",
    "depth": 2,
    "incoming": [
     "/escape/photoshop-alternatives-without-a-subscription",
@@ -2958,6 +2988,7 @@
    "cohort": "rest",
    "path": "/software/languagetool-local-cli-6-6",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -2988,7 +3019,7 @@
    "languageLinks": [
     "/zh-hant/software/languagetool-local-cli-6-6"
    ],
-   "fetchedAt": "2026-12-27T14:15:57.245Z",
+   "fetchedAt": "2026-12-27T14:19:30.519Z",
    "depth": 2,
    "incoming": [
     "/escape/privacy-friendly-grammarly-alternatives"
@@ -3001,6 +3032,7 @@
    "cohort": "rest",
    "path": "/software/medito",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -3031,7 +3063,7 @@
    "languageLinks": [
     "/zh-hant/software/medito"
    ],
-   "fetchedAt": "2026-12-27T14:15:57.393Z",
+   "fetchedAt": "2026-12-27T14:19:30.934Z",
    "depth": 2,
    "incoming": [
     "/escape/meditation-apps-without-a-subscription"
@@ -3044,6 +3076,7 @@
    "cohort": "rest",
    "path": "/software/obsidian",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -3076,7 +3109,7 @@
    "languageLinks": [
     "/zh-hant/software/obsidian"
    ],
-   "fetchedAt": "2026-12-27T14:15:58.043Z",
+   "fetchedAt": "2026-12-27T14:19:31.361Z",
    "depth": 2,
    "incoming": [
     "/escape/account-free-note-taking-apps",
@@ -3091,6 +3124,7 @@
    "cohort": "rest",
    "path": "/software/omnifocus",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -3123,7 +3157,7 @@
    "languageLinks": [
     "/zh-hant/software/omnifocus"
    ],
-   "fetchedAt": "2026-12-27T14:15:58.216Z",
+   "fetchedAt": "2026-12-27T14:19:31.510Z",
    "depth": 2,
    "incoming": [
     "/escape/productivity-apps-you-can-buy-once",
@@ -3138,6 +3172,7 @@
    "cohort": "rest",
    "path": "/software/paint-net",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -3168,7 +3203,7 @@
    "languageLinks": [
     "/zh-hant/software/paint-net"
    ],
-   "fetchedAt": "2026-12-27T14:15:58.697Z",
+   "fetchedAt": "2026-12-27T14:19:32.404Z",
    "depth": 2,
    "incoming": [
     "/escape/photoshop-alternatives-without-a-subscription"
@@ -3181,6 +3216,7 @@
    "cohort": "rest",
    "path": "/software/pdf-xchange-editor",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -3211,7 +3247,7 @@
    "languageLinks": [
     "/zh-hant/software/pdf-xchange-editor"
    ],
-   "fetchedAt": "2026-12-27T14:15:58.705Z",
+   "fetchedAt": "2026-12-27T14:19:32.424Z",
    "depth": 2,
    "incoming": [
     "/escape/pdf-editors-without-a-subscription"
@@ -3224,6 +3260,7 @@
    "cohort": "rest",
    "path": "/software/pdf24-creator",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -3254,7 +3291,7 @@
    "languageLinks": [
     "/zh-hant/software/pdf24-creator"
    ],
-   "fetchedAt": "2026-12-27T14:15:58.794Z",
+   "fetchedAt": "2026-12-27T14:19:32.543Z",
    "depth": 2,
    "incoming": [
     "/escape/pdf-editors-without-a-subscription",
@@ -3269,6 +3306,7 @@
    "cohort": "rest",
    "path": "/software/pdfgear",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -3299,7 +3337,7 @@
    "languageLinks": [
     "/zh-hant/software/pdfgear"
    ],
-   "fetchedAt": "2026-12-27T14:15:59.445Z",
+   "fetchedAt": "2026-12-27T14:19:32.595Z",
    "depth": 2,
    "incoming": [
     "/escape/pdf-editors-without-a-subscription"
@@ -3312,6 +3350,7 @@
    "cohort": "rest",
    "path": "/software/prowritingaid",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -3342,7 +3381,7 @@
    "languageLinks": [
     "/zh-hant/software/prowritingaid"
    ],
-   "fetchedAt": "2026-12-27T14:15:59.782Z",
+   "fetchedAt": "2026-12-27T14:19:33.421Z",
    "depth": 2,
    "incoming": [
     "/escape/grammarly-alternatives-without-a-subscription"
@@ -3355,6 +3394,7 @@
    "cohort": "rest",
    "path": "/software/real-write-passive-checker",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -3385,7 +3425,7 @@
    "languageLinks": [
     "/zh-hant/software/real-write-passive-checker"
    ],
-   "fetchedAt": "2026-12-27T14:15:59.928Z",
+   "fetchedAt": "2026-12-27T14:19:33.460Z",
    "depth": 2,
    "incoming": [
     "/escape/grammarly-alternatives-without-a-subscription"
@@ -3398,6 +3438,7 @@
    "cohort": "rest",
    "path": "/software/sejda",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -3428,7 +3469,7 @@
    "languageLinks": [
     "/zh-hant/software/sejda"
    ],
-   "fetchedAt": "2026-12-27T14:16:00.296Z",
+   "fetchedAt": "2026-12-27T14:19:33.912Z",
    "depth": 2,
    "incoming": [
     "/escape/pdf-editors-without-a-subscription"
@@ -3441,6 +3482,7 @@
    "cohort": "rest",
    "path": "/software/simplenote",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -3471,7 +3513,7 @@
    "languageLinks": [
     "/zh-hant/software/simplenote"
    ],
-   "fetchedAt": "2026-12-27T14:16:00.599Z",
+   "fetchedAt": "2026-12-27T14:19:34.050Z",
    "depth": 2,
    "incoming": [
     "/escape/simple-notion-alternatives"
@@ -3484,6 +3526,7 @@
    "cohort": "rest",
    "path": "/software/smiling-mind",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -3514,7 +3557,7 @@
    "languageLinks": [
     "/zh-hant/software/smiling-mind"
    ],
-   "fetchedAt": "2026-12-27T14:16:00.767Z",
+   "fetchedAt": "2026-12-27T14:19:34.077Z",
    "depth": 2,
    "incoming": [
     "/escape/meditation-apps-without-a-subscription"
@@ -3527,6 +3570,7 @@
    "cohort": "rest",
    "path": "/software/standard-notes",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -3557,7 +3601,7 @@
    "languageLinks": [
     "/zh-hant/software/standard-notes"
    ],
-   "fetchedAt": "2026-12-27T14:16:01.156Z",
+   "fetchedAt": "2026-12-27T14:19:34.088Z",
    "depth": 2,
    "incoming": [
     "/escape/account-free-note-taking-apps"
@@ -3570,6 +3614,7 @@
    "cohort": "rest",
    "path": "/software/stirling-pdf",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -3600,7 +3645,7 @@
    "languageLinks": [
     "/zh-hant/software/stirling-pdf"
    ],
-   "fetchedAt": "2026-12-27T14:16:01.493Z",
+   "fetchedAt": "2026-12-27T14:19:35.331Z",
    "depth": 2,
    "incoming": [
     "/escape/pdf-editors-without-a-subscription"
@@ -3613,6 +3658,7 @@
    "cohort": "rest",
    "path": "/software/things",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -3645,7 +3691,7 @@
    "languageLinks": [
     "/zh-hant/software/things"
    ],
-   "fetchedAt": "2026-12-27T14:16:01.753Z",
+   "fetchedAt": "2026-12-27T14:19:35.469Z",
    "depth": 2,
    "incoming": [
     "/escape/productivity-apps-you-can-buy-once",
@@ -3660,6 +3706,7 @@
    "cohort": "rest",
    "path": "/software/vale-local-passive-3-24-0",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -3690,7 +3737,7 @@
    "languageLinks": [
     "/zh-hant/software/vale-local-passive-3-24-0"
    ],
-   "fetchedAt": "2026-12-27T14:16:01.924Z",
+   "fetchedAt": "2026-12-27T14:19:35.575Z",
    "depth": 2,
    "incoming": [
     "/escape/privacy-friendly-grammarly-alternatives"
@@ -3703,6 +3750,7 @@
    "cohort": "rest",
    "path": "/software/write-good-local-library-1-0-8",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -3733,7 +3781,7 @@
    "languageLinks": [
     "/zh-hant/software/write-good-local-library-1-0-8"
    ],
-   "fetchedAt": "2026-12-27T14:16:02.133Z",
+   "fetchedAt": "2026-12-27T14:19:35.576Z",
    "depth": 2,
    "incoming": [
     "/escape/privacy-friendly-grammarly-alternatives"
@@ -3746,6 +3794,7 @@
    "cohort": "rest",
    "path": "/zh-hant",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -3804,7 +3853,7 @@
    "languageLinks": [
     "/"
    ],
-   "fetchedAt": "2026-12-27T14:16:02.278Z",
+   "fetchedAt": "2026-12-27T14:19:35.742Z",
    "depth": 0,
    "incoming": [
     "/zh-hant/escape/account-free-note-taking-apps",
@@ -3901,6 +3950,7 @@
    "cohort": "rest",
    "path": "/zh-hant/escape/account-free-note-taking-apps",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -3937,7 +3987,7 @@
    "languageLinks": [
     "/escape/account-free-note-taking-apps"
    ],
-   "fetchedAt": "2026-12-27T14:16:03.415Z",
+   "fetchedAt": "2026-12-27T14:19:35.775Z",
    "depth": 1,
    "incoming": [
     "/zh-hant",
@@ -3956,6 +4006,7 @@
    "cohort": "B",
    "path": "/zh-hant/escape/grammarly-alternatives-without-a-subscription",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -3994,7 +4045,7 @@
    "languageLinks": [
     "/escape/grammarly-alternatives-without-a-subscription"
    ],
-   "fetchedAt": "2026-12-27T14:16:03.509Z",
+   "fetchedAt": "2026-12-27T14:19:36.924Z",
    "depth": 1,
    "incoming": [
     "/zh-hant",
@@ -4017,6 +4068,7 @@
    "cohort": "rest",
    "path": "/zh-hant/escape/meditation-apps-without-a-subscription",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -4053,7 +4105,7 @@
    "languageLinks": [
     "/escape/meditation-apps-without-a-subscription"
    ],
-   "fetchedAt": "2026-12-27T14:16:03.550Z",
+   "fetchedAt": "2026-12-27T14:19:37.166Z",
    "depth": 1,
    "incoming": [
     "/zh-hant",
@@ -4074,6 +4126,7 @@
    "cohort": "rest",
    "path": "/zh-hant/escape/notion-alternatives-without-ai",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -4110,7 +4163,7 @@
    "languageLinks": [
     "/escape/notion-alternatives-without-ai"
    ],
-   "fetchedAt": "2026-12-27T14:16:03.732Z",
+   "fetchedAt": "2026-12-27T14:19:37.224Z",
    "depth": 1,
    "incoming": [
     "/zh-hant",
@@ -4129,6 +4182,7 @@
    "cohort": "A",
    "path": "/zh-hant/escape/notion-export-html-vs-markdown",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -4160,7 +4214,7 @@
     "/escape/notion-export-html-vs-markdown",
     "/privacy"
    ],
-   "fetchedAt": "2026-12-27T14:16:04.273Z",
+   "fetchedAt": "2026-12-27T14:19:37.234Z",
    "depth": 4,
    "incoming": [
     "/zh-hant/escape/notion-export-missing-attachments-broken-links",
@@ -4175,6 +4229,7 @@
    "cohort": "A",
    "path": "/zh-hant/escape/notion-export-missing-attachments-broken-links",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -4206,7 +4261,7 @@
     "/escape/notion-export-missing-attachments-broken-links",
     "/privacy"
    ],
-   "fetchedAt": "2026-12-27T14:16:04.593Z",
+   "fetchedAt": "2026-12-27T14:19:37.569Z",
    "depth": 4,
    "incoming": [
     "/zh-hant/escape/notion-export-html-vs-markdown",
@@ -4221,6 +4276,7 @@
    "cohort": "A",
    "path": "/zh-hant/escape/notion-to-obsidian-or-joplin",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -4254,7 +4310,7 @@
     "/escape/notion-to-obsidian-or-joplin",
     "/privacy"
    ],
-   "fetchedAt": "2026-12-27T14:16:04.923Z",
+   "fetchedAt": "2026-12-27T14:19:37.900Z",
    "depth": 3,
    "incoming": [
     "/zh-hant/escape/notion-export-html-vs-markdown",
@@ -4271,6 +4327,7 @@
    "cohort": "A",
    "path": "/zh-hant/escape/offline-notion-alternatives",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -4307,7 +4364,7 @@
    "languageLinks": [
     "/escape/offline-notion-alternatives"
    ],
-   "fetchedAt": "2026-12-27T14:16:04.951Z",
+   "fetchedAt": "2026-12-27T14:19:38.137Z",
    "depth": 1,
    "incoming": [
     "/zh-hant",
@@ -4328,6 +4385,7 @@
    "cohort": "rest",
    "path": "/zh-hant/escape/pdf-editors-without-a-subscription",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -4368,7 +4426,7 @@
    "languageLinks": [
     "/escape/pdf-editors-without-a-subscription"
    ],
-   "fetchedAt": "2026-12-27T14:16:05.236Z",
+   "fetchedAt": "2026-12-27T14:19:38.206Z",
    "depth": 1,
    "incoming": [
     "/zh-hant",
@@ -4395,6 +4453,7 @@
    "cohort": "B",
    "path": "/zh-hant/escape/photoshop-alternatives-without-a-subscription",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -4429,7 +4488,7 @@
    "languageLinks": [
     "/escape/photoshop-alternatives-without-a-subscription"
    ],
-   "fetchedAt": "2026-12-27T14:16:05.649Z",
+   "fetchedAt": "2026-12-27T14:19:38.868Z",
    "depth": 1,
    "incoming": [
     "/zh-hant",
@@ -4450,6 +4509,7 @@
    "cohort": "rest",
    "path": "/zh-hant/escape/portable-personal-notes",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -4479,7 +4539,7 @@
     "/escape/portable-personal-notes",
     "/privacy"
    ],
-   "fetchedAt": "2026-12-27T14:16:05.714Z",
+   "fetchedAt": "2026-12-27T14:19:39.036Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/account-free-note-taking-apps",
@@ -4496,6 +4556,7 @@
    "cohort": "rest",
    "path": "/zh-hant/escape/privacy-friendly-grammarly-alternatives",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -4530,7 +4591,7 @@
    "languageLinks": [
     "/escape/privacy-friendly-grammarly-alternatives"
    ],
-   "fetchedAt": "2026-12-27T14:16:06.242Z",
+   "fetchedAt": "2026-12-27T14:19:39.115Z",
    "depth": 1,
    "incoming": [
     "/zh-hant",
@@ -4549,6 +4610,7 @@
    "cohort": "rest",
    "path": "/zh-hant/escape/productivity-apps-you-can-buy-once",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -4583,7 +4645,7 @@
    "languageLinks": [
     "/escape/productivity-apps-you-can-buy-once"
    ],
-   "fetchedAt": "2026-12-27T14:16:06.575Z",
+   "fetchedAt": "2026-12-27T14:19:39.591Z",
    "depth": 1,
    "incoming": [
     "/zh-hant",
@@ -4602,6 +4664,7 @@
    "cohort": "rest",
    "path": "/zh-hant/escape/simple-notion-alternatives",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -4636,7 +4699,7 @@
    "languageLinks": [
     "/escape/simple-notion-alternatives"
    ],
-   "fetchedAt": "2026-12-27T14:16:07.131Z",
+   "fetchedAt": "2026-12-27T14:19:39.958Z",
    "depth": 1,
    "incoming": [
     "/zh-hant",
@@ -4657,6 +4720,7 @@
    "cohort": "rest",
    "path": "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -4691,7 +4755,7 @@
    "languageLinks": [
     "/escape/todoist-alternatives-with-a-one-time-purchase"
    ],
-   "fetchedAt": "2026-12-27T14:16:07.382Z",
+   "fetchedAt": "2026-12-27T14:19:39.961Z",
    "depth": 1,
    "incoming": [
     "/zh-hant",
@@ -4710,6 +4774,7 @@
    "cohort": "rest",
    "path": "/zh-hant/hidden-gems",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -4750,7 +4815,7 @@
    "languageLinks": [
     "/hidden-gems"
    ],
-   "fetchedAt": "2026-12-27T14:16:07.951Z",
+   "fetchedAt": "2026-12-27T14:19:40.548Z",
    "depth": 1,
    "incoming": [
     "/zh-hant"
@@ -4763,6 +4828,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/2do",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -4795,7 +4861,7 @@
    "languageLinks": [
     "/software/2do"
    ],
-   "fetchedAt": "2026-12-27T14:16:08.305Z",
+   "fetchedAt": "2026-12-27T14:19:40.846Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/productivity-apps-you-can-buy-once",
@@ -4810,6 +4876,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/affine",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -4844,7 +4911,7 @@
    "languageLinks": [
     "/software/affine"
    ],
-   "fetchedAt": "2026-12-27T14:16:08.773Z",
+   "fetchedAt": "2026-12-27T14:19:41.362Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/account-free-note-taking-apps",
@@ -4861,6 +4928,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/anytype",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -4893,7 +4961,7 @@
    "languageLinks": [
     "/software/anytype"
    ],
-   "fetchedAt": "2026-12-27T14:16:09.233Z",
+   "fetchedAt": "2026-12-27T14:19:41.766Z",
    "depth": 1,
    "incoming": [
     "/zh-hant",
@@ -4910,6 +4978,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/appflowy",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -4942,7 +5011,7 @@
    "languageLinks": [
     "/software/appflowy"
    ],
-   "fetchedAt": "2026-12-27T14:16:09.597Z",
+   "fetchedAt": "2026-12-27T14:19:42.352Z",
    "depth": 1,
    "incoming": [
     "/zh-hant",
@@ -4959,6 +5028,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/foxit-pdf-editor",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -4989,7 +5059,7 @@
    "languageLinks": [
     "/software/foxit-pdf-editor"
    ],
-   "fetchedAt": "2026-12-27T14:16:10.042Z",
+   "fetchedAt": "2026-12-27T14:19:42.404Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/pdf-editors-without-a-subscription"
@@ -5002,6 +5072,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/gimp",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -5032,7 +5103,7 @@
    "languageLinks": [
     "/software/gimp"
    ],
-   "fetchedAt": "2026-12-27T14:16:10.350Z",
+   "fetchedAt": "2026-12-27T14:19:42.500Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/photoshop-alternatives-without-a-subscription"
@@ -5045,6 +5116,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/grazie-free-browser",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -5075,7 +5147,7 @@
    "languageLinks": [
     "/software/grazie-free-browser"
    ],
-   "fetchedAt": "2026-12-27T14:16:10.453Z",
+   "fetchedAt": "2026-12-27T14:19:42.719Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
@@ -5088,6 +5160,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/healthy-minds-program",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -5118,7 +5191,7 @@
    "languageLinks": [
     "/software/healthy-minds-program"
    ],
-   "fetchedAt": "2026-12-27T14:16:10.905Z",
+   "fetchedAt": "2026-12-27T14:19:43.538Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/meditation-apps-without-a-subscription"
@@ -5131,6 +5204,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/hemingway-classic",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -5161,7 +5235,7 @@
    "languageLinks": [
     "/software/hemingway-classic"
    ],
-   "fetchedAt": "2026-12-27T14:16:11.537Z",
+   "fetchedAt": "2026-12-27T14:19:43.540Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
@@ -5174,6 +5248,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/hemingway-free-web",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -5204,7 +5279,7 @@
    "languageLinks": [
     "/software/hemingway-free-web"
    ],
-   "fetchedAt": "2026-12-27T14:16:11.809Z",
+   "fetchedAt": "2026-12-27T14:19:43.874Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
@@ -5217,6 +5292,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/insight-timer",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -5247,7 +5323,7 @@
    "languageLinks": [
     "/software/insight-timer"
    ],
-   "fetchedAt": "2026-12-27T14:16:11.894Z",
+   "fetchedAt": "2026-12-27T14:19:43.994Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/meditation-apps-without-a-subscription"
@@ -5260,6 +5336,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/joplin",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -5290,7 +5367,7 @@
    "languageLinks": [
     "/software/joplin"
    ],
-   "fetchedAt": "2026-12-27T14:16:11.912Z",
+   "fetchedAt": "2026-12-27T14:19:44.043Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/simple-notion-alternatives",
@@ -5305,6 +5382,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/krita",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -5335,7 +5413,7 @@
    "languageLinks": [
     "/software/krita"
    ],
-   "fetchedAt": "2026-12-27T14:16:12.404Z",
+   "fetchedAt": "2026-12-27T14:19:44.235Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/photoshop-alternatives-without-a-subscription",
@@ -5350,6 +5428,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/languagetool-local-cli-6-6",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -5380,7 +5459,7 @@
    "languageLinks": [
     "/software/languagetool-local-cli-6-6"
    ],
-   "fetchedAt": "2026-12-27T14:16:13.115Z",
+   "fetchedAt": "2026-12-27T14:19:45.073Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/privacy-friendly-grammarly-alternatives"
@@ -5393,6 +5472,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/medito",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -5423,7 +5503,7 @@
    "languageLinks": [
     "/software/medito"
    ],
-   "fetchedAt": "2026-12-27T14:16:13.135Z",
+   "fetchedAt": "2026-12-27T14:19:45.159Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/meditation-apps-without-a-subscription"
@@ -5436,6 +5516,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/obsidian",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -5468,7 +5549,7 @@
    "languageLinks": [
     "/software/obsidian"
    ],
-   "fetchedAt": "2026-12-27T14:16:13.370Z",
+   "fetchedAt": "2026-12-27T14:19:45.397Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/account-free-note-taking-apps",
@@ -5483,6 +5564,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/omnifocus",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -5515,7 +5597,7 @@
    "languageLinks": [
     "/software/omnifocus"
    ],
-   "fetchedAt": "2026-12-27T14:16:13.655Z",
+   "fetchedAt": "2026-12-27T14:19:45.496Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/productivity-apps-you-can-buy-once",
@@ -5530,6 +5612,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/paint-net",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -5560,7 +5643,7 @@
    "languageLinks": [
     "/software/paint-net"
    ],
-   "fetchedAt": "2026-12-27T14:16:13.733Z",
+   "fetchedAt": "2026-12-27T14:19:45.570Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/photoshop-alternatives-without-a-subscription"
@@ -5573,6 +5656,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/pdf-xchange-editor",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -5603,7 +5687,7 @@
    "languageLinks": [
     "/software/pdf-xchange-editor"
    ],
-   "fetchedAt": "2026-12-27T14:16:14.299Z",
+   "fetchedAt": "2026-12-27T14:19:45.775Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/pdf-editors-without-a-subscription"
@@ -5616,6 +5700,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/pdf24-creator",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -5646,7 +5731,7 @@
    "languageLinks": [
     "/software/pdf24-creator"
    ],
-   "fetchedAt": "2026-12-27T14:16:14.651Z",
+   "fetchedAt": "2026-12-27T14:19:46.546Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/pdf-editors-without-a-subscription",
@@ -5661,6 +5746,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/pdfgear",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -5691,7 +5777,7 @@
    "languageLinks": [
     "/software/pdfgear"
    ],
-   "fetchedAt": "2026-12-27T14:16:15.030Z",
+   "fetchedAt": "2026-12-27T14:19:46.617Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/pdf-editors-without-a-subscription"
@@ -5704,6 +5790,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/prowritingaid",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -5734,7 +5821,7 @@
    "languageLinks": [
     "/software/prowritingaid"
    ],
-   "fetchedAt": "2026-12-27T14:16:15.084Z",
+   "fetchedAt": "2026-12-27T14:19:46.990Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
@@ -5747,6 +5834,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/real-write-passive-checker",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -5777,7 +5865,7 @@
    "languageLinks": [
     "/software/real-write-passive-checker"
    ],
-   "fetchedAt": "2026-12-27T14:16:15.204Z",
+   "fetchedAt": "2026-12-27T14:19:47.129Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
@@ -5790,6 +5878,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/sejda",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -5820,7 +5909,7 @@
    "languageLinks": [
     "/software/sejda"
    ],
-   "fetchedAt": "2026-12-27T14:16:15.593Z",
+   "fetchedAt": "2026-12-27T14:19:47.258Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/pdf-editors-without-a-subscription"
@@ -5833,6 +5922,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/simplenote",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -5863,7 +5953,7 @@
    "languageLinks": [
     "/software/simplenote"
    ],
-   "fetchedAt": "2026-12-27T14:16:15.807Z",
+   "fetchedAt": "2026-12-27T14:19:47.308Z",
    "depth": 1,
    "incoming": [
     "/zh-hant",
@@ -5878,6 +5968,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/smiling-mind",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -5908,7 +5999,7 @@
    "languageLinks": [
     "/software/smiling-mind"
    ],
-   "fetchedAt": "2026-12-27T14:16:16.154Z",
+   "fetchedAt": "2026-12-27T14:19:48.084Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/meditation-apps-without-a-subscription"
@@ -5921,6 +6012,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/standard-notes",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -5951,7 +6043,7 @@
    "languageLinks": [
     "/software/standard-notes"
    ],
-   "fetchedAt": "2026-12-27T14:16:16.544Z",
+   "fetchedAt": "2026-12-27T14:19:48.144Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/account-free-note-taking-apps"
@@ -5964,6 +6056,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/stirling-pdf",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -5994,7 +6087,7 @@
    "languageLinks": [
     "/software/stirling-pdf"
    ],
-   "fetchedAt": "2026-12-27T14:16:16.900Z",
+   "fetchedAt": "2026-12-27T14:19:48.445Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/pdf-editors-without-a-subscription"
@@ -6007,6 +6100,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/things",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -6039,7 +6133,7 @@
    "languageLinks": [
     "/software/things"
    ],
-   "fetchedAt": "2026-12-27T14:16:16.936Z",
+   "fetchedAt": "2026-12-27T14:19:48.735Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/productivity-apps-you-can-buy-once",
@@ -6054,6 +6148,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/vale-local-passive-3-24-0",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -6084,7 +6179,7 @@
    "languageLinks": [
     "/software/vale-local-passive-3-24-0"
    ],
-   "fetchedAt": "2026-12-27T14:16:17.196Z",
+   "fetchedAt": "2026-12-27T14:19:48.819Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/privacy-friendly-grammarly-alternatives"
@@ -6097,6 +6192,7 @@
    "cohort": "rest",
    "path": "/zh-hant/software/write-good-local-library-1-0-8",
    "status": 200,
+   "contentType": "text/html; charset=utf-8",
    "location": null,
    "robotsHeader": null,
    "robotsMeta": "index, follow",
@@ -6127,7 +6223,7 @@
    "languageLinks": [
     "/software/write-good-local-library-1-0-8"
    ],
-   "fetchedAt": "2026-12-27T14:16:17.411Z",
+   "fetchedAt": "2026-12-27T14:19:48.820Z",
    "depth": 2,
    "incoming": [
     "/zh-hant/escape/privacy-friendly-grammarly-alternatives"
@@ -6143,49 +6239,49 @@
    "status": 200,
    "robotsMeta": "noindex, follow",
    "robotsHeader": null,
-   "fetchedAt": "2026-12-27T14:16:19.428Z"
+   "fetchedAt": "2026-12-27T14:19:50.868Z"
   },
   {
    "path": "/discover",
    "status": 200,
    "robotsMeta": "noindex, nofollow",
    "robotsHeader": null,
-   "fetchedAt": "2026-12-27T14:16:19.109Z"
+   "fetchedAt": "2026-12-27T14:19:50.544Z"
   },
   {
    "path": "/preview/note-portability",
    "status": 404,
    "robotsMeta": "noindex, index, follow",
    "robotsHeader": null,
-   "fetchedAt": "2026-12-27T14:16:19.111Z"
+   "fetchedAt": "2026-12-27T14:19:50.544Z"
   },
   {
    "path": "/preview/note-portability/zh-hant",
    "status": 404,
    "robotsMeta": "noindex, index, follow",
    "robotsHeader": null,
-   "fetchedAt": "2026-12-27T14:16:19.112Z"
+   "fetchedAt": "2026-12-27T14:19:50.544Z"
   },
   {
    "path": "/privacy",
    "status": 200,
    "robotsMeta": "noindex, follow",
    "robotsHeader": null,
-   "fetchedAt": "2026-12-27T14:16:19.107Z"
+   "fetchedAt": "2026-12-27T14:19:50.543Z"
   },
   {
    "path": "/zh-hant/discover",
    "status": 200,
    "robotsMeta": "noindex, nofollow",
    "robotsHeader": null,
-   "fetchedAt": "2026-12-27T14:16:19.110Z"
+   "fetchedAt": "2026-12-27T14:19:50.544Z"
   },
   {
    "path": "/zh-hant/privacy",
    "status": 200,
    "robotsMeta": "noindex, follow",
    "robotsHeader": null,
-   "fetchedAt": "2026-12-27T14:16:19.108Z"
+   "fetchedAt": "2026-12-27T14:19:50.544Z"
   }
  ]
 }

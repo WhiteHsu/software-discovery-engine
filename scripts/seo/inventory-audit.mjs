@@ -1,21 +1,27 @@
 // Pure analysis for the frozen published inventory. No network access here.
+import { Parser } from 'htmlparser2';
+
 export const production = 'https://toolelse.com';
 
-const named = { quot: '"', apos: "'", lt: '<', gt: '>', amp: '&' };
-const decode = value => value.replace(/&(?:#x([\da-f]+)|#(\d+)|(quot|apos|lt|gt|amp));/gi, (_, hex, decimal, name) =>
-  name ? named[name.toLowerCase()] : String.fromCodePoint(hex ? parseInt(hex, 16) : Number(decimal)));
-// Quoted, unquoted and valueless attributes. The first occurrence wins, as in browsers.
-function attributes(source) {
-  const found = {};
-  for (const [, name, double, single, bare] of source.matchAll(/([^\s=<>"'/]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'>]+)))?/g)) {
-    found[name.toLowerCase()] ??= decode(double ?? single ?? bare ?? '');
-  }
-  return found;
-}
-const tags = (html, name) => [...html.matchAll(new RegExp(`<${name}(?=[\\s/>])((?:"[^"]*"|'[^']*'|[^>"'])*)>`, 'gi'))].map(m => attributes(m[1]));
 const hasToken = (value, token) => (value ?? '').toLowerCase().split(/\s+/).includes(token);
 const isAlternate = link => hasToken(link.rel, 'alternate') && 'hreflang' in link;
-const blocksIndexing = value => /\b(?:noindex|none)\b/i.test(value ?? '');
+
+// X-Robots-Tag directives may be scoped to one crawler. Repeated headers arrive joined by commas,
+// so an unscoped directive after another crawler's scope is ambiguous rather than proven.
+const valueDirectives = new Set(['unavailable_after', 'max-snippet', 'max-image-preview', 'max-video-preview']);
+export function headerBlocksIndexing(header) {
+  let scope = null, ambiguous = false;
+  for (const part of (header ?? '').toLowerCase().split(',')) {
+    const [, name, rest] = part.match(/^\s*([\w-]+)\s*:\s*(.*)$/) ?? [];
+    const scoped = name && !valueDirectives.has(name);
+    if (scoped) scope = name;
+    if (!/^\s*(?:noindex|none)\s*$/.test(scoped ? rest : part)) continue;
+    if (scope === null || scope === 'googlebot') return 'yes';
+    if (!scoped) ambiguous = true;
+  }
+  return ambiguous ? 'ambiguous' : 'no';
+}
+const metaBlocksIndexing = value => /\b(?:noindex|none)\b/i.test(value ?? '');
 
 export const isChinese = path => path === '/zh-hant' || path.startsWith('/zh-hant/');
 export const partnerOf = path => path === '/' ? '/zh-hant'
@@ -42,44 +48,71 @@ const alternatesMatch = (entries, path) => {
 };
 
 export function parseSitemap(xml) {
-  return [...xml.matchAll(/<url>([\s\S]*?)<\/url>/g)].map(([, entry]) => {
-    const loc = decode(entry.match(/<loc>([\s\S]*?)<\/loc>/)?.[1].trim() ?? '');
-    const absolute = loc.startsWith(production + '/') || loc === production;
-    return { loc, path: (absolute && toPath(loc)) || loc, alternates: alternateEntries(tags(entry, 'xhtml:link')) };
+  const entries = [], stack = [];
+  let entry = null;
+  const parser = new Parser({
+    onopentag(name, attributes) {
+      stack.push(name);
+      if (stack.join('>') === 'urlset>url') entries.push(entry = { loc: '', links: [] });
+      else if (entry && name === 'xhtml:link') entry.links.push(attributes);
+    },
+    ontext(text) { if (stack.join('>') === 'urlset>url>loc') entry.loc += text; },
+    onclosetag(name) { stack.pop(); if (name === 'url') entry = null; },
+    onerror(error) { throw error; },
+  }, { xmlMode: true });
+  parser.end(xml);
+  if (!entries.length) throw Error('no sitemap entries found');
+  return entries.map(({ loc, links }) => {
+    const path = toPath(loc.trim());
+    // Only the exact absolute URL counts as a listing; anything else keeps its raw value.
+    return { loc: loc.trim(), path: path && sameUrl(loc.trim(), path) ? path : null, alternates: alternateEntries(links) };
   });
 }
 
-export function parsePage(path, { status, location = null, robotsHeader = null, html }) {
-  // Serialized framework data and comments are not links a crawler can follow.
-  const markup = html.replace(/<!--[\s\S]*?-->/g, '').replace(/<(script|style|template|textarea|title|iframe)\b[\s\S]*?<\/\1>/gi, '');
-  const main = markup.match(/<main\b[\s\S]*<\/main>/i)?.[0] ?? '';
-  const links = tags(markup, 'link');
-  const targets = source => {
-    const found = { sameLanguage: new Set(), languageSwitch: new Set() };
-    for (const anchor of tags(source, 'a')) {
-      const target = anchor.href && toPath(anchor.href, production + path);
-      if (!target || target === path) continue;
-      found[isChinese(target) === isChinese(path) ? 'sameLanguage' : 'languageSwitch'].add(target);
+export function parsePage(path, { status, contentType = null, location = null, robotsHeader = null, html }) {
+  const found = { link: [], meta: [], html: [], h1: [], anchor: [], mainAnchor: [], base: [] };
+  let main = 0, template = 0;
+  const parser = new Parser({
+    onopentag(name, attributes) {
+      if (name === 'template') template++;
+      if (template) return;
+      if (name === 'main') main++;
+      if (name === 'a') { found.anchor.push(attributes); if (main) found.mainAnchor.push(attributes); }
+      else if (Object.hasOwn(found, name)) found[name].push(attributes);
+    },
+    onclosetag(name) {
+      if (name === 'template') template--;
+      else if (name === 'main' && !template) main--;
+    },
+  });
+  parser.end(html);
+
+  const base = new URL(found.base[0]?.href ?? path, production + path).href;
+  const targets = anchors => {
+    const split = { sameLanguage: new Set(), languageSwitch: new Set() };
+    for (const { href } of anchors) {
+      const target = href && toPath(href, base);
+      if (target && target !== path) split[isChinese(target) === isChinese(path) ? 'sameLanguage' : 'languageSwitch'].add(target);
     }
-    return found;
+    return split;
   };
-  const all = targets(markup);
+  const all = targets(found.anchor);
   return {
-    path, status, location, robotsHeader,
-    robotsMeta: tags(markup, 'meta').filter(m => /^(robots|googlebot)$/i.test(m.name ?? '')).map(m => m.content).join(', ') || null,
-    canonical: links.filter(l => hasToken(l.rel, 'canonical')).map(l => l.href ?? ''),
-    alternates: alternateEntries(links),
-    lang: tags(markup, 'html')[0]?.lang ?? null,
-    h1: tags(markup, 'h1').length,
+    path, status, contentType, location, robotsHeader,
+    robotsMeta: found.meta.filter(m => /^(robots|googlebot)$/i.test(m.name ?? '')).map(m => m.content).join(', ') || null,
+    canonical: found.link.filter(l => hasToken(l.rel, 'canonical')).map(l => l.href ?? ''),
+    alternates: alternateEntries(found.link),
+    lang: found.html[0]?.lang ?? null,
+    h1: found.h1.length,
     links: [...all.sameLanguage].sort(),
-    contextualLinks: [...targets(main).sameLanguage].sort(),
+    contextualLinks: [...targets(found.mainAnchor).sameLanguage].sort(),
     languageLinks: [...all.languageSwitch].sort(),
   };
 }
 
 // Google uses the group naming its crawler, otherwise the wildcard group.
 // Within it the longest matching rule wins, and Allow wins ties.
-export function robotsAllows(robots, path, agent = 'googlebot') {
+function robotsRules(robots, agent) {
   const groups = [];
   let group = null, inRules = true;
   for (const line of robots.split(/\r?\n/)) {
@@ -94,17 +127,25 @@ export function robotsAllows(robots, path, agent = 'googlebot') {
     }
   }
   const specific = groups.filter(g => g.agents.includes(agent));
-  const rules = (specific.length ? specific : groups.filter(g => g.agents.includes('*'))).flatMap(g => g.rules);
+  return (specific.length ? specific : groups.filter(g => g.agents.includes('*'))).flatMap(g => g.rules);
+}
+export function robotsAllows(robots, path, agent = 'googlebot') {
   let best = { length: -1, allow: true };
-  for (const { allow, value } of rules) {
+  for (const { allow, value } of robotsRules(robots, agent)) {
     const pattern = new RegExp('^' + value.replace(/[.+?^{}()|[\]\\]/g, '\\$&').replaceAll('*', '.*').replace(/\$(?!$)/g, '\\$'));
     if (pattern.test(path) && (value.length > best.length || (value.length === best.length && allow))) best = { length: value.length, allow };
   }
   return best.allow;
 }
 const crawlers = ['googlebot', '*'];
-// One made-up path proves the whole prefix is blocked, not just today's endpoints.
-const apiPaths = ['/api/', '/api/health', '/api/discover', '/api/events', '/api/events/v2', '/api/unlisted-audit-path'];
+// Sampling paths cannot prove a prefix is closed. Require a rule covering all of /api/
+// and no Allow rule that could reopen part of it.
+export function apiExcluded(robots, agent) {
+  const rules = robotsRules(robots, agent);
+  return rules.some(({ allow, value }) => !allow && ['/', '/api', '/api/', '/api*', '/api/*'].includes(value))
+    && !robotsAllows(robots, '/api/', agent)
+    && !rules.some(({ allow, value }) => allow && (value.startsWith('/api') || /[*$]/.test(value)));
+}
 
 export function linkGraph(pages) {
   const byPath = new Map(pages.map(page => [page.path, page]));
@@ -128,17 +169,21 @@ export function linkGraph(pages) {
   }]));
 }
 
+const isHtml = page => /^text\/html\b/i.test(page.contentType ?? '');
+
 // `sitemap` or `robots` is null when it could not be read. That is a failure, and
 // the checks depending on it are reported as unverified instead of being skipped silently.
 export function auditInventory({ frozenPaths, sitemap, robots, pages, excluded = [] }) {
   const failures = [];
   const fail = (path, check, detail) => failures.push({ path, check, detail: String(detail) });
   const byPath = new Map(pages.map(page => [page.path, page]));
-  const listed = (sitemap ?? []).map(entry => entry.path);
-  const sitemapByPath = new Map((sitemap ?? []).map(entry => [entry.path, entry]));
+  const valid = (sitemap ?? []).filter(entry => entry.path !== null);
+  const listed = valid.map(entry => entry.path);
+  const sitemapByPath = new Map(valid.map(entry => [entry.path, entry]));
 
   if (!sitemap) fail('/sitemap.xml', 'unverified', 'sitemap membership and sitemap language pairs were not checked');
   else {
+    for (const entry of sitemap) if (entry.path === null) fail(entry.loc, 'sitemap-invalid', 'not an exact absolute production URL');
     for (const path of new Set(listed.filter((p, i) => listed.indexOf(p) !== i))) fail(path, 'sitemap-duplicate', 'listed more than once');
     for (const path of frozenPaths) if (!sitemapByPath.has(path)) fail(path, 'sitemap-missing', 'frozen path not in sitemap');
     for (const path of new Set(listed)) if (!frozenPaths.includes(path)) fail(path, 'sitemap-unexpected', 'not in frozen inventory');
@@ -146,7 +191,7 @@ export function auditInventory({ frozenPaths, sitemap, robots, pages, excluded =
   const blockedFor = path => crawlers.filter(agent => !robotsAllows(robots, path, agent));
   if (robots === null) fail('/robots.txt', 'unverified', 'crawl permissions were not checked');
   else {
-    for (const path of apiPaths) if (blockedFor(path).length !== crawlers.length) fail(path, 'robots', 'API path is crawlable');
+    for (const agent of crawlers) if (!apiExcluded(robots, agent)) fail('/api/', 'robots', 'exclusion of every API path is not proven for ' + agent);
     if (!robots.split(/\r?\n/).some(line => line.trim().toLowerCase() === `sitemap: ${production}/sitemap.xml`)) fail('/robots.txt', 'robots', 'missing sitemap declaration');
   }
 
@@ -156,7 +201,8 @@ export function auditInventory({ frozenPaths, sitemap, robots, pages, excluded =
     if (!page || page.error) { fail(path, 'fetch', page?.error ?? 'no observation'); continue; }
     if (page.status !== 200) { fail(path, 'status', `${page.status}${page.location ? ' -> ' + page.location : ''}`); continue; }
     if (robots !== null && blockedFor(path).length) fail(path, 'robots', 'blocked for ' + blockedFor(path).join(', '));
-    if (blocksIndexing(page.robotsHeader) || blocksIndexing(page.robotsMeta)) fail(path, 'noindex', page.robotsHeader ?? page.robotsMeta);
+    if (!isHtml(page)) fail(path, 'content-type', page.contentType);
+    if (headerBlocksIndexing(page.robotsHeader) !== 'no' || metaBlocksIndexing(page.robotsMeta)) fail(path, 'noindex', page.robotsHeader ?? page.robotsMeta);
     if (page.canonical.length !== 1 || !sameUrl(page.canonical[0], path)) fail(path, 'canonical', page.canonical.join(', ') || 'missing');
     if (page.lang !== (isChinese(path) ? 'zh-Hant' : 'en')) fail(path, 'lang', page.lang);
     if (page.h1 !== 1) fail(path, 'h1', page.h1);
@@ -172,7 +218,7 @@ export function auditInventory({ frozenPaths, sitemap, robots, pages, excluded =
   }
   for (const page of excluded) {
     if (page.error) fail(page.path, 'excluded-fetch', page.error);
-    else if (page.status === 200 && !blocksIndexing(page.robotsHeader) && !blocksIndexing(page.robotsMeta)) fail(page.path, 'excluded-indexable', 'missing noindex');
+    else if (page.status === 200 && headerBlocksIndexing(page.robotsHeader) !== 'yes' && !metaBlocksIndexing(page.robotsMeta)) fail(page.path, 'excluded-indexable', 'missing noindex');
     else if (![200, 404].includes(page.status)) fail(page.path, 'excluded-status', page.status);
     if (sitemapByPath.has(page.path)) fail(page.path, 'excluded-in-sitemap', 'must not be published');
   }

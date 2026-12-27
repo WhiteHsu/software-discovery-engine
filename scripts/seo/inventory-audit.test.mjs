@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { auditInventory, linkGraph, parsePage, parseSitemap, partnerOf, robotsAllows, toPath } from './inventory-audit.mjs';
+import { apiExcluded, auditInventory, headerBlocksIndexing, linkGraph, parsePage, parseSitemap, partnerOf, robotsAllows, toPath } from './inventory-audit.mjs';
 
 const origin = 'https://toolelse.com';
 const inventory = JSON.parse(readFileSync(new URL('./frozen-inventory.json', import.meta.url), 'utf8'));
@@ -21,7 +21,7 @@ const sitemapOf = paths => parseSitemap('<urlset>' + paths.map(p => {
 }).join('') + '</urlset>');
 const links = { '/': ['/escape/a'], '/zh-hant': ['/zh-hant/escape/a'] };
 function site(overrides = {}) {
-  return frozenPaths.map(path => parsePage(path, { status: 200, html: html(path, { links: links[path] }), ...overrides[path] }));
+  return frozenPaths.map(path => parsePage(path, { status: 200, contentType: 'text/html; charset=utf-8', html: html(path, { links: links[path] }), ...overrides[path] }));
 }
 const audit = (overrides, extra = {}) => auditInventory({ frozenPaths, sitemap: sitemapOf(frozenPaths), robots, pages: site(overrides), ...extra });
 const checks = result => result.failures.map(f => f.path + ' ' + f.check);
@@ -101,22 +101,31 @@ test('alternates need rel=alternate, absolute URLs and no conflicting duplicate'
   for (const [name, body] of Object.entries(bad)) assert.ok(checks(audit({ '/escape/a': { status: 200, html: body } })).includes('/escape/a hreflang'), name);
 });
 
-test('sitemap entries need absolute URLs and rel=alternate', () => {
-  const relative = parseSitemap('<url><loc>/escape/a</loc></url>');
-  assert.ok(checks(audit({}, { sitemap: [...sitemapOf(frozenPaths), ...relative].filter(e => e.loc !== origin + '/escape/a') })).includes('/escape/a hreflang-sitemap'));
-  const noRel = parseSitemap(`<url><loc>${origin}/escape/a</loc><xhtml:link hreflang="en" href="${origin}/escape/a"/></url>`);
+test('sitemap entries must be exact absolute URLs and alternates need rel', () => {
+  for (const loc of ['/escape/a', origin + '/escape/a#part', origin + '/escape/a?x=1', 'http://toolelse.com/escape/a']) {
+    const sitemap = sitemapOf(frozenPaths);
+    const entry = sitemap.find(e => e.path === '/escape/a');
+    Object.assign(entry, { loc, path: parseSitemap(`<urlset><url><loc>${loc}</loc></url></urlset>`)[0].path });
+    assert.deepEqual(checks(audit({}, { sitemap })), [loc + ' sitemap-invalid', '/escape/a sitemap-missing'], loc);
+  }
+  const noRel = parseSitemap(`<urlset><url><loc>${origin}/escape/a</loc><xhtml:link hreflang="en" href="${origin}/escape/a"/></url></urlset>`);
   assert.deepEqual(noRel[0].alternates, []);
+  assert.throws(() => parseSitemap('not a sitemap'));
 });
 
 test('Googlebot-specific blocks and partial API exclusions are caught', () => {
   assert.ok(checks(audit({}, { robots: robots + '\nUser-agent: Googlebot\nDisallow: /escape/\nDisallow: /api/\n' })).includes('/escape/a robots'));
-  assert.ok(checks(audit({}, { robots: robots.replace('Disallow: /api/', 'Disallow: /api/health') })).includes('/api/unlisted-audit-path robots'));
+  assert.ok(checks(audit({}, { robots: robots.replace('Disallow: /api/', 'Disallow: /api/health') })).includes('/api/ robots'));
+  assert.equal(apiExcluded(robots, 'googlebot'), true);
+  for (const rule of ['Allow: /api/discover/', 'Allow: /*/discover']) assert.deepEqual([...new Set(checks(audit({}, { robots: robots.replace('Disallow: /api/', 'Disallow: /api/\n' + rule) })))], ['/api/ robots'], rule);
 });
 
 test('unquoted attributes and raw-text elements are parsed like a browser', () => {
   assert.ok(checks(audit({ '/escape/a': { status: 200, html: html('/escape/a', { extraHead: '<meta name=robots content=noindex>' }) } })).includes('/escape/a noindex'));
   const page = parsePage('/escape/a', { status: 200, html: '<main><textarea><a href="/fake">t</a></textarea><a title="a > b" href=/real>r</a></main>' });
   assert.deepEqual(page.contextualLinks, ['/real']);
+  const inAttribute = { status: 200, html: html('/').replace('</main>', `<div data-html='<a href="/escape/a">x</a>'></div><template><a href="/escape/a">x</a></template></main>`) };
+  assert.deepEqual(checks(audit({ '/': inAttribute })), ['/escape/a unreachable', '/escape/a orphan']);
 });
 
 test('canonical must match exactly except for the homepage slash', () => {
@@ -139,6 +148,36 @@ test('the runner keeps observing pages and exits non-zero when every request fai
     assert.equal(report.pages.length, 96);
     assert.equal(report.failures.filter(f => f.check === 'status').length, 96);
     assert.ok(report.failures.some(f => f.check === 'smoke'));
+    assert.equal(process.exitCode, 1);
+  } finally { Object.assign(globalThis, { fetch }); console.log = log; process.exitCode = exitCode; }
+});
+
+test('a page served as another content type fails', () => {
+  assert.deepEqual(checks(audit({ '/escape/a': { contentType: 'text/plain' } })), ['/escape/a content-type']);
+});
+
+test('X-Robots-Tag scope decides whether Google is blocked', () => {
+  for (const [header, expected] of [
+    [null, 'no'], ['noindex', 'yes'], ['nofollow, none', 'yes'], ['googlebot: noindex', 'yes'], ['googlebot: nofollow, noindex', 'yes'],
+    ['bingbot: noindex', 'no'], ['bingbot: nofollow, noindex', 'ambiguous'], ['max-snippet: 20, noindex', 'yes'], ['index, follow', 'no'],
+  ]) assert.equal(headerBlocksIndexing(header), expected, header);
+  const privacy = robotsHeader => ({ path: '/privacy', status: 200, robotsMeta: null, robotsHeader });
+  assert.deepEqual(checks(audit({}, { excluded: [privacy('bingbot: noindex')] })), ['/privacy excluded-indexable']);
+  assert.deepEqual(checks(audit({}, { excluded: [privacy('noindex')] })), []);
+  assert.ok(checks(audit({ '/escape/a': { robotsHeader: 'bingbot: nofollow, noindex' } })).includes('/escape/a noindex'));
+});
+
+test('an unparseable sitemap is a recorded failure, not a crash', async () => {
+  const { fetch } = globalThis, { exitCode } = process, { log } = console;
+  globalThis.fetch = async url => String(url).endsWith('/sitemap.xml')
+    ? new Response('<html>error</html>', { headers: { 'content-type': 'application/xml' } })
+    : new Response(html('/'), { headers: { 'content-type': 'text/html' } });
+  console.log = () => {};
+  try {
+    const { runInventoryAudit } = await import('./run-inventory-audit.mjs');
+    const report = await runInventoryAudit();
+    assert.equal(report.pages.length, 96);
+    for (const path of ['/sitemap.xml', '/robots.txt']) assert.ok(report.failures.some(f => f.path === path && f.check === 'unverified'), path);
     assert.equal(process.exitCode, 1);
   } finally { Object.assign(globalThis, { fetch }); console.log = log; process.exitCode = exitCode; }
 });

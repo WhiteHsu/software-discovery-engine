@@ -7,7 +7,7 @@ const concurrency = 6;
 
 async function get(path) {
   const response = await fetch(production + path, { redirect: 'manual', signal: AbortSignal.timeout(30000) });
-  return { status: response.status, location: response.headers.get('location'), robotsHeader: response.headers.get('x-robots-tag'), html: await response.text() };
+  return { status: response.status, contentType: response.headers.get('content-type'), location: response.headers.get('location'), robotsHeader: response.headers.get('x-robots-tag'), html: await response.text() };
 }
 
 async function observe(paths) {
@@ -25,16 +25,19 @@ async function observe(paths) {
 export async function runInventoryAudit(outputFile, priorFailures = []) {
   const startedAt = new Date().toISOString();
   const unavailable = [];
-  const read = async path => {
+  const read = async (path, type, parse) => {
     try {
       const response = await get(path);
-      if (response.status === 200) return response.html;
-      unavailable.push({ path, check: 'fetch', detail: 'HTTP ' + response.status });
+      if (response.status !== 200) throw Error('HTTP ' + response.status);
+      if (!type.test(response.contentType ?? '')) throw Error('content type ' + response.contentType);
+      return parse(response.html);
     } catch (error) { unavailable.push({ path, check: 'fetch', detail: String(error) }); }
     return null;
   };
-  const [sitemapXml, robots] = await Promise.all([read('/sitemap.xml'), read('/robots.txt')]);
-  const sitemap = sitemapXml === null ? null : parseSitemap(sitemapXml);
+  const [sitemap, robots] = await Promise.all([
+    read('/sitemap.xml', /^(application|text)\/xml\b/i, parseSitemap),
+    read('/robots.txt', /^text\/plain\b/i, text => text),
+  ]);
   const pages = await observe(inventory.paths);
   const excluded = await observe(inventory.excluded);
   const audit = auditInventory({ frozenPaths: inventory.paths, sitemap, robots, pages, excluded });
