@@ -1,3 +1,4 @@
+import NotionMoveLinks from '@/components/NotionMoveLinks';
 import {meditationGuideComparison} from "@/lib/discovery/meditation-guide-comparison";
 import {writingGuideComparison} from "@/lib/discovery/writing-guide-comparison";
 import {noteGuideComparison} from "@/lib/discovery/note-guide-comparison";
@@ -67,5 +68,6 @@ export default async function Escape({params}:Props){
     </section>)}{!p.candidates.length&&<p>No curated candidates are available. Missing evidence is not treated as a passing constraint.</p>}</section>}
     <footer>Source checks describe individual claims, not hands-on testing or complete replacement guarantees.</footer>
   {portabilityRelatedSlugs.has(slug) && await publishedPortability().catch(() => false) && <p><Link href={portabilityPath}>What can you take with you when you switch note apps?</Link></p>}
+  <NotionMoveLinks slug={slug} language="en"/>
 </article>;
 }
