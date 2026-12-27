@@ -2,7 +2,9 @@ import assert from 'node:assert/strict';
 
 const production = 'https://toolelse.com';
 const pagePaths = ['/', '/software/affine', '/zh-hant/software/affine'];
-const preview = process.argv[2] ? new URL(process.argv[2]) : null;
+// `--inventory [output.json]` audits every frozen production URL instead of the smoke check.
+const fullInventory = process.argv[2] === '--inventory';
+const preview = process.argv[2] && !fullInventory ? new URL(process.argv[2]) : null;
 if (preview) {
   assert.match(preview.origin, /^https:\/\/software-discovery-engine-[a-z0-9-]+-whitehsus-projects\.vercel\.app$/);
   assert.equal(preview.href, preview.origin + '/', 'Expected a clean Vercel preview origin');
@@ -81,3 +83,4 @@ async function checkPreview() {
 
 if (preview) await checkPreview();
 else await checkProduction();
+if (fullInventory) await (await import('./seo/run-inventory-audit.mjs')).runInventoryAudit(process.argv[3]);

@@ -1,0 +1,5327 @@
+{
+ "origin": "https://toolelse.com",
+ "startedAt": "2026-12-27T14:10:08.532Z",
+ "finishedAt": "2026-12-27T14:10:47.603Z",
+ "frozen": 96,
+ "observed": 96,
+ "sitemapEntries": 96,
+ "failures": [],
+ "robots": "User-Agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: https://toolelse.com/sitemap.xml\n",
+ "sitemap": [
+  {
+   "path": "/",
+   "alternates": {
+    "en": "/",
+    "zh-Hant": "/zh-hant"
+   }
+  },
+  {
+   "path": "/escape/account-free-note-taking-apps",
+   "alternates": {
+    "en": "/escape/account-free-note-taking-apps",
+    "zh-Hant": "/zh-hant/escape/account-free-note-taking-apps"
+   }
+  },
+  {
+   "path": "/escape/grammarly-alternatives-without-a-subscription",
+   "alternates": {
+    "en": "/escape/grammarly-alternatives-without-a-subscription",
+    "zh-Hant": "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
+   }
+  },
+  {
+   "path": "/escape/meditation-apps-without-a-subscription",
+   "alternates": {
+    "en": "/escape/meditation-apps-without-a-subscription",
+    "zh-Hant": "/zh-hant/escape/meditation-apps-without-a-subscription"
+   }
+  },
+  {
+   "path": "/escape/notion-alternatives-without-ai",
+   "alternates": {
+    "en": "/escape/notion-alternatives-without-ai",
+    "zh-Hant": "/zh-hant/escape/notion-alternatives-without-ai"
+   }
+  },
+  {
+   "path": "/escape/notion-export-html-vs-markdown",
+   "alternates": {
+    "en": "/escape/notion-export-html-vs-markdown",
+    "zh-Hant": "/zh-hant/escape/notion-export-html-vs-markdown"
+   }
+  },
+  {
+   "path": "/escape/notion-export-missing-attachments-broken-links",
+   "alternates": {
+    "en": "/escape/notion-export-missing-attachments-broken-links",
+    "zh-Hant": "/zh-hant/escape/notion-export-missing-attachments-broken-links"
+   }
+  },
+  {
+   "path": "/escape/notion-to-obsidian-or-joplin",
+   "alternates": {
+    "en": "/escape/notion-to-obsidian-or-joplin",
+    "zh-Hant": "/zh-hant/escape/notion-to-obsidian-or-joplin"
+   }
+  },
+  {
+   "path": "/escape/offline-notion-alternatives",
+   "alternates": {
+    "en": "/escape/offline-notion-alternatives",
+    "zh-Hant": "/zh-hant/escape/offline-notion-alternatives"
+   }
+  },
+  {
+   "path": "/escape/pdf-editors-without-a-subscription",
+   "alternates": {
+    "en": "/escape/pdf-editors-without-a-subscription",
+    "zh-Hant": "/zh-hant/escape/pdf-editors-without-a-subscription"
+   }
+  },
+  {
+   "path": "/escape/photoshop-alternatives-without-a-subscription",
+   "alternates": {
+    "en": "/escape/photoshop-alternatives-without-a-subscription",
+    "zh-Hant": "/zh-hant/escape/photoshop-alternatives-without-a-subscription"
+   }
+  },
+  {
+   "path": "/escape/portable-personal-notes",
+   "alternates": {
+    "en": "/escape/portable-personal-notes",
+    "zh-Hant": "/zh-hant/escape/portable-personal-notes"
+   }
+  },
+  {
+   "path": "/escape/privacy-friendly-grammarly-alternatives",
+   "alternates": {
+    "en": "/escape/privacy-friendly-grammarly-alternatives",
+    "zh-Hant": "/zh-hant/escape/privacy-friendly-grammarly-alternatives"
+   }
+  },
+  {
+   "path": "/escape/productivity-apps-you-can-buy-once",
+   "alternates": {
+    "en": "/escape/productivity-apps-you-can-buy-once",
+    "zh-Hant": "/zh-hant/escape/productivity-apps-you-can-buy-once"
+   }
+  },
+  {
+   "path": "/escape/simple-notion-alternatives",
+   "alternates": {
+    "en": "/escape/simple-notion-alternatives",
+    "zh-Hant": "/zh-hant/escape/simple-notion-alternatives"
+   }
+  },
+  {
+   "path": "/escape/todoist-alternatives-with-a-one-time-purchase",
+   "alternates": {
+    "en": "/escape/todoist-alternatives-with-a-one-time-purchase",
+    "zh-Hant": "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase"
+   }
+  },
+  {
+   "path": "/hidden-gems",
+   "alternates": {
+    "en": "/hidden-gems",
+    "zh-Hant": "/zh-hant/hidden-gems"
+   }
+  },
+  {
+   "path": "/software/2do",
+   "alternates": {
+    "en": "/software/2do",
+    "zh-Hant": "/zh-hant/software/2do"
+   }
+  },
+  {
+   "path": "/software/affine",
+   "alternates": {
+    "en": "/software/affine",
+    "zh-Hant": "/zh-hant/software/affine"
+   }
+  },
+  {
+   "path": "/software/anytype",
+   "alternates": {
+    "en": "/software/anytype",
+    "zh-Hant": "/zh-hant/software/anytype"
+   }
+  },
+  {
+   "path": "/software/appflowy",
+   "alternates": {
+    "en": "/software/appflowy",
+    "zh-Hant": "/zh-hant/software/appflowy"
+   }
+  },
+  {
+   "path": "/software/foxit-pdf-editor",
+   "alternates": {
+    "en": "/software/foxit-pdf-editor",
+    "zh-Hant": "/zh-hant/software/foxit-pdf-editor"
+   }
+  },
+  {
+   "path": "/software/gimp",
+   "alternates": {
+    "en": "/software/gimp",
+    "zh-Hant": "/zh-hant/software/gimp"
+   }
+  },
+  {
+   "path": "/software/grazie-free-browser",
+   "alternates": {
+    "en": "/software/grazie-free-browser",
+    "zh-Hant": "/zh-hant/software/grazie-free-browser"
+   }
+  },
+  {
+   "path": "/software/healthy-minds-program",
+   "alternates": {
+    "en": "/software/healthy-minds-program",
+    "zh-Hant": "/zh-hant/software/healthy-minds-program"
+   }
+  },
+  {
+   "path": "/software/hemingway-classic",
+   "alternates": {
+    "en": "/software/hemingway-classic",
+    "zh-Hant": "/zh-hant/software/hemingway-classic"
+   }
+  },
+  {
+   "path": "/software/hemingway-free-web",
+   "alternates": {
+    "en": "/software/hemingway-free-web",
+    "zh-Hant": "/zh-hant/software/hemingway-free-web"
+   }
+  },
+  {
+   "path": "/software/insight-timer",
+   "alternates": {
+    "en": "/software/insight-timer",
+    "zh-Hant": "/zh-hant/software/insight-timer"
+   }
+  },
+  {
+   "path": "/software/joplin",
+   "alternates": {
+    "en": "/software/joplin",
+    "zh-Hant": "/zh-hant/software/joplin"
+   }
+  },
+  {
+   "path": "/software/krita",
+   "alternates": {
+    "en": "/software/krita",
+    "zh-Hant": "/zh-hant/software/krita"
+   }
+  },
+  {
+   "path": "/software/languagetool-local-cli-6-6",
+   "alternates": {
+    "en": "/software/languagetool-local-cli-6-6",
+    "zh-Hant": "/zh-hant/software/languagetool-local-cli-6-6"
+   }
+  },
+  {
+   "path": "/software/medito",
+   "alternates": {
+    "en": "/software/medito",
+    "zh-Hant": "/zh-hant/software/medito"
+   }
+  },
+  {
+   "path": "/software/obsidian",
+   "alternates": {
+    "en": "/software/obsidian",
+    "zh-Hant": "/zh-hant/software/obsidian"
+   }
+  },
+  {
+   "path": "/software/omnifocus",
+   "alternates": {
+    "en": "/software/omnifocus",
+    "zh-Hant": "/zh-hant/software/omnifocus"
+   }
+  },
+  {
+   "path": "/software/paint-net",
+   "alternates": {
+    "en": "/software/paint-net",
+    "zh-Hant": "/zh-hant/software/paint-net"
+   }
+  },
+  {
+   "path": "/software/pdf-xchange-editor",
+   "alternates": {
+    "en": "/software/pdf-xchange-editor",
+    "zh-Hant": "/zh-hant/software/pdf-xchange-editor"
+   }
+  },
+  {
+   "path": "/software/pdf24-creator",
+   "alternates": {
+    "en": "/software/pdf24-creator",
+    "zh-Hant": "/zh-hant/software/pdf24-creator"
+   }
+  },
+  {
+   "path": "/software/pdfgear",
+   "alternates": {
+    "en": "/software/pdfgear",
+    "zh-Hant": "/zh-hant/software/pdfgear"
+   }
+  },
+  {
+   "path": "/software/prowritingaid",
+   "alternates": {
+    "en": "/software/prowritingaid",
+    "zh-Hant": "/zh-hant/software/prowritingaid"
+   }
+  },
+  {
+   "path": "/software/real-write-passive-checker",
+   "alternates": {
+    "en": "/software/real-write-passive-checker",
+    "zh-Hant": "/zh-hant/software/real-write-passive-checker"
+   }
+  },
+  {
+   "path": "/software/sejda",
+   "alternates": {
+    "en": "/software/sejda",
+    "zh-Hant": "/zh-hant/software/sejda"
+   }
+  },
+  {
+   "path": "/software/simplenote",
+   "alternates": {
+    "en": "/software/simplenote",
+    "zh-Hant": "/zh-hant/software/simplenote"
+   }
+  },
+  {
+   "path": "/software/smiling-mind",
+   "alternates": {
+    "en": "/software/smiling-mind",
+    "zh-Hant": "/zh-hant/software/smiling-mind"
+   }
+  },
+  {
+   "path": "/software/standard-notes",
+   "alternates": {
+    "en": "/software/standard-notes",
+    "zh-Hant": "/zh-hant/software/standard-notes"
+   }
+  },
+  {
+   "path": "/software/stirling-pdf",
+   "alternates": {
+    "en": "/software/stirling-pdf",
+    "zh-Hant": "/zh-hant/software/stirling-pdf"
+   }
+  },
+  {
+   "path": "/software/things",
+   "alternates": {
+    "en": "/software/things",
+    "zh-Hant": "/zh-hant/software/things"
+   }
+  },
+  {
+   "path": "/software/vale-local-passive-3-24-0",
+   "alternates": {
+    "en": "/software/vale-local-passive-3-24-0",
+    "zh-Hant": "/zh-hant/software/vale-local-passive-3-24-0"
+   }
+  },
+  {
+   "path": "/software/write-good-local-library-1-0-8",
+   "alternates": {
+    "en": "/software/write-good-local-library-1-0-8",
+    "zh-Hant": "/zh-hant/software/write-good-local-library-1-0-8"
+   }
+  },
+  {
+   "path": "/zh-hant",
+   "alternates": {
+    "en": "/",
+    "zh-Hant": "/zh-hant"
+   }
+  },
+  {
+   "path": "/zh-hant/escape/account-free-note-taking-apps",
+   "alternates": {
+    "en": "/escape/account-free-note-taking-apps",
+    "zh-Hant": "/zh-hant/escape/account-free-note-taking-apps"
+   }
+  },
+  {
+   "path": "/zh-hant/escape/grammarly-alternatives-without-a-subscription",
+   "alternates": {
+    "en": "/escape/grammarly-alternatives-without-a-subscription",
+    "zh-Hant": "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
+   }
+  },
+  {
+   "path": "/zh-hant/escape/meditation-apps-without-a-subscription",
+   "alternates": {
+    "en": "/escape/meditation-apps-without-a-subscription",
+    "zh-Hant": "/zh-hant/escape/meditation-apps-without-a-subscription"
+   }
+  },
+  {
+   "path": "/zh-hant/escape/notion-alternatives-without-ai",
+   "alternates": {
+    "en": "/escape/notion-alternatives-without-ai",
+    "zh-Hant": "/zh-hant/escape/notion-alternatives-without-ai"
+   }
+  },
+  {
+   "path": "/zh-hant/escape/notion-export-html-vs-markdown",
+   "alternates": {
+    "en": "/escape/notion-export-html-vs-markdown",
+    "zh-Hant": "/zh-hant/escape/notion-export-html-vs-markdown"
+   }
+  },
+  {
+   "path": "/zh-hant/escape/notion-export-missing-attachments-broken-links",
+   "alternates": {
+    "en": "/escape/notion-export-missing-attachments-broken-links",
+    "zh-Hant": "/zh-hant/escape/notion-export-missing-attachments-broken-links"
+   }
+  },
+  {
+   "path": "/zh-hant/escape/notion-to-obsidian-or-joplin",
+   "alternates": {
+    "en": "/escape/notion-to-obsidian-or-joplin",
+    "zh-Hant": "/zh-hant/escape/notion-to-obsidian-or-joplin"
+   }
+  },
+  {
+   "path": "/zh-hant/escape/offline-notion-alternatives",
+   "alternates": {
+    "en": "/escape/offline-notion-alternatives",
+    "zh-Hant": "/zh-hant/escape/offline-notion-alternatives"
+   }
+  },
+  {
+   "path": "/zh-hant/escape/pdf-editors-without-a-subscription",
+   "alternates": {
+    "en": "/escape/pdf-editors-without-a-subscription",
+    "zh-Hant": "/zh-hant/escape/pdf-editors-without-a-subscription"
+   }
+  },
+  {
+   "path": "/zh-hant/escape/photoshop-alternatives-without-a-subscription",
+   "alternates": {
+    "en": "/escape/photoshop-alternatives-without-a-subscription",
+    "zh-Hant": "/zh-hant/escape/photoshop-alternatives-without-a-subscription"
+   }
+  },
+  {
+   "path": "/zh-hant/escape/portable-personal-notes",
+   "alternates": {
+    "en": "/escape/portable-personal-notes",
+    "zh-Hant": "/zh-hant/escape/portable-personal-notes"
+   }
+  },
+  {
+   "path": "/zh-hant/escape/privacy-friendly-grammarly-alternatives",
+   "alternates": {
+    "en": "/escape/privacy-friendly-grammarly-alternatives",
+    "zh-Hant": "/zh-hant/escape/privacy-friendly-grammarly-alternatives"
+   }
+  },
+  {
+   "path": "/zh-hant/escape/productivity-apps-you-can-buy-once",
+   "alternates": {
+    "en": "/escape/productivity-apps-you-can-buy-once",
+    "zh-Hant": "/zh-hant/escape/productivity-apps-you-can-buy-once"
+   }
+  },
+  {
+   "path": "/zh-hant/escape/simple-notion-alternatives",
+   "alternates": {
+    "en": "/escape/simple-notion-alternatives",
+    "zh-Hant": "/zh-hant/escape/simple-notion-alternatives"
+   }
+  },
+  {
+   "path": "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase",
+   "alternates": {
+    "en": "/escape/todoist-alternatives-with-a-one-time-purchase",
+    "zh-Hant": "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase"
+   }
+  },
+  {
+   "path": "/zh-hant/hidden-gems",
+   "alternates": {
+    "en": "/hidden-gems",
+    "zh-Hant": "/zh-hant/hidden-gems"
+   }
+  },
+  {
+   "path": "/zh-hant/software/2do",
+   "alternates": {
+    "en": "/software/2do",
+    "zh-Hant": "/zh-hant/software/2do"
+   }
+  },
+  {
+   "path": "/zh-hant/software/affine",
+   "alternates": {
+    "en": "/software/affine",
+    "zh-Hant": "/zh-hant/software/affine"
+   }
+  },
+  {
+   "path": "/zh-hant/software/anytype",
+   "alternates": {
+    "en": "/software/anytype",
+    "zh-Hant": "/zh-hant/software/anytype"
+   }
+  },
+  {
+   "path": "/zh-hant/software/appflowy",
+   "alternates": {
+    "en": "/software/appflowy",
+    "zh-Hant": "/zh-hant/software/appflowy"
+   }
+  },
+  {
+   "path": "/zh-hant/software/foxit-pdf-editor",
+   "alternates": {
+    "en": "/software/foxit-pdf-editor",
+    "zh-Hant": "/zh-hant/software/foxit-pdf-editor"
+   }
+  },
+  {
+   "path": "/zh-hant/software/gimp",
+   "alternates": {
+    "en": "/software/gimp",
+    "zh-Hant": "/zh-hant/software/gimp"
+   }
+  },
+  {
+   "path": "/zh-hant/software/grazie-free-browser",
+   "alternates": {
+    "en": "/software/grazie-free-browser",
+    "zh-Hant": "/zh-hant/software/grazie-free-browser"
+   }
+  },
+  {
+   "path": "/zh-hant/software/healthy-minds-program",
+   "alternates": {
+    "en": "/software/healthy-minds-program",
+    "zh-Hant": "/zh-hant/software/healthy-minds-program"
+   }
+  },
+  {
+   "path": "/zh-hant/software/hemingway-classic",
+   "alternates": {
+    "en": "/software/hemingway-classic",
+    "zh-Hant": "/zh-hant/software/hemingway-classic"
+   }
+  },
+  {
+   "path": "/zh-hant/software/hemingway-free-web",
+   "alternates": {
+    "en": "/software/hemingway-free-web",
+    "zh-Hant": "/zh-hant/software/hemingway-free-web"
+   }
+  },
+  {
+   "path": "/zh-hant/software/insight-timer",
+   "alternates": {
+    "en": "/software/insight-timer",
+    "zh-Hant": "/zh-hant/software/insight-timer"
+   }
+  },
+  {
+   "path": "/zh-hant/software/joplin",
+   "alternates": {
+    "en": "/software/joplin",
+    "zh-Hant": "/zh-hant/software/joplin"
+   }
+  },
+  {
+   "path": "/zh-hant/software/krita",
+   "alternates": {
+    "en": "/software/krita",
+    "zh-Hant": "/zh-hant/software/krita"
+   }
+  },
+  {
+   "path": "/zh-hant/software/languagetool-local-cli-6-6",
+   "alternates": {
+    "en": "/software/languagetool-local-cli-6-6",
+    "zh-Hant": "/zh-hant/software/languagetool-local-cli-6-6"
+   }
+  },
+  {
+   "path": "/zh-hant/software/medito",
+   "alternates": {
+    "en": "/software/medito",
+    "zh-Hant": "/zh-hant/software/medito"
+   }
+  },
+  {
+   "path": "/zh-hant/software/obsidian",
+   "alternates": {
+    "en": "/software/obsidian",
+    "zh-Hant": "/zh-hant/software/obsidian"
+   }
+  },
+  {
+   "path": "/zh-hant/software/omnifocus",
+   "alternates": {
+    "en": "/software/omnifocus",
+    "zh-Hant": "/zh-hant/software/omnifocus"
+   }
+  },
+  {
+   "path": "/zh-hant/software/paint-net",
+   "alternates": {
+    "en": "/software/paint-net",
+    "zh-Hant": "/zh-hant/software/paint-net"
+   }
+  },
+  {
+   "path": "/zh-hant/software/pdf-xchange-editor",
+   "alternates": {
+    "en": "/software/pdf-xchange-editor",
+    "zh-Hant": "/zh-hant/software/pdf-xchange-editor"
+   }
+  },
+  {
+   "path": "/zh-hant/software/pdf24-creator",
+   "alternates": {
+    "en": "/software/pdf24-creator",
+    "zh-Hant": "/zh-hant/software/pdf24-creator"
+   }
+  },
+  {
+   "path": "/zh-hant/software/pdfgear",
+   "alternates": {
+    "en": "/software/pdfgear",
+    "zh-Hant": "/zh-hant/software/pdfgear"
+   }
+  },
+  {
+   "path": "/zh-hant/software/prowritingaid",
+   "alternates": {
+    "en": "/software/prowritingaid",
+    "zh-Hant": "/zh-hant/software/prowritingaid"
+   }
+  },
+  {
+   "path": "/zh-hant/software/real-write-passive-checker",
+   "alternates": {
+    "en": "/software/real-write-passive-checker",
+    "zh-Hant": "/zh-hant/software/real-write-passive-checker"
+   }
+  },
+  {
+   "path": "/zh-hant/software/sejda",
+   "alternates": {
+    "en": "/software/sejda",
+    "zh-Hant": "/zh-hant/software/sejda"
+   }
+  },
+  {
+   "path": "/zh-hant/software/simplenote",
+   "alternates": {
+    "en": "/software/simplenote",
+    "zh-Hant": "/zh-hant/software/simplenote"
+   }
+  },
+  {
+   "path": "/zh-hant/software/smiling-mind",
+   "alternates": {
+    "en": "/software/smiling-mind",
+    "zh-Hant": "/zh-hant/software/smiling-mind"
+   }
+  },
+  {
+   "path": "/zh-hant/software/standard-notes",
+   "alternates": {
+    "en": "/software/standard-notes",
+    "zh-Hant": "/zh-hant/software/standard-notes"
+   }
+  },
+  {
+   "path": "/zh-hant/software/stirling-pdf",
+   "alternates": {
+    "en": "/software/stirling-pdf",
+    "zh-Hant": "/zh-hant/software/stirling-pdf"
+   }
+  },
+  {
+   "path": "/zh-hant/software/things",
+   "alternates": {
+    "en": "/software/things",
+    "zh-Hant": "/zh-hant/software/things"
+   }
+  },
+  {
+   "path": "/zh-hant/software/vale-local-passive-3-24-0",
+   "alternates": {
+    "en": "/software/vale-local-passive-3-24-0",
+    "zh-Hant": "/zh-hant/software/vale-local-passive-3-24-0"
+   }
+  },
+  {
+   "path": "/zh-hant/software/write-good-local-library-1-0-8",
+   "alternates": {
+    "en": "/software/write-good-local-library-1-0-8",
+    "zh-Hant": "/zh-hant/software/write-good-local-library-1-0-8"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "cohort": "rest",
+   "path": "/",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com"
+   ],
+   "alternates": {
+    "en": "/",
+    "zh-Hant": "/zh-hant"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com",
+    "https://toolelse.com/zh-hant"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/escape/account-free-note-taking-apps",
+    "/escape/grammarly-alternatives-without-a-subscription",
+    "/escape/meditation-apps-without-a-subscription",
+    "/escape/notion-alternatives-without-ai",
+    "/escape/offline-notion-alternatives",
+    "/escape/pdf-editors-without-a-subscription",
+    "/escape/photoshop-alternatives-without-a-subscription",
+    "/escape/privacy-friendly-grammarly-alternatives",
+    "/escape/productivity-apps-you-can-buy-once",
+    "/escape/simple-notion-alternatives",
+    "/escape/todoist-alternatives-with-a-one-time-purchase",
+    "/hidden-gems",
+    "/privacy",
+    "/software/affine"
+   ],
+   "contextualLinks": [
+    "/escape/account-free-note-taking-apps",
+    "/escape/grammarly-alternatives-without-a-subscription",
+    "/escape/meditation-apps-without-a-subscription",
+    "/escape/notion-alternatives-without-ai",
+    "/escape/offline-notion-alternatives",
+    "/escape/pdf-editors-without-a-subscription",
+    "/escape/photoshop-alternatives-without-a-subscription",
+    "/escape/privacy-friendly-grammarly-alternatives",
+    "/escape/productivity-apps-you-can-buy-once",
+    "/escape/simple-notion-alternatives",
+    "/escape/todoist-alternatives-with-a-one-time-purchase",
+    "/hidden-gems",
+    "/software/affine"
+   ],
+   "languageLinks": [
+    "/zh-hant"
+   ],
+   "fetchedAt": "2026-12-27T14:10:14.951Z",
+   "depth": 0,
+   "incoming": [
+    "/escape/account-free-note-taking-apps",
+    "/escape/grammarly-alternatives-without-a-subscription",
+    "/escape/meditation-apps-without-a-subscription",
+    "/escape/notion-alternatives-without-ai",
+    "/escape/notion-export-html-vs-markdown",
+    "/escape/notion-export-missing-attachments-broken-links",
+    "/escape/notion-to-obsidian-or-joplin",
+    "/escape/offline-notion-alternatives",
+    "/escape/pdf-editors-without-a-subscription",
+    "/escape/photoshop-alternatives-without-a-subscription",
+    "/escape/portable-personal-notes",
+    "/escape/privacy-friendly-grammarly-alternatives",
+    "/escape/productivity-apps-you-can-buy-once",
+    "/escape/simple-notion-alternatives",
+    "/escape/todoist-alternatives-with-a-one-time-purchase",
+    "/hidden-gems",
+    "/software/2do",
+    "/software/affine",
+    "/software/anytype",
+    "/software/appflowy",
+    "/software/foxit-pdf-editor",
+    "/software/gimp",
+    "/software/grazie-free-browser",
+    "/software/healthy-minds-program",
+    "/software/hemingway-classic",
+    "/software/hemingway-free-web",
+    "/software/insight-timer",
+    "/software/joplin",
+    "/software/krita",
+    "/software/languagetool-local-cli-6-6",
+    "/software/medito",
+    "/software/obsidian",
+    "/software/omnifocus",
+    "/software/paint-net",
+    "/software/pdf-xchange-editor",
+    "/software/pdf24-creator",
+    "/software/pdfgear",
+    "/software/prowritingaid",
+    "/software/real-write-passive-checker",
+    "/software/sejda",
+    "/software/simplenote",
+    "/software/smiling-mind",
+    "/software/standard-notes",
+    "/software/stirling-pdf",
+    "/software/things",
+    "/software/vale-local-passive-3-24-0",
+    "/software/write-good-local-library-1-0-8"
+   ],
+   "incomingContextual": [
+    "/escape/account-free-note-taking-apps",
+    "/escape/grammarly-alternatives-without-a-subscription",
+    "/escape/meditation-apps-without-a-subscription",
+    "/escape/notion-alternatives-without-ai",
+    "/escape/offline-notion-alternatives",
+    "/escape/pdf-editors-without-a-subscription",
+    "/escape/photoshop-alternatives-without-a-subscription",
+    "/escape/privacy-friendly-grammarly-alternatives",
+    "/escape/productivity-apps-you-can-buy-once",
+    "/escape/simple-notion-alternatives",
+    "/escape/todoist-alternatives-with-a-one-time-purchase",
+    "/hidden-gems",
+    "/software/2do",
+    "/software/affine",
+    "/software/anytype",
+    "/software/appflowy",
+    "/software/foxit-pdf-editor",
+    "/software/gimp",
+    "/software/grazie-free-browser",
+    "/software/healthy-minds-program",
+    "/software/hemingway-classic",
+    "/software/hemingway-free-web",
+    "/software/insight-timer",
+    "/software/joplin",
+    "/software/krita",
+    "/software/languagetool-local-cli-6-6",
+    "/software/medito",
+    "/software/obsidian",
+    "/software/omnifocus",
+    "/software/paint-net",
+    "/software/pdf-xchange-editor",
+    "/software/pdf24-creator",
+    "/software/pdfgear",
+    "/software/prowritingaid",
+    "/software/real-write-passive-checker",
+    "/software/sejda",
+    "/software/simplenote",
+    "/software/smiling-mind",
+    "/software/standard-notes",
+    "/software/stirling-pdf",
+    "/software/things",
+    "/software/vale-local-passive-3-24-0",
+    "/software/write-good-local-library-1-0-8"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/escape/account-free-note-taking-apps",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/escape/account-free-note-taking-apps"
+   ],
+   "alternates": {
+    "en": "/escape/account-free-note-taking-apps",
+    "zh-Hant": "/zh-hant/escape/account-free-note-taking-apps"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/account-free-note-taking-apps",
+    "https://toolelse.com/zh-hant/escape/account-free-note-taking-apps"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/portable-personal-notes",
+    "/privacy",
+    "/software/affine",
+    "/software/obsidian",
+    "/software/standard-notes"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/portable-personal-notes",
+    "/software/affine",
+    "/software/obsidian",
+    "/software/standard-notes"
+   ],
+   "languageLinks": [
+    "/zh-hant/escape/account-free-note-taking-apps"
+   ],
+   "fetchedAt": "2026-12-27T14:10:14.952Z",
+   "depth": 1,
+   "incoming": [
+    "/",
+    "/software/affine",
+    "/software/obsidian",
+    "/software/standard-notes"
+   ],
+   "incomingContextual": [
+    "/",
+    "/software/affine",
+    "/software/obsidian",
+    "/software/standard-notes"
+   ]
+  },
+  {
+   "cohort": "B",
+   "path": "/escape/grammarly-alternatives-without-a-subscription",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "alternates": {
+    "en": "/escape/grammarly-alternatives-without-a-subscription",
+    "zh-Hant": "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/grammarly-alternatives-without-a-subscription",
+    "https://toolelse.com/zh-hant/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/privacy",
+    "/software/grazie-free-browser",
+    "/software/hemingway-classic",
+    "/software/hemingway-free-web",
+    "/software/prowritingaid",
+    "/software/real-write-passive-checker"
+   ],
+   "contextualLinks": [
+    "/",
+    "/software/grazie-free-browser",
+    "/software/hemingway-classic",
+    "/software/hemingway-free-web",
+    "/software/prowritingaid",
+    "/software/real-write-passive-checker"
+   ],
+   "languageLinks": [
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "fetchedAt": "2026-12-27T14:10:14.953Z",
+   "depth": 1,
+   "incoming": [
+    "/",
+    "/software/grazie-free-browser",
+    "/software/hemingway-classic",
+    "/software/hemingway-free-web",
+    "/software/prowritingaid",
+    "/software/real-write-passive-checker"
+   ],
+   "incomingContextual": [
+    "/",
+    "/software/grazie-free-browser",
+    "/software/hemingway-classic",
+    "/software/hemingway-free-web",
+    "/software/prowritingaid",
+    "/software/real-write-passive-checker"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/escape/meditation-apps-without-a-subscription",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/escape/meditation-apps-without-a-subscription"
+   ],
+   "alternates": {
+    "en": "/escape/meditation-apps-without-a-subscription",
+    "zh-Hant": "/zh-hant/escape/meditation-apps-without-a-subscription"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/meditation-apps-without-a-subscription",
+    "https://toolelse.com/zh-hant/escape/meditation-apps-without-a-subscription"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/privacy",
+    "/software/healthy-minds-program",
+    "/software/insight-timer",
+    "/software/medito",
+    "/software/smiling-mind"
+   ],
+   "contextualLinks": [
+    "/",
+    "/software/healthy-minds-program",
+    "/software/insight-timer",
+    "/software/medito",
+    "/software/smiling-mind"
+   ],
+   "languageLinks": [
+    "/zh-hant/escape/meditation-apps-without-a-subscription"
+   ],
+   "fetchedAt": "2026-12-27T14:10:14.956Z",
+   "depth": 1,
+   "incoming": [
+    "/",
+    "/software/healthy-minds-program",
+    "/software/insight-timer",
+    "/software/medito",
+    "/software/smiling-mind"
+   ],
+   "incomingContextual": [
+    "/",
+    "/software/healthy-minds-program",
+    "/software/insight-timer",
+    "/software/medito",
+    "/software/smiling-mind"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/escape/notion-alternatives-without-ai",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/escape/notion-alternatives-without-ai"
+   ],
+   "alternates": {
+    "en": "/escape/notion-alternatives-without-ai",
+    "zh-Hant": "/zh-hant/escape/notion-alternatives-without-ai"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/notion-alternatives-without-ai",
+    "https://toolelse.com/zh-hant/escape/notion-alternatives-without-ai"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/offline-notion-alternatives",
+    "/privacy",
+    "/software/affine",
+    "/software/anytype",
+    "/software/appflowy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/offline-notion-alternatives",
+    "/software/affine",
+    "/software/anytype",
+    "/software/appflowy"
+   ],
+   "languageLinks": [
+    "/zh-hant/escape/notion-alternatives-without-ai"
+   ],
+   "fetchedAt": "2026-12-27T14:10:14.957Z",
+   "depth": 1,
+   "incoming": [
+    "/",
+    "/software/affine",
+    "/software/anytype",
+    "/software/appflowy"
+   ],
+   "incomingContextual": [
+    "/",
+    "/software/affine",
+    "/software/anytype",
+    "/software/appflowy"
+   ]
+  },
+  {
+   "cohort": "A",
+   "path": "/escape/notion-export-html-vs-markdown",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/escape/notion-export-html-vs-markdown"
+   ],
+   "alternates": {
+    "en": "/escape/notion-export-html-vs-markdown",
+    "zh-Hant": "/zh-hant/escape/notion-export-html-vs-markdown"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/notion-export-html-vs-markdown",
+    "https://toolelse.com/zh-hant/escape/notion-export-html-vs-markdown"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/notion-export-missing-attachments-broken-links",
+    "/escape/notion-to-obsidian-or-joplin",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/escape/notion-export-missing-attachments-broken-links",
+    "/escape/notion-to-obsidian-or-joplin"
+   ],
+   "languageLinks": [
+    "/zh-hant/escape/notion-export-html-vs-markdown"
+   ],
+   "fetchedAt": "2026-12-27T14:10:14.958Z",
+   "depth": 4,
+   "incoming": [
+    "/escape/notion-export-missing-attachments-broken-links",
+    "/escape/notion-to-obsidian-or-joplin"
+   ],
+   "incomingContextual": [
+    "/escape/notion-export-missing-attachments-broken-links",
+    "/escape/notion-to-obsidian-or-joplin"
+   ]
+  },
+  {
+   "cohort": "A",
+   "path": "/escape/notion-export-missing-attachments-broken-links",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/escape/notion-export-missing-attachments-broken-links"
+   ],
+   "alternates": {
+    "en": "/escape/notion-export-missing-attachments-broken-links",
+    "zh-Hant": "/zh-hant/escape/notion-export-missing-attachments-broken-links"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/notion-export-missing-attachments-broken-links",
+    "https://toolelse.com/zh-hant/escape/notion-export-missing-attachments-broken-links"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/notion-export-html-vs-markdown",
+    "/escape/notion-to-obsidian-or-joplin",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/escape/notion-export-html-vs-markdown",
+    "/escape/notion-to-obsidian-or-joplin"
+   ],
+   "languageLinks": [
+    "/zh-hant/escape/notion-export-missing-attachments-broken-links"
+   ],
+   "fetchedAt": "2026-12-27T14:10:15.397Z",
+   "depth": 4,
+   "incoming": [
+    "/escape/notion-export-html-vs-markdown",
+    "/escape/notion-to-obsidian-or-joplin"
+   ],
+   "incomingContextual": [
+    "/escape/notion-export-html-vs-markdown",
+    "/escape/notion-to-obsidian-or-joplin"
+   ]
+  },
+  {
+   "cohort": "A",
+   "path": "/escape/notion-to-obsidian-or-joplin",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/escape/notion-to-obsidian-or-joplin"
+   ],
+   "alternates": {
+    "en": "/escape/notion-to-obsidian-or-joplin",
+    "zh-Hant": "/zh-hant/escape/notion-to-obsidian-or-joplin"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/notion-to-obsidian-or-joplin",
+    "https://toolelse.com/zh-hant/escape/notion-to-obsidian-or-joplin"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/notion-export-html-vs-markdown",
+    "/escape/notion-export-missing-attachments-broken-links",
+    "/escape/portable-personal-notes",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/escape/notion-export-html-vs-markdown",
+    "/escape/notion-export-missing-attachments-broken-links",
+    "/escape/portable-personal-notes"
+   ],
+   "languageLinks": [
+    "/zh-hant/escape/notion-to-obsidian-or-joplin"
+   ],
+   "fetchedAt": "2026-12-27T14:10:15.738Z",
+   "depth": 3,
+   "incoming": [
+    "/escape/notion-export-html-vs-markdown",
+    "/escape/notion-export-missing-attachments-broken-links",
+    "/escape/portable-personal-notes"
+   ],
+   "incomingContextual": [
+    "/escape/notion-export-html-vs-markdown",
+    "/escape/notion-export-missing-attachments-broken-links",
+    "/escape/portable-personal-notes"
+   ]
+  },
+  {
+   "cohort": "A",
+   "path": "/escape/offline-notion-alternatives",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/escape/offline-notion-alternatives"
+   ],
+   "alternates": {
+    "en": "/escape/offline-notion-alternatives",
+    "zh-Hant": "/zh-hant/escape/offline-notion-alternatives"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/offline-notion-alternatives",
+    "https://toolelse.com/zh-hant/escape/offline-notion-alternatives"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/portable-personal-notes",
+    "/privacy",
+    "/software/affine",
+    "/software/anytype",
+    "/software/appflowy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/portable-personal-notes",
+    "/software/affine",
+    "/software/anytype",
+    "/software/appflowy"
+   ],
+   "languageLinks": [
+    "/zh-hant/escape/offline-notion-alternatives"
+   ],
+   "fetchedAt": "2026-12-27T14:10:16.077Z",
+   "depth": 1,
+   "incoming": [
+    "/",
+    "/escape/notion-alternatives-without-ai",
+    "/software/affine",
+    "/software/anytype",
+    "/software/appflowy"
+   ],
+   "incomingContextual": [
+    "/",
+    "/escape/notion-alternatives-without-ai",
+    "/software/affine",
+    "/software/anytype",
+    "/software/appflowy"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/escape/pdf-editors-without-a-subscription",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/escape/pdf-editors-without-a-subscription"
+   ],
+   "alternates": {
+    "en": "/escape/pdf-editors-without-a-subscription",
+    "zh-Hant": "/zh-hant/escape/pdf-editors-without-a-subscription"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/pdf-editors-without-a-subscription",
+    "https://toolelse.com/zh-hant/escape/pdf-editors-without-a-subscription"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/privacy",
+    "/software/foxit-pdf-editor",
+    "/software/pdf-xchange-editor",
+    "/software/pdf24-creator",
+    "/software/pdfgear",
+    "/software/sejda",
+    "/software/stirling-pdf"
+   ],
+   "contextualLinks": [
+    "/",
+    "/software/foxit-pdf-editor",
+    "/software/pdf-xchange-editor",
+    "/software/pdf24-creator",
+    "/software/pdfgear",
+    "/software/sejda",
+    "/software/stirling-pdf"
+   ],
+   "languageLinks": [
+    "/zh-hant/escape/pdf-editors-without-a-subscription"
+   ],
+   "fetchedAt": "2026-12-27T14:10:17.039Z",
+   "depth": 1,
+   "incoming": [
+    "/",
+    "/hidden-gems",
+    "/software/foxit-pdf-editor",
+    "/software/pdf-xchange-editor",
+    "/software/pdf24-creator",
+    "/software/pdfgear",
+    "/software/sejda",
+    "/software/stirling-pdf"
+   ],
+   "incomingContextual": [
+    "/",
+    "/hidden-gems",
+    "/software/foxit-pdf-editor",
+    "/software/pdf-xchange-editor",
+    "/software/pdf24-creator",
+    "/software/pdfgear",
+    "/software/sejda",
+    "/software/stirling-pdf"
+   ]
+  },
+  {
+   "cohort": "B",
+   "path": "/escape/photoshop-alternatives-without-a-subscription",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/escape/photoshop-alternatives-without-a-subscription"
+   ],
+   "alternates": {
+    "en": "/escape/photoshop-alternatives-without-a-subscription",
+    "zh-Hant": "/zh-hant/escape/photoshop-alternatives-without-a-subscription"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/photoshop-alternatives-without-a-subscription",
+    "https://toolelse.com/zh-hant/escape/photoshop-alternatives-without-a-subscription"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/privacy",
+    "/software/gimp",
+    "/software/krita",
+    "/software/paint-net"
+   ],
+   "contextualLinks": [
+    "/",
+    "/software/gimp",
+    "/software/krita",
+    "/software/paint-net"
+   ],
+   "languageLinks": [
+    "/zh-hant/escape/photoshop-alternatives-without-a-subscription"
+   ],
+   "fetchedAt": "2026-12-27T14:10:17.158Z",
+   "depth": 1,
+   "incoming": [
+    "/",
+    "/hidden-gems",
+    "/software/gimp",
+    "/software/krita",
+    "/software/paint-net"
+   ],
+   "incomingContextual": [
+    "/",
+    "/hidden-gems",
+    "/software/gimp",
+    "/software/krita",
+    "/software/paint-net"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/escape/portable-personal-notes",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/escape/portable-personal-notes"
+   ],
+   "alternates": {
+    "en": "/escape/portable-personal-notes",
+    "zh-Hant": "/zh-hant/escape/portable-personal-notes"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/portable-personal-notes",
+    "https://toolelse.com/zh-hant/escape/portable-personal-notes"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/notion-to-obsidian-or-joplin",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/escape/notion-to-obsidian-or-joplin"
+   ],
+   "languageLinks": [
+    "/zh-hant/escape/portable-personal-notes"
+   ],
+   "fetchedAt": "2026-12-27T14:10:17.390Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/account-free-note-taking-apps",
+    "/escape/notion-to-obsidian-or-joplin",
+    "/escape/offline-notion-alternatives"
+   ],
+   "incomingContextual": [
+    "/escape/account-free-note-taking-apps",
+    "/escape/notion-to-obsidian-or-joplin",
+    "/escape/offline-notion-alternatives"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/escape/privacy-friendly-grammarly-alternatives",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/escape/privacy-friendly-grammarly-alternatives"
+   ],
+   "alternates": {
+    "en": "/escape/privacy-friendly-grammarly-alternatives",
+    "zh-Hant": "/zh-hant/escape/privacy-friendly-grammarly-alternatives"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/privacy-friendly-grammarly-alternatives",
+    "https://toolelse.com/zh-hant/escape/privacy-friendly-grammarly-alternatives"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/privacy",
+    "/software/languagetool-local-cli-6-6",
+    "/software/vale-local-passive-3-24-0",
+    "/software/write-good-local-library-1-0-8"
+   ],
+   "contextualLinks": [
+    "/",
+    "/software/languagetool-local-cli-6-6",
+    "/software/vale-local-passive-3-24-0",
+    "/software/write-good-local-library-1-0-8"
+   ],
+   "languageLinks": [
+    "/zh-hant/escape/privacy-friendly-grammarly-alternatives"
+   ],
+   "fetchedAt": "2026-12-27T14:10:17.393Z",
+   "depth": 1,
+   "incoming": [
+    "/",
+    "/software/languagetool-local-cli-6-6",
+    "/software/vale-local-passive-3-24-0",
+    "/software/write-good-local-library-1-0-8"
+   ],
+   "incomingContextual": [
+    "/",
+    "/software/languagetool-local-cli-6-6",
+    "/software/vale-local-passive-3-24-0",
+    "/software/write-good-local-library-1-0-8"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/escape/productivity-apps-you-can-buy-once",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/escape/productivity-apps-you-can-buy-once"
+   ],
+   "alternates": {
+    "en": "/escape/productivity-apps-you-can-buy-once",
+    "zh-Hant": "/zh-hant/escape/productivity-apps-you-can-buy-once"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/productivity-apps-you-can-buy-once",
+    "https://toolelse.com/zh-hant/escape/productivity-apps-you-can-buy-once"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/privacy",
+    "/software/2do",
+    "/software/omnifocus",
+    "/software/things"
+   ],
+   "contextualLinks": [
+    "/",
+    "/software/2do",
+    "/software/omnifocus",
+    "/software/things"
+   ],
+   "languageLinks": [
+    "/zh-hant/escape/productivity-apps-you-can-buy-once"
+   ],
+   "fetchedAt": "2026-12-27T14:10:18.018Z",
+   "depth": 1,
+   "incoming": [
+    "/",
+    "/software/2do",
+    "/software/omnifocus",
+    "/software/things"
+   ],
+   "incomingContextual": [
+    "/",
+    "/software/2do",
+    "/software/omnifocus",
+    "/software/things"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/escape/simple-notion-alternatives",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/escape/simple-notion-alternatives"
+   ],
+   "alternates": {
+    "en": "/escape/simple-notion-alternatives",
+    "zh-Hant": "/zh-hant/escape/simple-notion-alternatives"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/simple-notion-alternatives",
+    "https://toolelse.com/zh-hant/escape/simple-notion-alternatives"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/privacy",
+    "/software/joplin",
+    "/software/obsidian",
+    "/software/simplenote"
+   ],
+   "contextualLinks": [
+    "/",
+    "/software/joplin",
+    "/software/obsidian",
+    "/software/simplenote"
+   ],
+   "languageLinks": [
+    "/zh-hant/escape/simple-notion-alternatives"
+   ],
+   "fetchedAt": "2026-12-27T14:10:18.345Z",
+   "depth": 1,
+   "incoming": [
+    "/",
+    "/hidden-gems",
+    "/software/joplin",
+    "/software/obsidian",
+    "/software/simplenote"
+   ],
+   "incomingContextual": [
+    "/",
+    "/hidden-gems",
+    "/software/joplin",
+    "/software/obsidian",
+    "/software/simplenote"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/escape/todoist-alternatives-with-a-one-time-purchase",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/escape/todoist-alternatives-with-a-one-time-purchase"
+   ],
+   "alternates": {
+    "en": "/escape/todoist-alternatives-with-a-one-time-purchase",
+    "zh-Hant": "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/todoist-alternatives-with-a-one-time-purchase",
+    "https://toolelse.com/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/privacy",
+    "/software/2do",
+    "/software/omnifocus",
+    "/software/things"
+   ],
+   "contextualLinks": [
+    "/",
+    "/software/2do",
+    "/software/omnifocus",
+    "/software/things"
+   ],
+   "languageLinks": [
+    "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase"
+   ],
+   "fetchedAt": "2026-12-27T14:10:18.619Z",
+   "depth": 1,
+   "incoming": [
+    "/",
+    "/software/2do",
+    "/software/omnifocus",
+    "/software/things"
+   ],
+   "incomingContextual": [
+    "/",
+    "/software/2do",
+    "/software/omnifocus",
+    "/software/things"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/hidden-gems",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/hidden-gems"
+   ],
+   "alternates": {
+    "en": "/hidden-gems",
+    "zh-Hant": "/zh-hant/hidden-gems"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/hidden-gems",
+    "https://toolelse.com/zh-hant/hidden-gems"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/pdf-editors-without-a-subscription",
+    "/escape/photoshop-alternatives-without-a-subscription",
+    "/escape/simple-notion-alternatives",
+    "/privacy",
+    "/software/joplin",
+    "/software/krita",
+    "/software/pdf24-creator"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/pdf-editors-without-a-subscription",
+    "/escape/photoshop-alternatives-without-a-subscription",
+    "/escape/simple-notion-alternatives",
+    "/software/joplin",
+    "/software/krita",
+    "/software/pdf24-creator"
+   ],
+   "languageLinks": [
+    "/zh-hant/hidden-gems"
+   ],
+   "fetchedAt": "2026-12-27T14:10:18.848Z",
+   "depth": 1,
+   "incoming": [
+    "/"
+   ],
+   "incomingContextual": [
+    "/"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/2do",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/2do"
+   ],
+   "alternates": {
+    "en": "/software/2do",
+    "zh-Hant": "/zh-hant/software/2do"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/2do",
+    "https://toolelse.com/zh-hant/software/2do"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/productivity-apps-you-can-buy-once",
+    "/escape/todoist-alternatives-with-a-one-time-purchase",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/productivity-apps-you-can-buy-once",
+    "/escape/todoist-alternatives-with-a-one-time-purchase"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/2do"
+   ],
+   "fetchedAt": "2026-12-27T14:10:19.237Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/productivity-apps-you-can-buy-once",
+    "/escape/todoist-alternatives-with-a-one-time-purchase"
+   ],
+   "incomingContextual": [
+    "/escape/productivity-apps-you-can-buy-once",
+    "/escape/todoist-alternatives-with-a-one-time-purchase"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/affine",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/affine"
+   ],
+   "alternates": {
+    "en": "/software/affine",
+    "zh-Hant": "/zh-hant/software/affine"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/affine",
+    "https://toolelse.com/zh-hant/software/affine"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/account-free-note-taking-apps",
+    "/escape/notion-alternatives-without-ai",
+    "/escape/offline-notion-alternatives",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/account-free-note-taking-apps",
+    "/escape/notion-alternatives-without-ai",
+    "/escape/offline-notion-alternatives"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/affine"
+   ],
+   "fetchedAt": "2026-12-27T14:10:19.356Z",
+   "depth": 1,
+   "incoming": [
+    "/",
+    "/escape/account-free-note-taking-apps",
+    "/escape/notion-alternatives-without-ai",
+    "/escape/offline-notion-alternatives"
+   ],
+   "incomingContextual": [
+    "/",
+    "/escape/account-free-note-taking-apps",
+    "/escape/notion-alternatives-without-ai",
+    "/escape/offline-notion-alternatives"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/anytype",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/anytype"
+   ],
+   "alternates": {
+    "en": "/software/anytype",
+    "zh-Hant": "/zh-hant/software/anytype"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/anytype",
+    "https://toolelse.com/zh-hant/software/anytype"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/notion-alternatives-without-ai",
+    "/escape/offline-notion-alternatives",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/notion-alternatives-without-ai",
+    "/escape/offline-notion-alternatives"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/anytype"
+   ],
+   "fetchedAt": "2026-12-27T14:10:19.469Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/notion-alternatives-without-ai",
+    "/escape/offline-notion-alternatives"
+   ],
+   "incomingContextual": [
+    "/escape/notion-alternatives-without-ai",
+    "/escape/offline-notion-alternatives"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/appflowy",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/appflowy"
+   ],
+   "alternates": {
+    "en": "/software/appflowy",
+    "zh-Hant": "/zh-hant/software/appflowy"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/appflowy",
+    "https://toolelse.com/zh-hant/software/appflowy"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/notion-alternatives-without-ai",
+    "/escape/offline-notion-alternatives",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/notion-alternatives-without-ai",
+    "/escape/offline-notion-alternatives"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/appflowy"
+   ],
+   "fetchedAt": "2026-12-27T14:10:19.960Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/notion-alternatives-without-ai",
+    "/escape/offline-notion-alternatives"
+   ],
+   "incomingContextual": [
+    "/escape/notion-alternatives-without-ai",
+    "/escape/offline-notion-alternatives"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/foxit-pdf-editor",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/foxit-pdf-editor"
+   ],
+   "alternates": {
+    "en": "/software/foxit-pdf-editor",
+    "zh-Hant": "/zh-hant/software/foxit-pdf-editor"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/foxit-pdf-editor",
+    "https://toolelse.com/zh-hant/software/foxit-pdf-editor"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/pdf-editors-without-a-subscription",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/pdf-editors-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/foxit-pdf-editor"
+   ],
+   "fetchedAt": "2026-12-27T14:10:20.367Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/pdf-editors-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/escape/pdf-editors-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/gimp",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/gimp"
+   ],
+   "alternates": {
+    "en": "/software/gimp",
+    "zh-Hant": "/zh-hant/software/gimp"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/gimp",
+    "https://toolelse.com/zh-hant/software/gimp"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/photoshop-alternatives-without-a-subscription",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/photoshop-alternatives-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/gimp"
+   ],
+   "fetchedAt": "2026-12-27T14:10:21.375Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/photoshop-alternatives-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/escape/photoshop-alternatives-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/grazie-free-browser",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/grazie-free-browser"
+   ],
+   "alternates": {
+    "en": "/software/grazie-free-browser",
+    "zh-Hant": "/zh-hant/software/grazie-free-browser"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/grazie-free-browser",
+    "https://toolelse.com/zh-hant/software/grazie-free-browser"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/grammarly-alternatives-without-a-subscription",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/grazie-free-browser"
+   ],
+   "fetchedAt": "2026-12-27T14:10:21.661Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/escape/grammarly-alternatives-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/healthy-minds-program",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/healthy-minds-program"
+   ],
+   "alternates": {
+    "en": "/software/healthy-minds-program",
+    "zh-Hant": "/zh-hant/software/healthy-minds-program"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/healthy-minds-program",
+    "https://toolelse.com/zh-hant/software/healthy-minds-program"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/meditation-apps-without-a-subscription",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/meditation-apps-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/healthy-minds-program"
+   ],
+   "fetchedAt": "2026-12-27T14:10:21.733Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/meditation-apps-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/escape/meditation-apps-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/hemingway-classic",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/hemingway-classic"
+   ],
+   "alternates": {
+    "en": "/software/hemingway-classic",
+    "zh-Hant": "/zh-hant/software/hemingway-classic"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/hemingway-classic",
+    "https://toolelse.com/zh-hant/software/hemingway-classic"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/grammarly-alternatives-without-a-subscription",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/hemingway-classic"
+   ],
+   "fetchedAt": "2026-12-27T14:10:21.876Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/escape/grammarly-alternatives-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/hemingway-free-web",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/hemingway-free-web"
+   ],
+   "alternates": {
+    "en": "/software/hemingway-free-web",
+    "zh-Hant": "/zh-hant/software/hemingway-free-web"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/hemingway-free-web",
+    "https://toolelse.com/zh-hant/software/hemingway-free-web"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/grammarly-alternatives-without-a-subscription",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/hemingway-free-web"
+   ],
+   "fetchedAt": "2026-12-27T14:10:22.188Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/escape/grammarly-alternatives-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/insight-timer",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/insight-timer"
+   ],
+   "alternates": {
+    "en": "/software/insight-timer",
+    "zh-Hant": "/zh-hant/software/insight-timer"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/insight-timer",
+    "https://toolelse.com/zh-hant/software/insight-timer"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/meditation-apps-without-a-subscription",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/meditation-apps-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/insight-timer"
+   ],
+   "fetchedAt": "2026-12-27T14:10:22.398Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/meditation-apps-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/escape/meditation-apps-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/joplin",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/joplin"
+   ],
+   "alternates": {
+    "en": "/software/joplin",
+    "zh-Hant": "/zh-hant/software/joplin"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/joplin",
+    "https://toolelse.com/zh-hant/software/joplin"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/simple-notion-alternatives",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/simple-notion-alternatives"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/joplin"
+   ],
+   "fetchedAt": "2026-12-27T14:10:23.503Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/simple-notion-alternatives",
+    "/hidden-gems"
+   ],
+   "incomingContextual": [
+    "/escape/simple-notion-alternatives",
+    "/hidden-gems"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/krita",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/krita"
+   ],
+   "alternates": {
+    "en": "/software/krita",
+    "zh-Hant": "/zh-hant/software/krita"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/krita",
+    "https://toolelse.com/zh-hant/software/krita"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/photoshop-alternatives-without-a-subscription",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/photoshop-alternatives-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/krita"
+   ],
+   "fetchedAt": "2026-12-27T14:10:23.659Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/photoshop-alternatives-without-a-subscription",
+    "/hidden-gems"
+   ],
+   "incomingContextual": [
+    "/escape/photoshop-alternatives-without-a-subscription",
+    "/hidden-gems"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/languagetool-local-cli-6-6",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/languagetool-local-cli-6-6"
+   ],
+   "alternates": {
+    "en": "/software/languagetool-local-cli-6-6",
+    "zh-Hant": "/zh-hant/software/languagetool-local-cli-6-6"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/languagetool-local-cli-6-6",
+    "https://toolelse.com/zh-hant/software/languagetool-local-cli-6-6"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/privacy-friendly-grammarly-alternatives",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/privacy-friendly-grammarly-alternatives"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/languagetool-local-cli-6-6"
+   ],
+   "fetchedAt": "2026-12-27T14:10:23.663Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/privacy-friendly-grammarly-alternatives"
+   ],
+   "incomingContextual": [
+    "/escape/privacy-friendly-grammarly-alternatives"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/medito",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/medito"
+   ],
+   "alternates": {
+    "en": "/software/medito",
+    "zh-Hant": "/zh-hant/software/medito"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/medito",
+    "https://toolelse.com/zh-hant/software/medito"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/meditation-apps-without-a-subscription",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/meditation-apps-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/medito"
+   ],
+   "fetchedAt": "2026-12-27T14:10:24.280Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/meditation-apps-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/escape/meditation-apps-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/obsidian",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/obsidian"
+   ],
+   "alternates": {
+    "en": "/software/obsidian",
+    "zh-Hant": "/zh-hant/software/obsidian"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/obsidian",
+    "https://toolelse.com/zh-hant/software/obsidian"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/account-free-note-taking-apps",
+    "/escape/simple-notion-alternatives",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/account-free-note-taking-apps",
+    "/escape/simple-notion-alternatives"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/obsidian"
+   ],
+   "fetchedAt": "2026-12-27T14:10:24.331Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/account-free-note-taking-apps",
+    "/escape/simple-notion-alternatives"
+   ],
+   "incomingContextual": [
+    "/escape/account-free-note-taking-apps",
+    "/escape/simple-notion-alternatives"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/omnifocus",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/omnifocus"
+   ],
+   "alternates": {
+    "en": "/software/omnifocus",
+    "zh-Hant": "/zh-hant/software/omnifocus"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/omnifocus",
+    "https://toolelse.com/zh-hant/software/omnifocus"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/productivity-apps-you-can-buy-once",
+    "/escape/todoist-alternatives-with-a-one-time-purchase",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/productivity-apps-you-can-buy-once",
+    "/escape/todoist-alternatives-with-a-one-time-purchase"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/omnifocus"
+   ],
+   "fetchedAt": "2026-12-27T14:10:24.717Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/productivity-apps-you-can-buy-once",
+    "/escape/todoist-alternatives-with-a-one-time-purchase"
+   ],
+   "incomingContextual": [
+    "/escape/productivity-apps-you-can-buy-once",
+    "/escape/todoist-alternatives-with-a-one-time-purchase"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/paint-net",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/paint-net"
+   ],
+   "alternates": {
+    "en": "/software/paint-net",
+    "zh-Hant": "/zh-hant/software/paint-net"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/paint-net",
+    "https://toolelse.com/zh-hant/software/paint-net"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/photoshop-alternatives-without-a-subscription",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/photoshop-alternatives-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/paint-net"
+   ],
+   "fetchedAt": "2026-12-27T14:10:25.648Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/photoshop-alternatives-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/escape/photoshop-alternatives-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/pdf-xchange-editor",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/pdf-xchange-editor"
+   ],
+   "alternates": {
+    "en": "/software/pdf-xchange-editor",
+    "zh-Hant": "/zh-hant/software/pdf-xchange-editor"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/pdf-xchange-editor",
+    "https://toolelse.com/zh-hant/software/pdf-xchange-editor"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/pdf-editors-without-a-subscription",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/pdf-editors-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/pdf-xchange-editor"
+   ],
+   "fetchedAt": "2026-12-27T14:10:25.650Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/pdf-editors-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/escape/pdf-editors-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/pdf24-creator",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/pdf24-creator"
+   ],
+   "alternates": {
+    "en": "/software/pdf24-creator",
+    "zh-Hant": "/zh-hant/software/pdf24-creator"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/pdf24-creator",
+    "https://toolelse.com/zh-hant/software/pdf24-creator"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/pdf-editors-without-a-subscription",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/pdf-editors-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/pdf24-creator"
+   ],
+   "fetchedAt": "2026-12-27T14:10:25.666Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/pdf-editors-without-a-subscription",
+    "/hidden-gems"
+   ],
+   "incomingContextual": [
+    "/escape/pdf-editors-without-a-subscription",
+    "/hidden-gems"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/pdfgear",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/pdfgear"
+   ],
+   "alternates": {
+    "en": "/software/pdfgear",
+    "zh-Hant": "/zh-hant/software/pdfgear"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/pdfgear",
+    "https://toolelse.com/zh-hant/software/pdfgear"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/pdf-editors-without-a-subscription",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/pdf-editors-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/pdfgear"
+   ],
+   "fetchedAt": "2026-12-27T14:10:26.415Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/pdf-editors-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/escape/pdf-editors-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/prowritingaid",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/prowritingaid"
+   ],
+   "alternates": {
+    "en": "/software/prowritingaid",
+    "zh-Hant": "/zh-hant/software/prowritingaid"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/prowritingaid",
+    "https://toolelse.com/zh-hant/software/prowritingaid"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/grammarly-alternatives-without-a-subscription",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/prowritingaid"
+   ],
+   "fetchedAt": "2026-12-27T14:10:26.506Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/escape/grammarly-alternatives-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/real-write-passive-checker",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/real-write-passive-checker"
+   ],
+   "alternates": {
+    "en": "/software/real-write-passive-checker",
+    "zh-Hant": "/zh-hant/software/real-write-passive-checker"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/real-write-passive-checker",
+    "https://toolelse.com/zh-hant/software/real-write-passive-checker"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/grammarly-alternatives-without-a-subscription",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/real-write-passive-checker"
+   ],
+   "fetchedAt": "2026-12-27T14:10:26.799Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/escape/grammarly-alternatives-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/sejda",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/sejda"
+   ],
+   "alternates": {
+    "en": "/software/sejda",
+    "zh-Hant": "/zh-hant/software/sejda"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/sejda",
+    "https://toolelse.com/zh-hant/software/sejda"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/pdf-editors-without-a-subscription",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/pdf-editors-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/sejda"
+   ],
+   "fetchedAt": "2026-12-27T14:10:27.175Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/pdf-editors-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/escape/pdf-editors-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/simplenote",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/simplenote"
+   ],
+   "alternates": {
+    "en": "/software/simplenote",
+    "zh-Hant": "/zh-hant/software/simplenote"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/simplenote",
+    "https://toolelse.com/zh-hant/software/simplenote"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/simple-notion-alternatives",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/simple-notion-alternatives"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/simplenote"
+   ],
+   "fetchedAt": "2026-12-27T14:10:27.554Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/simple-notion-alternatives"
+   ],
+   "incomingContextual": [
+    "/escape/simple-notion-alternatives"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/smiling-mind",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/smiling-mind"
+   ],
+   "alternates": {
+    "en": "/software/smiling-mind",
+    "zh-Hant": "/zh-hant/software/smiling-mind"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/smiling-mind",
+    "https://toolelse.com/zh-hant/software/smiling-mind"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/meditation-apps-without-a-subscription",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/meditation-apps-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/smiling-mind"
+   ],
+   "fetchedAt": "2026-12-27T14:10:27.636Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/meditation-apps-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/escape/meditation-apps-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/standard-notes",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/standard-notes"
+   ],
+   "alternates": {
+    "en": "/software/standard-notes",
+    "zh-Hant": "/zh-hant/software/standard-notes"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/standard-notes",
+    "https://toolelse.com/zh-hant/software/standard-notes"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/account-free-note-taking-apps",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/account-free-note-taking-apps"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/standard-notes"
+   ],
+   "fetchedAt": "2026-12-27T14:10:27.906Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/account-free-note-taking-apps"
+   ],
+   "incomingContextual": [
+    "/escape/account-free-note-taking-apps"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/stirling-pdf",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/stirling-pdf"
+   ],
+   "alternates": {
+    "en": "/software/stirling-pdf",
+    "zh-Hant": "/zh-hant/software/stirling-pdf"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/stirling-pdf",
+    "https://toolelse.com/zh-hant/software/stirling-pdf"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/pdf-editors-without-a-subscription",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/pdf-editors-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/stirling-pdf"
+   ],
+   "fetchedAt": "2026-12-27T14:10:28.417Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/pdf-editors-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/escape/pdf-editors-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/things",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/things"
+   ],
+   "alternates": {
+    "en": "/software/things",
+    "zh-Hant": "/zh-hant/software/things"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/things",
+    "https://toolelse.com/zh-hant/software/things"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/productivity-apps-you-can-buy-once",
+    "/escape/todoist-alternatives-with-a-one-time-purchase",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/productivity-apps-you-can-buy-once",
+    "/escape/todoist-alternatives-with-a-one-time-purchase"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/things"
+   ],
+   "fetchedAt": "2026-12-27T14:10:28.651Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/productivity-apps-you-can-buy-once",
+    "/escape/todoist-alternatives-with-a-one-time-purchase"
+   ],
+   "incomingContextual": [
+    "/escape/productivity-apps-you-can-buy-once",
+    "/escape/todoist-alternatives-with-a-one-time-purchase"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/vale-local-passive-3-24-0",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/vale-local-passive-3-24-0"
+   ],
+   "alternates": {
+    "en": "/software/vale-local-passive-3-24-0",
+    "zh-Hant": "/zh-hant/software/vale-local-passive-3-24-0"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/vale-local-passive-3-24-0",
+    "https://toolelse.com/zh-hant/software/vale-local-passive-3-24-0"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/privacy-friendly-grammarly-alternatives",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/privacy-friendly-grammarly-alternatives"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/vale-local-passive-3-24-0"
+   ],
+   "fetchedAt": "2026-12-27T14:10:28.857Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/privacy-friendly-grammarly-alternatives"
+   ],
+   "incomingContextual": [
+    "/escape/privacy-friendly-grammarly-alternatives"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/software/write-good-local-library-1-0-8",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/software/write-good-local-library-1-0-8"
+   ],
+   "alternates": {
+    "en": "/software/write-good-local-library-1-0-8",
+    "zh-Hant": "/zh-hant/software/write-good-local-library-1-0-8"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/write-good-local-library-1-0-8",
+    "https://toolelse.com/zh-hant/software/write-good-local-library-1-0-8"
+   ],
+   "lang": "en",
+   "h1": 1,
+   "links": [
+    "/",
+    "/escape/privacy-friendly-grammarly-alternatives",
+    "/privacy"
+   ],
+   "contextualLinks": [
+    "/",
+    "/escape/privacy-friendly-grammarly-alternatives"
+   ],
+   "languageLinks": [
+    "/zh-hant/software/write-good-local-library-1-0-8"
+   ],
+   "fetchedAt": "2026-12-27T14:10:29.407Z",
+   "depth": 2,
+   "incoming": [
+    "/escape/privacy-friendly-grammarly-alternatives"
+   ],
+   "incomingContextual": [
+    "/escape/privacy-friendly-grammarly-alternatives"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant"
+   ],
+   "alternates": {
+    "en": "/",
+    "zh-Hant": "/zh-hant"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com",
+    "https://toolelse.com/zh-hant"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant/discover",
+    "/zh-hant/escape/account-free-note-taking-apps",
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription",
+    "/zh-hant/escape/meditation-apps-without-a-subscription",
+    "/zh-hant/escape/notion-alternatives-without-ai",
+    "/zh-hant/escape/offline-notion-alternatives",
+    "/zh-hant/escape/pdf-editors-without-a-subscription",
+    "/zh-hant/escape/photoshop-alternatives-without-a-subscription",
+    "/zh-hant/escape/privacy-friendly-grammarly-alternatives",
+    "/zh-hant/escape/productivity-apps-you-can-buy-once",
+    "/zh-hant/escape/simple-notion-alternatives",
+    "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase",
+    "/zh-hant/hidden-gems",
+    "/zh-hant/privacy",
+    "/zh-hant/software/anytype",
+    "/zh-hant/software/appflowy",
+    "/zh-hant/software/simplenote"
+   ],
+   "contextualLinks": [
+    "/zh-hant/discover",
+    "/zh-hant/escape/account-free-note-taking-apps",
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription",
+    "/zh-hant/escape/meditation-apps-without-a-subscription",
+    "/zh-hant/escape/notion-alternatives-without-ai",
+    "/zh-hant/escape/offline-notion-alternatives",
+    "/zh-hant/escape/pdf-editors-without-a-subscription",
+    "/zh-hant/escape/photoshop-alternatives-without-a-subscription",
+    "/zh-hant/escape/privacy-friendly-grammarly-alternatives",
+    "/zh-hant/escape/productivity-apps-you-can-buy-once",
+    "/zh-hant/escape/simple-notion-alternatives",
+    "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase",
+    "/zh-hant/hidden-gems",
+    "/zh-hant/software/anytype",
+    "/zh-hant/software/appflowy",
+    "/zh-hant/software/simplenote"
+   ],
+   "languageLinks": [
+    "/"
+   ],
+   "fetchedAt": "2026-12-27T14:10:29.604Z",
+   "depth": 0,
+   "incoming": [
+    "/zh-hant/escape/account-free-note-taking-apps",
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription",
+    "/zh-hant/escape/meditation-apps-without-a-subscription",
+    "/zh-hant/escape/notion-alternatives-without-ai",
+    "/zh-hant/escape/offline-notion-alternatives",
+    "/zh-hant/escape/pdf-editors-without-a-subscription",
+    "/zh-hant/escape/photoshop-alternatives-without-a-subscription",
+    "/zh-hant/escape/privacy-friendly-grammarly-alternatives",
+    "/zh-hant/escape/productivity-apps-you-can-buy-once",
+    "/zh-hant/escape/simple-notion-alternatives",
+    "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase",
+    "/zh-hant/hidden-gems",
+    "/zh-hant/software/2do",
+    "/zh-hant/software/affine",
+    "/zh-hant/software/anytype",
+    "/zh-hant/software/appflowy",
+    "/zh-hant/software/foxit-pdf-editor",
+    "/zh-hant/software/gimp",
+    "/zh-hant/software/grazie-free-browser",
+    "/zh-hant/software/healthy-minds-program",
+    "/zh-hant/software/hemingway-classic",
+    "/zh-hant/software/hemingway-free-web",
+    "/zh-hant/software/insight-timer",
+    "/zh-hant/software/joplin",
+    "/zh-hant/software/krita",
+    "/zh-hant/software/languagetool-local-cli-6-6",
+    "/zh-hant/software/medito",
+    "/zh-hant/software/obsidian",
+    "/zh-hant/software/omnifocus",
+    "/zh-hant/software/paint-net",
+    "/zh-hant/software/pdf-xchange-editor",
+    "/zh-hant/software/pdf24-creator",
+    "/zh-hant/software/pdfgear",
+    "/zh-hant/software/prowritingaid",
+    "/zh-hant/software/real-write-passive-checker",
+    "/zh-hant/software/sejda",
+    "/zh-hant/software/simplenote",
+    "/zh-hant/software/smiling-mind",
+    "/zh-hant/software/standard-notes",
+    "/zh-hant/software/stirling-pdf",
+    "/zh-hant/software/things",
+    "/zh-hant/software/vale-local-passive-3-24-0",
+    "/zh-hant/software/write-good-local-library-1-0-8"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/account-free-note-taking-apps",
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription",
+    "/zh-hant/escape/meditation-apps-without-a-subscription",
+    "/zh-hant/escape/notion-alternatives-without-ai",
+    "/zh-hant/escape/offline-notion-alternatives",
+    "/zh-hant/escape/pdf-editors-without-a-subscription",
+    "/zh-hant/escape/photoshop-alternatives-without-a-subscription",
+    "/zh-hant/escape/privacy-friendly-grammarly-alternatives",
+    "/zh-hant/escape/productivity-apps-you-can-buy-once",
+    "/zh-hant/escape/simple-notion-alternatives",
+    "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase",
+    "/zh-hant/hidden-gems",
+    "/zh-hant/software/2do",
+    "/zh-hant/software/affine",
+    "/zh-hant/software/anytype",
+    "/zh-hant/software/appflowy",
+    "/zh-hant/software/foxit-pdf-editor",
+    "/zh-hant/software/gimp",
+    "/zh-hant/software/grazie-free-browser",
+    "/zh-hant/software/healthy-minds-program",
+    "/zh-hant/software/hemingway-classic",
+    "/zh-hant/software/hemingway-free-web",
+    "/zh-hant/software/insight-timer",
+    "/zh-hant/software/joplin",
+    "/zh-hant/software/krita",
+    "/zh-hant/software/languagetool-local-cli-6-6",
+    "/zh-hant/software/medito",
+    "/zh-hant/software/obsidian",
+    "/zh-hant/software/omnifocus",
+    "/zh-hant/software/paint-net",
+    "/zh-hant/software/pdf-xchange-editor",
+    "/zh-hant/software/pdf24-creator",
+    "/zh-hant/software/pdfgear",
+    "/zh-hant/software/prowritingaid",
+    "/zh-hant/software/real-write-passive-checker",
+    "/zh-hant/software/sejda",
+    "/zh-hant/software/simplenote",
+    "/zh-hant/software/smiling-mind",
+    "/zh-hant/software/standard-notes",
+    "/zh-hant/software/stirling-pdf",
+    "/zh-hant/software/things",
+    "/zh-hant/software/vale-local-passive-3-24-0",
+    "/zh-hant/software/write-good-local-library-1-0-8"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/escape/account-free-note-taking-apps",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/escape/account-free-note-taking-apps"
+   ],
+   "alternates": {
+    "en": "/escape/account-free-note-taking-apps",
+    "zh-Hant": "/zh-hant/escape/account-free-note-taking-apps"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/account-free-note-taking-apps",
+    "https://toolelse.com/zh-hant/escape/account-free-note-taking-apps"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/portable-personal-notes",
+    "/zh-hant/privacy",
+    "/zh-hant/software/affine",
+    "/zh-hant/software/obsidian",
+    "/zh-hant/software/standard-notes"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/portable-personal-notes",
+    "/zh-hant/software/affine",
+    "/zh-hant/software/obsidian",
+    "/zh-hant/software/standard-notes"
+   ],
+   "languageLinks": [
+    "/escape/account-free-note-taking-apps"
+   ],
+   "fetchedAt": "2026-12-27T14:10:29.728Z",
+   "depth": 1,
+   "incoming": [
+    "/zh-hant",
+    "/zh-hant/software/affine",
+    "/zh-hant/software/obsidian",
+    "/zh-hant/software/standard-notes"
+   ],
+   "incomingContextual": [
+    "/zh-hant",
+    "/zh-hant/software/affine",
+    "/zh-hant/software/obsidian",
+    "/zh-hant/software/standard-notes"
+   ]
+  },
+  {
+   "cohort": "B",
+   "path": "/zh-hant/escape/grammarly-alternatives-without-a-subscription",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "alternates": {
+    "en": "/escape/grammarly-alternatives-without-a-subscription",
+    "zh-Hant": "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/grammarly-alternatives-without-a-subscription",
+    "https://toolelse.com/zh-hant/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/privacy",
+    "/zh-hant/software/grazie-free-browser",
+    "/zh-hant/software/hemingway-classic",
+    "/zh-hant/software/hemingway-free-web",
+    "/zh-hant/software/prowritingaid",
+    "/zh-hant/software/real-write-passive-checker"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/software/grazie-free-browser",
+    "/zh-hant/software/hemingway-classic",
+    "/zh-hant/software/hemingway-free-web",
+    "/zh-hant/software/prowritingaid",
+    "/zh-hant/software/real-write-passive-checker"
+   ],
+   "languageLinks": [
+    "/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "fetchedAt": "2026-12-27T14:10:30.131Z",
+   "depth": 1,
+   "incoming": [
+    "/zh-hant",
+    "/zh-hant/software/grazie-free-browser",
+    "/zh-hant/software/hemingway-classic",
+    "/zh-hant/software/hemingway-free-web",
+    "/zh-hant/software/prowritingaid",
+    "/zh-hant/software/real-write-passive-checker"
+   ],
+   "incomingContextual": [
+    "/zh-hant",
+    "/zh-hant/software/grazie-free-browser",
+    "/zh-hant/software/hemingway-classic",
+    "/zh-hant/software/hemingway-free-web",
+    "/zh-hant/software/prowritingaid",
+    "/zh-hant/software/real-write-passive-checker"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/escape/meditation-apps-without-a-subscription",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/escape/meditation-apps-without-a-subscription"
+   ],
+   "alternates": {
+    "en": "/escape/meditation-apps-without-a-subscription",
+    "zh-Hant": "/zh-hant/escape/meditation-apps-without-a-subscription"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/meditation-apps-without-a-subscription",
+    "https://toolelse.com/zh-hant/escape/meditation-apps-without-a-subscription"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/privacy",
+    "/zh-hant/software/healthy-minds-program",
+    "/zh-hant/software/insight-timer",
+    "/zh-hant/software/medito",
+    "/zh-hant/software/smiling-mind"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/software/healthy-minds-program",
+    "/zh-hant/software/insight-timer",
+    "/zh-hant/software/medito",
+    "/zh-hant/software/smiling-mind"
+   ],
+   "languageLinks": [
+    "/escape/meditation-apps-without-a-subscription"
+   ],
+   "fetchedAt": "2026-12-27T14:10:30.729Z",
+   "depth": 1,
+   "incoming": [
+    "/zh-hant",
+    "/zh-hant/software/healthy-minds-program",
+    "/zh-hant/software/insight-timer",
+    "/zh-hant/software/medito",
+    "/zh-hant/software/smiling-mind"
+   ],
+   "incomingContextual": [
+    "/zh-hant",
+    "/zh-hant/software/healthy-minds-program",
+    "/zh-hant/software/insight-timer",
+    "/zh-hant/software/medito",
+    "/zh-hant/software/smiling-mind"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/escape/notion-alternatives-without-ai",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/escape/notion-alternatives-without-ai"
+   ],
+   "alternates": {
+    "en": "/escape/notion-alternatives-without-ai",
+    "zh-Hant": "/zh-hant/escape/notion-alternatives-without-ai"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/notion-alternatives-without-ai",
+    "https://toolelse.com/zh-hant/escape/notion-alternatives-without-ai"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/offline-notion-alternatives",
+    "/zh-hant/privacy",
+    "/zh-hant/software/affine",
+    "/zh-hant/software/anytype",
+    "/zh-hant/software/appflowy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/offline-notion-alternatives",
+    "/zh-hant/software/affine",
+    "/zh-hant/software/anytype",
+    "/zh-hant/software/appflowy"
+   ],
+   "languageLinks": [
+    "/escape/notion-alternatives-without-ai"
+   ],
+   "fetchedAt": "2026-12-27T14:10:31.000Z",
+   "depth": 1,
+   "incoming": [
+    "/zh-hant",
+    "/zh-hant/software/affine",
+    "/zh-hant/software/anytype",
+    "/zh-hant/software/appflowy"
+   ],
+   "incomingContextual": [
+    "/zh-hant",
+    "/zh-hant/software/affine",
+    "/zh-hant/software/anytype",
+    "/zh-hant/software/appflowy"
+   ]
+  },
+  {
+   "cohort": "A",
+   "path": "/zh-hant/escape/notion-export-html-vs-markdown",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/escape/notion-export-html-vs-markdown"
+   ],
+   "alternates": {
+    "en": "/escape/notion-export-html-vs-markdown",
+    "zh-Hant": "/zh-hant/escape/notion-export-html-vs-markdown"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/notion-export-html-vs-markdown",
+    "https://toolelse.com/zh-hant/escape/notion-export-html-vs-markdown"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant/escape/notion-export-missing-attachments-broken-links",
+    "/zh-hant/escape/notion-to-obsidian-or-joplin"
+   ],
+   "contextualLinks": [
+    "/zh-hant/escape/notion-export-missing-attachments-broken-links",
+    "/zh-hant/escape/notion-to-obsidian-or-joplin"
+   ],
+   "languageLinks": [
+    "/",
+    "/escape/notion-export-html-vs-markdown",
+    "/privacy"
+   ],
+   "fetchedAt": "2026-12-27T14:10:31.234Z",
+   "depth": 4,
+   "incoming": [
+    "/zh-hant/escape/notion-export-missing-attachments-broken-links",
+    "/zh-hant/escape/notion-to-obsidian-or-joplin"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/notion-export-missing-attachments-broken-links",
+    "/zh-hant/escape/notion-to-obsidian-or-joplin"
+   ]
+  },
+  {
+   "cohort": "A",
+   "path": "/zh-hant/escape/notion-export-missing-attachments-broken-links",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/escape/notion-export-missing-attachments-broken-links"
+   ],
+   "alternates": {
+    "en": "/escape/notion-export-missing-attachments-broken-links",
+    "zh-Hant": "/zh-hant/escape/notion-export-missing-attachments-broken-links"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/notion-export-missing-attachments-broken-links",
+    "https://toolelse.com/zh-hant/escape/notion-export-missing-attachments-broken-links"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant/escape/notion-export-html-vs-markdown",
+    "/zh-hant/escape/notion-to-obsidian-or-joplin"
+   ],
+   "contextualLinks": [
+    "/zh-hant/escape/notion-export-html-vs-markdown",
+    "/zh-hant/escape/notion-to-obsidian-or-joplin"
+   ],
+   "languageLinks": [
+    "/",
+    "/escape/notion-export-missing-attachments-broken-links",
+    "/privacy"
+   ],
+   "fetchedAt": "2026-12-27T14:10:31.551Z",
+   "depth": 4,
+   "incoming": [
+    "/zh-hant/escape/notion-export-html-vs-markdown",
+    "/zh-hant/escape/notion-to-obsidian-or-joplin"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/notion-export-html-vs-markdown",
+    "/zh-hant/escape/notion-to-obsidian-or-joplin"
+   ]
+  },
+  {
+   "cohort": "A",
+   "path": "/zh-hant/escape/notion-to-obsidian-or-joplin",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/escape/notion-to-obsidian-or-joplin"
+   ],
+   "alternates": {
+    "en": "/escape/notion-to-obsidian-or-joplin",
+    "zh-Hant": "/zh-hant/escape/notion-to-obsidian-or-joplin"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/notion-to-obsidian-or-joplin",
+    "https://toolelse.com/zh-hant/escape/notion-to-obsidian-or-joplin"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant/escape/notion-export-html-vs-markdown",
+    "/zh-hant/escape/notion-export-missing-attachments-broken-links",
+    "/zh-hant/escape/portable-personal-notes"
+   ],
+   "contextualLinks": [
+    "/zh-hant/escape/notion-export-html-vs-markdown",
+    "/zh-hant/escape/notion-export-missing-attachments-broken-links",
+    "/zh-hant/escape/portable-personal-notes"
+   ],
+   "languageLinks": [
+    "/",
+    "/escape/notion-to-obsidian-or-joplin",
+    "/privacy"
+   ],
+   "fetchedAt": "2026-12-27T14:10:31.857Z",
+   "depth": 3,
+   "incoming": [
+    "/zh-hant/escape/notion-export-html-vs-markdown",
+    "/zh-hant/escape/notion-export-missing-attachments-broken-links",
+    "/zh-hant/escape/portable-personal-notes"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/notion-export-html-vs-markdown",
+    "/zh-hant/escape/notion-export-missing-attachments-broken-links",
+    "/zh-hant/escape/portable-personal-notes"
+   ]
+  },
+  {
+   "cohort": "A",
+   "path": "/zh-hant/escape/offline-notion-alternatives",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/escape/offline-notion-alternatives"
+   ],
+   "alternates": {
+    "en": "/escape/offline-notion-alternatives",
+    "zh-Hant": "/zh-hant/escape/offline-notion-alternatives"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/offline-notion-alternatives",
+    "https://toolelse.com/zh-hant/escape/offline-notion-alternatives"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/portable-personal-notes",
+    "/zh-hant/privacy",
+    "/zh-hant/software/affine",
+    "/zh-hant/software/anytype",
+    "/zh-hant/software/appflowy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/portable-personal-notes",
+    "/zh-hant/software/affine",
+    "/zh-hant/software/anytype",
+    "/zh-hant/software/appflowy"
+   ],
+   "languageLinks": [
+    "/escape/offline-notion-alternatives"
+   ],
+   "fetchedAt": "2026-12-27T14:10:31.879Z",
+   "depth": 1,
+   "incoming": [
+    "/zh-hant",
+    "/zh-hant/escape/notion-alternatives-without-ai",
+    "/zh-hant/software/affine",
+    "/zh-hant/software/anytype",
+    "/zh-hant/software/appflowy"
+   ],
+   "incomingContextual": [
+    "/zh-hant",
+    "/zh-hant/escape/notion-alternatives-without-ai",
+    "/zh-hant/software/affine",
+    "/zh-hant/software/anytype",
+    "/zh-hant/software/appflowy"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/escape/pdf-editors-without-a-subscription",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/escape/pdf-editors-without-a-subscription"
+   ],
+   "alternates": {
+    "en": "/escape/pdf-editors-without-a-subscription",
+    "zh-Hant": "/zh-hant/escape/pdf-editors-without-a-subscription"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/pdf-editors-without-a-subscription",
+    "https://toolelse.com/zh-hant/escape/pdf-editors-without-a-subscription"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/privacy",
+    "/zh-hant/software/foxit-pdf-editor",
+    "/zh-hant/software/pdf-xchange-editor",
+    "/zh-hant/software/pdf24-creator",
+    "/zh-hant/software/pdfgear",
+    "/zh-hant/software/sejda",
+    "/zh-hant/software/stirling-pdf"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/software/foxit-pdf-editor",
+    "/zh-hant/software/pdf-xchange-editor",
+    "/zh-hant/software/pdf24-creator",
+    "/zh-hant/software/pdfgear",
+    "/zh-hant/software/sejda",
+    "/zh-hant/software/stirling-pdf"
+   ],
+   "languageLinks": [
+    "/escape/pdf-editors-without-a-subscription"
+   ],
+   "fetchedAt": "2026-12-27T14:10:32.245Z",
+   "depth": 1,
+   "incoming": [
+    "/zh-hant",
+    "/zh-hant/hidden-gems",
+    "/zh-hant/software/foxit-pdf-editor",
+    "/zh-hant/software/pdf-xchange-editor",
+    "/zh-hant/software/pdf24-creator",
+    "/zh-hant/software/pdfgear",
+    "/zh-hant/software/sejda",
+    "/zh-hant/software/stirling-pdf"
+   ],
+   "incomingContextual": [
+    "/zh-hant",
+    "/zh-hant/hidden-gems",
+    "/zh-hant/software/foxit-pdf-editor",
+    "/zh-hant/software/pdf-xchange-editor",
+    "/zh-hant/software/pdf24-creator",
+    "/zh-hant/software/pdfgear",
+    "/zh-hant/software/sejda",
+    "/zh-hant/software/stirling-pdf"
+   ]
+  },
+  {
+   "cohort": "B",
+   "path": "/zh-hant/escape/photoshop-alternatives-without-a-subscription",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/escape/photoshop-alternatives-without-a-subscription"
+   ],
+   "alternates": {
+    "en": "/escape/photoshop-alternatives-without-a-subscription",
+    "zh-Hant": "/zh-hant/escape/photoshop-alternatives-without-a-subscription"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/photoshop-alternatives-without-a-subscription",
+    "https://toolelse.com/zh-hant/escape/photoshop-alternatives-without-a-subscription"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/privacy",
+    "/zh-hant/software/gimp",
+    "/zh-hant/software/krita",
+    "/zh-hant/software/paint-net"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/software/gimp",
+    "/zh-hant/software/krita",
+    "/zh-hant/software/paint-net"
+   ],
+   "languageLinks": [
+    "/escape/photoshop-alternatives-without-a-subscription"
+   ],
+   "fetchedAt": "2026-12-27T14:10:32.438Z",
+   "depth": 1,
+   "incoming": [
+    "/zh-hant",
+    "/zh-hant/hidden-gems",
+    "/zh-hant/software/gimp",
+    "/zh-hant/software/krita",
+    "/zh-hant/software/paint-net"
+   ],
+   "incomingContextual": [
+    "/zh-hant",
+    "/zh-hant/hidden-gems",
+    "/zh-hant/software/gimp",
+    "/zh-hant/software/krita",
+    "/zh-hant/software/paint-net"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/escape/portable-personal-notes",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/escape/portable-personal-notes"
+   ],
+   "alternates": {
+    "en": "/escape/portable-personal-notes",
+    "zh-Hant": "/zh-hant/escape/portable-personal-notes"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/portable-personal-notes",
+    "https://toolelse.com/zh-hant/escape/portable-personal-notes"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant/escape/notion-to-obsidian-or-joplin"
+   ],
+   "contextualLinks": [
+    "/zh-hant/escape/notion-to-obsidian-or-joplin"
+   ],
+   "languageLinks": [
+    "/",
+    "/escape/portable-personal-notes",
+    "/privacy"
+   ],
+   "fetchedAt": "2026-12-27T14:10:32.498Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/account-free-note-taking-apps",
+    "/zh-hant/escape/notion-to-obsidian-or-joplin",
+    "/zh-hant/escape/offline-notion-alternatives"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/account-free-note-taking-apps",
+    "/zh-hant/escape/notion-to-obsidian-or-joplin",
+    "/zh-hant/escape/offline-notion-alternatives"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/escape/privacy-friendly-grammarly-alternatives",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/escape/privacy-friendly-grammarly-alternatives"
+   ],
+   "alternates": {
+    "en": "/escape/privacy-friendly-grammarly-alternatives",
+    "zh-Hant": "/zh-hant/escape/privacy-friendly-grammarly-alternatives"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/privacy-friendly-grammarly-alternatives",
+    "https://toolelse.com/zh-hant/escape/privacy-friendly-grammarly-alternatives"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/privacy",
+    "/zh-hant/software/languagetool-local-cli-6-6",
+    "/zh-hant/software/vale-local-passive-3-24-0",
+    "/zh-hant/software/write-good-local-library-1-0-8"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/software/languagetool-local-cli-6-6",
+    "/zh-hant/software/vale-local-passive-3-24-0",
+    "/zh-hant/software/write-good-local-library-1-0-8"
+   ],
+   "languageLinks": [
+    "/escape/privacy-friendly-grammarly-alternatives"
+   ],
+   "fetchedAt": "2026-12-27T14:10:33.065Z",
+   "depth": 1,
+   "incoming": [
+    "/zh-hant",
+    "/zh-hant/software/languagetool-local-cli-6-6",
+    "/zh-hant/software/vale-local-passive-3-24-0",
+    "/zh-hant/software/write-good-local-library-1-0-8"
+   ],
+   "incomingContextual": [
+    "/zh-hant",
+    "/zh-hant/software/languagetool-local-cli-6-6",
+    "/zh-hant/software/vale-local-passive-3-24-0",
+    "/zh-hant/software/write-good-local-library-1-0-8"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/escape/productivity-apps-you-can-buy-once",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/escape/productivity-apps-you-can-buy-once"
+   ],
+   "alternates": {
+    "en": "/escape/productivity-apps-you-can-buy-once",
+    "zh-Hant": "/zh-hant/escape/productivity-apps-you-can-buy-once"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/productivity-apps-you-can-buy-once",
+    "https://toolelse.com/zh-hant/escape/productivity-apps-you-can-buy-once"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/privacy",
+    "/zh-hant/software/2do",
+    "/zh-hant/software/omnifocus",
+    "/zh-hant/software/things"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/software/2do",
+    "/zh-hant/software/omnifocus",
+    "/zh-hant/software/things"
+   ],
+   "languageLinks": [
+    "/escape/productivity-apps-you-can-buy-once"
+   ],
+   "fetchedAt": "2026-12-27T14:10:33.220Z",
+   "depth": 1,
+   "incoming": [
+    "/zh-hant",
+    "/zh-hant/software/2do",
+    "/zh-hant/software/omnifocus",
+    "/zh-hant/software/things"
+   ],
+   "incomingContextual": [
+    "/zh-hant",
+    "/zh-hant/software/2do",
+    "/zh-hant/software/omnifocus",
+    "/zh-hant/software/things"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/escape/simple-notion-alternatives",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/escape/simple-notion-alternatives"
+   ],
+   "alternates": {
+    "en": "/escape/simple-notion-alternatives",
+    "zh-Hant": "/zh-hant/escape/simple-notion-alternatives"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/simple-notion-alternatives",
+    "https://toolelse.com/zh-hant/escape/simple-notion-alternatives"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/privacy",
+    "/zh-hant/software/joplin",
+    "/zh-hant/software/obsidian",
+    "/zh-hant/software/simplenote"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/software/joplin",
+    "/zh-hant/software/obsidian",
+    "/zh-hant/software/simplenote"
+   ],
+   "languageLinks": [
+    "/escape/simple-notion-alternatives"
+   ],
+   "fetchedAt": "2026-12-27T14:10:33.773Z",
+   "depth": 1,
+   "incoming": [
+    "/zh-hant",
+    "/zh-hant/hidden-gems",
+    "/zh-hant/software/joplin",
+    "/zh-hant/software/obsidian",
+    "/zh-hant/software/simplenote"
+   ],
+   "incomingContextual": [
+    "/zh-hant",
+    "/zh-hant/hidden-gems",
+    "/zh-hant/software/joplin",
+    "/zh-hant/software/obsidian",
+    "/zh-hant/software/simplenote"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase"
+   ],
+   "alternates": {
+    "en": "/escape/todoist-alternatives-with-a-one-time-purchase",
+    "zh-Hant": "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/escape/todoist-alternatives-with-a-one-time-purchase",
+    "https://toolelse.com/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/privacy",
+    "/zh-hant/software/2do",
+    "/zh-hant/software/omnifocus",
+    "/zh-hant/software/things"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/software/2do",
+    "/zh-hant/software/omnifocus",
+    "/zh-hant/software/things"
+   ],
+   "languageLinks": [
+    "/escape/todoist-alternatives-with-a-one-time-purchase"
+   ],
+   "fetchedAt": "2026-12-27T14:10:33.990Z",
+   "depth": 1,
+   "incoming": [
+    "/zh-hant",
+    "/zh-hant/software/2do",
+    "/zh-hant/software/omnifocus",
+    "/zh-hant/software/things"
+   ],
+   "incomingContextual": [
+    "/zh-hant",
+    "/zh-hant/software/2do",
+    "/zh-hant/software/omnifocus",
+    "/zh-hant/software/things"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/hidden-gems",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/hidden-gems"
+   ],
+   "alternates": {
+    "en": "/hidden-gems",
+    "zh-Hant": "/zh-hant/hidden-gems"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/hidden-gems",
+    "https://toolelse.com/zh-hant/hidden-gems"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/pdf-editors-without-a-subscription",
+    "/zh-hant/escape/photoshop-alternatives-without-a-subscription",
+    "/zh-hant/escape/simple-notion-alternatives",
+    "/zh-hant/privacy",
+    "/zh-hant/software/joplin",
+    "/zh-hant/software/krita",
+    "/zh-hant/software/pdf24-creator"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/pdf-editors-without-a-subscription",
+    "/zh-hant/escape/photoshop-alternatives-without-a-subscription",
+    "/zh-hant/escape/simple-notion-alternatives",
+    "/zh-hant/software/joplin",
+    "/zh-hant/software/krita",
+    "/zh-hant/software/pdf24-creator"
+   ],
+   "languageLinks": [
+    "/hidden-gems"
+   ],
+   "fetchedAt": "2026-12-27T14:10:34.785Z",
+   "depth": 1,
+   "incoming": [
+    "/zh-hant"
+   ],
+   "incomingContextual": [
+    "/zh-hant"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/2do",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/2do"
+   ],
+   "alternates": {
+    "en": "/software/2do",
+    "zh-Hant": "/zh-hant/software/2do"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/2do",
+    "https://toolelse.com/zh-hant/software/2do"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/productivity-apps-you-can-buy-once",
+    "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/productivity-apps-you-can-buy-once",
+    "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase"
+   ],
+   "languageLinks": [
+    "/software/2do"
+   ],
+   "fetchedAt": "2026-12-27T14:10:34.852Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/productivity-apps-you-can-buy-once",
+    "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/productivity-apps-you-can-buy-once",
+    "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/affine",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/affine"
+   ],
+   "alternates": {
+    "en": "/software/affine",
+    "zh-Hant": "/zh-hant/software/affine"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/affine",
+    "https://toolelse.com/zh-hant/software/affine"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/account-free-note-taking-apps",
+    "/zh-hant/escape/notion-alternatives-without-ai",
+    "/zh-hant/escape/offline-notion-alternatives",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/account-free-note-taking-apps",
+    "/zh-hant/escape/notion-alternatives-without-ai",
+    "/zh-hant/escape/offline-notion-alternatives"
+   ],
+   "languageLinks": [
+    "/software/affine"
+   ],
+   "fetchedAt": "2026-12-27T14:10:35.146Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/account-free-note-taking-apps",
+    "/zh-hant/escape/notion-alternatives-without-ai",
+    "/zh-hant/escape/offline-notion-alternatives"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/account-free-note-taking-apps",
+    "/zh-hant/escape/notion-alternatives-without-ai",
+    "/zh-hant/escape/offline-notion-alternatives"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/anytype",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/anytype"
+   ],
+   "alternates": {
+    "en": "/software/anytype",
+    "zh-Hant": "/zh-hant/software/anytype"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/anytype",
+    "https://toolelse.com/zh-hant/software/anytype"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/notion-alternatives-without-ai",
+    "/zh-hant/escape/offline-notion-alternatives",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/notion-alternatives-without-ai",
+    "/zh-hant/escape/offline-notion-alternatives"
+   ],
+   "languageLinks": [
+    "/software/anytype"
+   ],
+   "fetchedAt": "2026-12-27T14:10:35.422Z",
+   "depth": 1,
+   "incoming": [
+    "/zh-hant",
+    "/zh-hant/escape/notion-alternatives-without-ai",
+    "/zh-hant/escape/offline-notion-alternatives"
+   ],
+   "incomingContextual": [
+    "/zh-hant",
+    "/zh-hant/escape/notion-alternatives-without-ai",
+    "/zh-hant/escape/offline-notion-alternatives"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/appflowy",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/appflowy"
+   ],
+   "alternates": {
+    "en": "/software/appflowy",
+    "zh-Hant": "/zh-hant/software/appflowy"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/appflowy",
+    "https://toolelse.com/zh-hant/software/appflowy"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/notion-alternatives-without-ai",
+    "/zh-hant/escape/offline-notion-alternatives",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/notion-alternatives-without-ai",
+    "/zh-hant/escape/offline-notion-alternatives"
+   ],
+   "languageLinks": [
+    "/software/appflowy"
+   ],
+   "fetchedAt": "2026-12-27T14:10:36.557Z",
+   "depth": 1,
+   "incoming": [
+    "/zh-hant",
+    "/zh-hant/escape/notion-alternatives-without-ai",
+    "/zh-hant/escape/offline-notion-alternatives"
+   ],
+   "incomingContextual": [
+    "/zh-hant",
+    "/zh-hant/escape/notion-alternatives-without-ai",
+    "/zh-hant/escape/offline-notion-alternatives"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/foxit-pdf-editor",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/foxit-pdf-editor"
+   ],
+   "alternates": {
+    "en": "/software/foxit-pdf-editor",
+    "zh-Hant": "/zh-hant/software/foxit-pdf-editor"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/foxit-pdf-editor",
+    "https://toolelse.com/zh-hant/software/foxit-pdf-editor"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/pdf-editors-without-a-subscription",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/pdf-editors-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/software/foxit-pdf-editor"
+   ],
+   "fetchedAt": "2026-12-27T14:10:36.763Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/pdf-editors-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/pdf-editors-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/gimp",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/gimp"
+   ],
+   "alternates": {
+    "en": "/software/gimp",
+    "zh-Hant": "/zh-hant/software/gimp"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/gimp",
+    "https://toolelse.com/zh-hant/software/gimp"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/photoshop-alternatives-without-a-subscription",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/photoshop-alternatives-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/software/gimp"
+   ],
+   "fetchedAt": "2026-12-27T14:10:37.014Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/photoshop-alternatives-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/photoshop-alternatives-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/grazie-free-browser",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/grazie-free-browser"
+   ],
+   "alternates": {
+    "en": "/software/grazie-free-browser",
+    "zh-Hant": "/zh-hant/software/grazie-free-browser"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/grazie-free-browser",
+    "https://toolelse.com/zh-hant/software/grazie-free-browser"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/software/grazie-free-browser"
+   ],
+   "fetchedAt": "2026-12-27T14:10:37.145Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/healthy-minds-program",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/healthy-minds-program"
+   ],
+   "alternates": {
+    "en": "/software/healthy-minds-program",
+    "zh-Hant": "/zh-hant/software/healthy-minds-program"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/healthy-minds-program",
+    "https://toolelse.com/zh-hant/software/healthy-minds-program"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/meditation-apps-without-a-subscription",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/meditation-apps-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/software/healthy-minds-program"
+   ],
+   "fetchedAt": "2026-12-27T14:10:37.189Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/meditation-apps-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/meditation-apps-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/hemingway-classic",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/hemingway-classic"
+   ],
+   "alternates": {
+    "en": "/software/hemingway-classic",
+    "zh-Hant": "/zh-hant/software/hemingway-classic"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/hemingway-classic",
+    "https://toolelse.com/zh-hant/software/hemingway-classic"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/software/hemingway-classic"
+   ],
+   "fetchedAt": "2026-12-27T14:10:37.484Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/hemingway-free-web",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/hemingway-free-web"
+   ],
+   "alternates": {
+    "en": "/software/hemingway-free-web",
+    "zh-Hant": "/zh-hant/software/hemingway-free-web"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/hemingway-free-web",
+    "https://toolelse.com/zh-hant/software/hemingway-free-web"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/software/hemingway-free-web"
+   ],
+   "fetchedAt": "2026-12-27T14:10:38.228Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/insight-timer",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/insight-timer"
+   ],
+   "alternates": {
+    "en": "/software/insight-timer",
+    "zh-Hant": "/zh-hant/software/insight-timer"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/insight-timer",
+    "https://toolelse.com/zh-hant/software/insight-timer"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/meditation-apps-without-a-subscription",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/meditation-apps-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/software/insight-timer"
+   ],
+   "fetchedAt": "2026-12-27T14:10:38.560Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/meditation-apps-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/meditation-apps-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/joplin",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/joplin"
+   ],
+   "alternates": {
+    "en": "/software/joplin",
+    "zh-Hant": "/zh-hant/software/joplin"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/joplin",
+    "https://toolelse.com/zh-hant/software/joplin"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/simple-notion-alternatives",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/simple-notion-alternatives"
+   ],
+   "languageLinks": [
+    "/software/joplin"
+   ],
+   "fetchedAt": "2026-12-27T14:10:38.598Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/simple-notion-alternatives",
+    "/zh-hant/hidden-gems"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/simple-notion-alternatives",
+    "/zh-hant/hidden-gems"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/krita",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/krita"
+   ],
+   "alternates": {
+    "en": "/software/krita",
+    "zh-Hant": "/zh-hant/software/krita"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/krita",
+    "https://toolelse.com/zh-hant/software/krita"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/photoshop-alternatives-without-a-subscription",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/photoshop-alternatives-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/software/krita"
+   ],
+   "fetchedAt": "2026-12-27T14:10:38.673Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/photoshop-alternatives-without-a-subscription",
+    "/zh-hant/hidden-gems"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/photoshop-alternatives-without-a-subscription",
+    "/zh-hant/hidden-gems"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/languagetool-local-cli-6-6",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/languagetool-local-cli-6-6"
+   ],
+   "alternates": {
+    "en": "/software/languagetool-local-cli-6-6",
+    "zh-Hant": "/zh-hant/software/languagetool-local-cli-6-6"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/languagetool-local-cli-6-6",
+    "https://toolelse.com/zh-hant/software/languagetool-local-cli-6-6"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/privacy-friendly-grammarly-alternatives",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/privacy-friendly-grammarly-alternatives"
+   ],
+   "languageLinks": [
+    "/software/languagetool-local-cli-6-6"
+   ],
+   "fetchedAt": "2026-12-27T14:10:38.946Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/privacy-friendly-grammarly-alternatives"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/privacy-friendly-grammarly-alternatives"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/medito",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/medito"
+   ],
+   "alternates": {
+    "en": "/software/medito",
+    "zh-Hant": "/zh-hant/software/medito"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/medito",
+    "https://toolelse.com/zh-hant/software/medito"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/meditation-apps-without-a-subscription",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/meditation-apps-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/software/medito"
+   ],
+   "fetchedAt": "2026-12-27T14:10:39.785Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/meditation-apps-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/meditation-apps-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/obsidian",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/obsidian"
+   ],
+   "alternates": {
+    "en": "/software/obsidian",
+    "zh-Hant": "/zh-hant/software/obsidian"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/obsidian",
+    "https://toolelse.com/zh-hant/software/obsidian"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/account-free-note-taking-apps",
+    "/zh-hant/escape/simple-notion-alternatives",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/account-free-note-taking-apps",
+    "/zh-hant/escape/simple-notion-alternatives"
+   ],
+   "languageLinks": [
+    "/software/obsidian"
+   ],
+   "fetchedAt": "2026-12-27T14:10:39.799Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/account-free-note-taking-apps",
+    "/zh-hant/escape/simple-notion-alternatives"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/account-free-note-taking-apps",
+    "/zh-hant/escape/simple-notion-alternatives"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/omnifocus",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/omnifocus"
+   ],
+   "alternates": {
+    "en": "/software/omnifocus",
+    "zh-Hant": "/zh-hant/software/omnifocus"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/omnifocus",
+    "https://toolelse.com/zh-hant/software/omnifocus"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/productivity-apps-you-can-buy-once",
+    "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/productivity-apps-you-can-buy-once",
+    "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase"
+   ],
+   "languageLinks": [
+    "/software/omnifocus"
+   ],
+   "fetchedAt": "2026-12-27T14:10:40.126Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/productivity-apps-you-can-buy-once",
+    "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/productivity-apps-you-can-buy-once",
+    "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/paint-net",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/paint-net"
+   ],
+   "alternates": {
+    "en": "/software/paint-net",
+    "zh-Hant": "/zh-hant/software/paint-net"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/paint-net",
+    "https://toolelse.com/zh-hant/software/paint-net"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/photoshop-alternatives-without-a-subscription",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/photoshop-alternatives-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/software/paint-net"
+   ],
+   "fetchedAt": "2026-12-27T14:10:40.312Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/photoshop-alternatives-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/photoshop-alternatives-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/pdf-xchange-editor",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/pdf-xchange-editor"
+   ],
+   "alternates": {
+    "en": "/software/pdf-xchange-editor",
+    "zh-Hant": "/zh-hant/software/pdf-xchange-editor"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/pdf-xchange-editor",
+    "https://toolelse.com/zh-hant/software/pdf-xchange-editor"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/pdf-editors-without-a-subscription",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/pdf-editors-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/software/pdf-xchange-editor"
+   ],
+   "fetchedAt": "2026-12-27T14:10:40.450Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/pdf-editors-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/pdf-editors-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/pdf24-creator",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/pdf24-creator"
+   ],
+   "alternates": {
+    "en": "/software/pdf24-creator",
+    "zh-Hant": "/zh-hant/software/pdf24-creator"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/pdf24-creator",
+    "https://toolelse.com/zh-hant/software/pdf24-creator"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/pdf-editors-without-a-subscription",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/pdf-editors-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/software/pdf24-creator"
+   ],
+   "fetchedAt": "2026-12-27T14:10:40.465Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/pdf-editors-without-a-subscription",
+    "/zh-hant/hidden-gems"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/pdf-editors-without-a-subscription",
+    "/zh-hant/hidden-gems"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/pdfgear",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/pdfgear"
+   ],
+   "alternates": {
+    "en": "/software/pdfgear",
+    "zh-Hant": "/zh-hant/software/pdfgear"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/pdfgear",
+    "https://toolelse.com/zh-hant/software/pdfgear"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/pdf-editors-without-a-subscription",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/pdf-editors-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/software/pdfgear"
+   ],
+   "fetchedAt": "2026-12-27T14:10:41.514Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/pdf-editors-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/pdf-editors-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/prowritingaid",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/prowritingaid"
+   ],
+   "alternates": {
+    "en": "/software/prowritingaid",
+    "zh-Hant": "/zh-hant/software/prowritingaid"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/prowritingaid",
+    "https://toolelse.com/zh-hant/software/prowritingaid"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/software/prowritingaid"
+   ],
+   "fetchedAt": "2026-12-27T14:10:41.679Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/real-write-passive-checker",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/real-write-passive-checker"
+   ],
+   "alternates": {
+    "en": "/software/real-write-passive-checker",
+    "zh-Hant": "/zh-hant/software/real-write-passive-checker"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/real-write-passive-checker",
+    "https://toolelse.com/zh-hant/software/real-write-passive-checker"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/software/real-write-passive-checker"
+   ],
+   "fetchedAt": "2026-12-27T14:10:41.718Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/grammarly-alternatives-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/sejda",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/sejda"
+   ],
+   "alternates": {
+    "en": "/software/sejda",
+    "zh-Hant": "/zh-hant/software/sejda"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/sejda",
+    "https://toolelse.com/zh-hant/software/sejda"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/pdf-editors-without-a-subscription",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/pdf-editors-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/software/sejda"
+   ],
+   "fetchedAt": "2026-12-27T14:10:41.781Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/pdf-editors-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/pdf-editors-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/simplenote",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/simplenote"
+   ],
+   "alternates": {
+    "en": "/software/simplenote",
+    "zh-Hant": "/zh-hant/software/simplenote"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/simplenote",
+    "https://toolelse.com/zh-hant/software/simplenote"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/simple-notion-alternatives",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/simple-notion-alternatives"
+   ],
+   "languageLinks": [
+    "/software/simplenote"
+   ],
+   "fetchedAt": "2026-12-27T14:10:41.893Z",
+   "depth": 1,
+   "incoming": [
+    "/zh-hant",
+    "/zh-hant/escape/simple-notion-alternatives"
+   ],
+   "incomingContextual": [
+    "/zh-hant",
+    "/zh-hant/escape/simple-notion-alternatives"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/smiling-mind",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/smiling-mind"
+   ],
+   "alternates": {
+    "en": "/software/smiling-mind",
+    "zh-Hant": "/zh-hant/software/smiling-mind"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/smiling-mind",
+    "https://toolelse.com/zh-hant/software/smiling-mind"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/meditation-apps-without-a-subscription",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/meditation-apps-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/software/smiling-mind"
+   ],
+   "fetchedAt": "2026-12-27T14:10:41.937Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/meditation-apps-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/meditation-apps-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/standard-notes",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/standard-notes"
+   ],
+   "alternates": {
+    "en": "/software/standard-notes",
+    "zh-Hant": "/zh-hant/software/standard-notes"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/standard-notes",
+    "https://toolelse.com/zh-hant/software/standard-notes"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/account-free-note-taking-apps",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/account-free-note-taking-apps"
+   ],
+   "languageLinks": [
+    "/software/standard-notes"
+   ],
+   "fetchedAt": "2026-12-27T14:10:42.984Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/account-free-note-taking-apps"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/account-free-note-taking-apps"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/stirling-pdf",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/stirling-pdf"
+   ],
+   "alternates": {
+    "en": "/software/stirling-pdf",
+    "zh-Hant": "/zh-hant/software/stirling-pdf"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/stirling-pdf",
+    "https://toolelse.com/zh-hant/software/stirling-pdf"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/pdf-editors-without-a-subscription",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/pdf-editors-without-a-subscription"
+   ],
+   "languageLinks": [
+    "/software/stirling-pdf"
+   ],
+   "fetchedAt": "2026-12-27T14:10:43.147Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/pdf-editors-without-a-subscription"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/pdf-editors-without-a-subscription"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/things",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/things"
+   ],
+   "alternates": {
+    "en": "/software/things",
+    "zh-Hant": "/zh-hant/software/things"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/things",
+    "https://toolelse.com/zh-hant/software/things"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/productivity-apps-you-can-buy-once",
+    "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/productivity-apps-you-can-buy-once",
+    "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase"
+   ],
+   "languageLinks": [
+    "/software/things"
+   ],
+   "fetchedAt": "2026-12-27T14:10:43.371Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/productivity-apps-you-can-buy-once",
+    "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/productivity-apps-you-can-buy-once",
+    "/zh-hant/escape/todoist-alternatives-with-a-one-time-purchase"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/vale-local-passive-3-24-0",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/vale-local-passive-3-24-0"
+   ],
+   "alternates": {
+    "en": "/software/vale-local-passive-3-24-0",
+    "zh-Hant": "/zh-hant/software/vale-local-passive-3-24-0"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/vale-local-passive-3-24-0",
+    "https://toolelse.com/zh-hant/software/vale-local-passive-3-24-0"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/privacy-friendly-grammarly-alternatives",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/privacy-friendly-grammarly-alternatives"
+   ],
+   "languageLinks": [
+    "/software/vale-local-passive-3-24-0"
+   ],
+   "fetchedAt": "2026-12-27T14:10:43.436Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/privacy-friendly-grammarly-alternatives"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/privacy-friendly-grammarly-alternatives"
+   ]
+  },
+  {
+   "cohort": "rest",
+   "path": "/zh-hant/software/write-good-local-library-1-0-8",
+   "status": 200,
+   "location": null,
+   "robotsHeader": null,
+   "robotsMeta": "index, follow",
+   "canonical": [
+    "https://toolelse.com/zh-hant/software/write-good-local-library-1-0-8"
+   ],
+   "alternates": {
+    "en": "/software/write-good-local-library-1-0-8",
+    "zh-Hant": "/zh-hant/software/write-good-local-library-1-0-8"
+   },
+   "alternateHrefs": [
+    "https://toolelse.com/software/write-good-local-library-1-0-8",
+    "https://toolelse.com/zh-hant/software/write-good-local-library-1-0-8"
+   ],
+   "lang": "zh-Hant",
+   "h1": 1,
+   "links": [
+    "/zh-hant",
+    "/zh-hant/escape/privacy-friendly-grammarly-alternatives",
+    "/zh-hant/privacy"
+   ],
+   "contextualLinks": [
+    "/zh-hant",
+    "/zh-hant/escape/privacy-friendly-grammarly-alternatives"
+   ],
+   "languageLinks": [
+    "/software/write-good-local-library-1-0-8"
+   ],
+   "fetchedAt": "2026-12-27T14:10:43.664Z",
+   "depth": 2,
+   "incoming": [
+    "/zh-hant/escape/privacy-friendly-grammarly-alternatives"
+   ],
+   "incomingContextual": [
+    "/zh-hant/escape/privacy-friendly-grammarly-alternatives"
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "path": "/?constraint=offline",
+   "status": 200,
+   "robotsMeta": "noindex, follow",
+   "robotsHeader": null,
+   "fetchedAt": "2026-12-27T14:10:45.472Z"
+  },
+  {
+   "path": "/discover",
+   "status": 200,
+   "robotsMeta": "noindex, nofollow",
+   "robotsHeader": null,
+   "fetchedAt": "2026-12-27T14:10:45.127Z"
+  },
+  {
+   "path": "/preview/note-portability",
+   "status": 404,
+   "robotsMeta": "noindex, index, follow",
+   "robotsHeader": null,
+   "fetchedAt": "2026-12-27T14:10:45.127Z"
+  },
+  {
+   "path": "/preview/note-portability/zh-hant",
+   "status": 404,
+   "robotsMeta": "noindex, index, follow",
+   "robotsHeader": null,
+   "fetchedAt": "2026-12-27T14:10:45.127Z"
+  },
+  {
+   "path": "/privacy",
+   "status": 200,
+   "robotsMeta": "noindex, follow",
+   "robotsHeader": null,
+   "fetchedAt": "2026-12-27T14:10:45.125Z"
+  },
+  {
+   "path": "/zh-hant/discover",
+   "status": 200,
+   "robotsMeta": "noindex, nofollow",
+   "robotsHeader": null,
+   "fetchedAt": "2026-12-27T14:10:45.127Z"
+  },
+  {
+   "path": "/zh-hant/privacy",
+   "status": 200,
+   "robotsMeta": "noindex, follow",
+   "robotsHeader": null,
+   "fetchedAt": "2026-12-27T14:10:45.126Z"
+  }
+ ]
+}
