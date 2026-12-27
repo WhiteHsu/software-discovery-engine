@@ -58,7 +58,7 @@ export async function sitemapResponse(context:SeoContext,load:()=>Promise<string
  const headers={'Content-Type':'application/xml; charset=utf-8','Cache-Control':'no-store','X-Robots-Tag':'noindex'};
  if(!context.indexable)return new Response(sitemapXml(context.origin,[]),{headers});
  try{return new Response(sitemapXml(context.origin,await load()),{headers});}
- catch{return new Response('Sitemap temporarily unavailable.',{status:503,headers:{...headers,'Content-Type':'text/plain; charset=utf-8','Retry-After':'300'}});}
+ catch(error){console.error('[sitemap] inventory unavailable',error);return new Response('Sitemap temporarily unavailable.',{status:503,headers:{...headers,'Content-Type':'text/plain; charset=utf-8','Retry-After':'300'}});}
 }
 export function robotsConfig(context:SeoContext){
  return context.indexable?{rules:{userAgent:'*',allow:'/',disallow:'/api/'},sitemap:context.origin+'/sitemap.xml'}:{rules:{userAgent:'*',disallow:'/'}};

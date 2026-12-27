@@ -1,6 +1,6 @@
 import type {GemCard} from '../discovery/hidden-gems.ts';
 import {indexableGemCollection} from '../discovery/hidden-gems.ts';
-import {zh} from './localized.ts';
+import {zh,pendingTranslation} from './localized.ts';
 
 const editorial:Record<string,string>={
  'Personal notebooks':'個人筆記本',
@@ -11,6 +11,7 @@ const editorial:Record<string,string>={
  'A Windows desktop option to explore for arranging PDF pages. Check the reviewed edition and editing limits.':'可進一步了解的 Windows 桌面 PDF 頁面整理工具，請查閱已查核的版本與編輯限制。',
 };
 export function gemText(value:string){return editorial[value]??zh(value);}
+export function gemTextOrPending(value:string){return gemText(value)??pendingTranslation;}
 // Keep English selection/order/positions intact. Never substitute or remove a
 // qualified pick merely to fit a translation dictionary.
 export function localizedGemsReady(cards:readonly GemCard[]){
