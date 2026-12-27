@@ -8,7 +8,7 @@ import { rankCandidates, escapeDefinitions } from '../lib/discovery/escape-model
 const english = 'Brand new unreviewed English wording';
 const claim = { slug: 'new-claim', name: english, description: english, value: english, verificationStatus: 'verified', sources: [{ title: 'Source', url: 'https://example.org', retrievedAt: null }], confidence: 0.9, lastVerifiedAt: '2026-12-01T00:00:00Z' };
 
-test('an untranslated edit keeps the published product and labels only the changed text', () => {
+test('an untranslated edit keeps the published product and labels the text it may have outdated', () => {
   for (const product of products) {
     for (const field of ['attributes', 'audiences', 'problems', 'anchors']) {
       const changed = structuredClone(product);
@@ -21,7 +21,13 @@ test('an untranslated edit keeps the published product and labels only the chang
       if (field !== 'anchors') assert.equal(added.name, '待翻譯項目');
       assert.deepEqual(added.sources, claim.sources);
       assert.equal(added.lastVerifiedAt, claim.lastVerifiedAt);
-      assert.deepEqual(zh[field].slice(0, -1), translateProduct(product)[field]);
+      const before = translateProduct(product)[field], after = zh[field].slice(0, -1);
+      const withheld = ['attributes', 'anchors'].includes(field);
+      if (!withheld) assert.deepEqual(after, before);
+      // Names, yes/no facts, status, sources and dates always survive.
+      const facts = c => ({ ...c, value: typeof c.value === 'string' ? null : c.value, description: null, relationshipType: null });
+      assert.deepEqual(after.map(facts), before.map(facts));
+      if (withheld) for (const c of zh.anchors) if (c.description) assert.equal(c.description, pendingTranslation);
     }
     const described = translateProduct({ ...product, description: english });
     assert.equal(described.description, pendingTranslation);
@@ -64,4 +70,5 @@ test('hand-written guide copy is withheld when a price, quota or limit changes',
   assert.match(pricing.value, /500 words/);
   pricing.value = pricing.value.replace('500 words', '400 words');
   assert.equal(reviewedCopyCurrent(quota), false);
+  assert.doesNotMatch(JSON.stringify(translateProduct(quota)), /500 ?(字|個英文單字|words)/);
 });

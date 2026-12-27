@@ -18,8 +18,9 @@ export function localizedAvailable(page:EscapePage|null):page is EscapePage{
 // Route names are fixed topic names, so the registered name stays valid while a rename is translated.
 const reviewedNames=new Map<string,string>(escapeDefinitions.map(d=>[d.slug,d.name]));
 export function zhRouteName(route:{slug:string;name:string}){return zh(route.name)??zh(reviewedNames.get(route.slug))??route.slug;}
-// Hand-written Chinese guide copy restates prices, quotas and limits. Show it only while the
-// product text it was reviewed against is unchanged.
+// A product's descriptions, limits and hand-written guide copy restate each other's prices and
+// quotas, so they are reviewed as one unit: one changed text withholds all of them. Names,
+// yes/no facts, sources and dates stay.
 export function reviewedCopyCurrent(product:ProductPage){
  return !!zh(product.description)&&[...product.attributes,...product.anchors].filter(supported).every(c=>
   (typeof c.value!=='string'||!!zhValue(c))&&(!c.relationshipType||!c.description||!!zh(c.description)));

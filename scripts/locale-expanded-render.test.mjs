@@ -69,7 +69,9 @@ try{
  assert.match(visible((await get('/zh-hant'+quotaPath)).html),/500 個英文單字/);
  quota.value=quotaText.replace('500 words','400 words');assert.notEqual(quota.value,quotaText);
  const changedQuota=await state(quotaPath);published(changedQuota,quotaPath);assert.doesNotMatch(changedQuota.zh.html,/500 個英文單字/);assert.match(visible(changedQuota.zh.html),/中文翻譯待查核/);checks++;
- quota.value=quotaText;
+ const quotaProduct='/software/prowritingaid',changedProduct=await state(quotaProduct);published(changedProduct,quotaProduct);
+ for(const s of [changedQuota,changedProduct])assert.doesNotMatch(s.zh.html,/500 ?(字|個英文單字|words)/);assert.match(visible(changedProduct.zh.html),/中文翻譯待查核/);checks++;
+ quota.value=quotaText;published(await state(quotaProduct),quotaProduct);
  // Temporary read failures are retryable errors, never a 404, noindex or a shorter sitemap.
  let calls=0;
  for(const [label,inject] of [['all product reads',p=>p.endsWith('/rpc/product_discovery_page')],['all route reads',p=>p.endsWith('/escape_routes')],['partial product reads',p=>p.endsWith('/rpc/product_discovery_page')&&++calls%7===0]]){

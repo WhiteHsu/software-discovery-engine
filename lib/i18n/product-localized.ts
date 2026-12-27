@@ -1,7 +1,7 @@
 import type {ProductPage,Claim} from '../discovery/model.ts';
 import {supported,claimValue} from '../discovery/model.ts';
 import {translatedProductSlugs} from './product-slugs.ts';
-import {zh,zhOrPending} from './localized.ts';
+import {zh,zhOrPending,pendingTranslation,reviewedCopyCurrent} from './localized.ts';
 // Dedicated sections render translated fixed headings and claim values, not taxonomy metadata.
 const dedicated=new Set(['pricing-model','supported-platforms','trade-off-summary']);
 const meaningReady=(c:Claim)=>!c.description||!!zh(c.description);
@@ -18,7 +18,9 @@ export function localizedProductReady(p:ProductPage|null):p is ProductPage{
 // Only display copies are translated. Shared facts, evidence, dates, status and order stay intact.
 export function translateProduct(p:ProductPage):ProductPage{
  if(!localizedProductAvailable(p))throw Error('Unavailable product translation');
- const value=(c:Claim)=>typeof c.value==='string'&&supported(c)?zh(c.value)??zhOrPending(claimValue(c)):c.value;
- const claim=(c:Claim,brand=false):Claim=>({...c,name:brand?c.name:zh(c.name)??'待翻譯項目',description:zhOrPending(c.description)??null,relationshipType:zhOrPending(c.relationshipType),value:value(c)});
- return {...p,description:zhOrPending(p.description)??null,attributes:p.attributes.map(c=>claim(c)),anchors:p.anchors.map(c=>claim(c,true)),audiences:p.audiences.map(c=>claim(c)),problems:p.problems.map(c=>claim(c))};
+ const current=reviewedCopyCurrent(p);
+ const text=(v:string|null|undefined)=>v&&!current?pendingTranslation:zhOrPending(v);
+ const value=(c:Claim)=>typeof c.value==='string'&&supported(c)?current?zh(c.value)??zhOrPending(claimValue(c)):pendingTranslation:c.value;
+ const claim=(c:Claim,brand=false):Claim=>({...c,name:brand?c.name:zh(c.name)??'待翻譯項目',description:(brand?text(c.description):zhOrPending(c.description))??null,relationshipType:zhOrPending(c.relationshipType),value:value(c)});
+ return {...p,description:text(p.description)??null,attributes:p.attributes.map(c=>claim(c)),anchors:p.anchors.map(c=>claim(c,true)),audiences:p.audiences.map(c=>claim(c)),problems:p.problems.map(c=>claim(c))};
 }

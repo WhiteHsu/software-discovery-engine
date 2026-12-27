@@ -2,7 +2,7 @@ import { productSourceTitle } from '@/lib/discovery/product-source-title';
 import {productWorkflowCopy} from "@/lib/discovery/product-workflow-copy";
 import {getChineseEscape,getChineseProduct} from '@/lib/i18n/server';
 import {languageAlternates} from '@/lib/i18n/pilot';
-import {zh,zhOrPending,zhRouteName} from '@/lib/i18n/localized';
+import {pendingTranslation,reviewedCopyCurrent,zh,zhOrPending,zhRouteName} from '@/lib/i18n/localized';
 import TranslationNotice from '@/components/TranslationNotice';
 import {localizedProductReady,translateProduct} from '@/lib/i18n/product-localized';
 import {indexableProduct,productData,jsonLd,isoDate} from "@/lib/discovery/structured-data";
@@ -21,7 +21,7 @@ type Props = { params: Promise<{ slug: string }> };
 export const dynamic = "force-dynamic";
 export async function generateMetadata({params}:Props):Promise<Metadata>{
  const {slug}=await params,p=await getChineseProduct(slug),seo=await requestSeo();
- return {title:p?.name??'產品暫時無法提供',description:p?zh(p.description)??`查看 ${p.name} 已查核的用途、價格與限制。`:undefined,alternates:{canonical:'/zh-hant/software/'+slug,...(p?{languages:languageAlternates('/software/'+slug)}:{})},robots:{index:seo.indexable&&!!p&&indexableProduct(p),follow:seo.indexable&&!!p&&indexableProduct(p)}};
+ return {title:p?.name??'產品暫時無法提供',description:p?(reviewedCopyCurrent(p)?zh(p.description):undefined)??`查看 ${p.name} 已查核的用途、價格與限制。`:undefined,alternates:{canonical:'/zh-hant/software/'+slug,...(p?{languages:languageAlternates('/software/'+slug)}:{})},robots:{index:seo.indexable&&!!p&&indexableProduct(p),follow:seo.indexable&&!!p&&indexableProduct(p)}};
 }
 function displayValue(c:Claim){const v=claimValue(c);return v==='Yes'?'是':v==='No'?'否':v==='未知'||v==='Unknown'?'未知':v;}
 function date(d:string|null) { return d && Number.isFinite(Date.parse(d)) ? new Date(d).toISOString().slice(0,10) : "未知"; }
@@ -43,12 +43,12 @@ export default async function Product({params}:Props) {
   const attribute=(slug:string)=>p.attributes.find(c=>c.slug===slug);
   const pricing=attribute("pricing-model"),platforms=attribute("supported-platforms"),tradeoffs=attribute("trade-off-summary");
   const facts=p.attributes.filter(c=>!["pricing-model","supported-platforms","trade-off-summary"].includes(c.slug));
-  const privacyOperation=zhOrPending(reviewedPrivacyOperation(original));
+  const reviewedOperation=reviewedPrivacyOperation(original),privacyOperation=reviewedOperation&&!reviewedCopyCurrent(original)?pendingTranslation:zhOrPending(reviewedOperation);
   const positive=facts.filter(c=>c.slug!=="privacy-friendly"&&supported(c)&&c.verificationStatus==="verified"&&c.value===true);
   const audiences=p.audiences.filter(supported),problems=p.problems.filter(supported),anchors=p.anchors.filter(supported);
   return <article className={styles.page}>
     <nav aria-label="導覽路徑"><Link href="/zh-hant">首頁</Link> / {p.name}</nav>
-    {seo.indexable&&!preview&&indexableProduct(p)&&<script type="application/ld+json" dangerouslySetInnerHTML={{__html:jsonLd({...productData(seo.origin,original),'@graph':productData(seo.origin,original)['@graph'].map((node,i)=>i===2?{...node,'@id':seo.origin+'/zh-hant/software/'+slug+'#breadcrumbs',itemListElement:[{'@type':'ListItem',position:1,name:'首頁',item:seo.origin+'/zh-hant'},{'@type':'ListItem',position:2,name:p.name,item:seo.origin+'/zh-hant/software/'+slug}]}:JSON.parse(JSON.stringify({...node,description:zh(original.description),inLanguage:'zh-Hant'}).replaceAll(seo.origin+'/software/'+slug,seo.origin+'/zh-hant/software/'+slug)))})}}/>}
+    {seo.indexable&&!preview&&indexableProduct(p)&&<script type="application/ld+json" dangerouslySetInnerHTML={{__html:jsonLd({...productData(seo.origin,original),'@graph':productData(seo.origin,original)['@graph'].map((node,i)=>i===2?{...node,'@id':seo.origin+'/zh-hant/software/'+slug+'#breadcrumbs',itemListElement:[{'@type':'ListItem',position:1,name:'首頁',item:seo.origin+'/zh-hant'},{'@type':'ListItem',position:2,name:p.name,item:seo.origin+'/zh-hant/software/'+slug}]}:JSON.parse(JSON.stringify({...node,description:reviewedCopyCurrent(original)?zh(original.description):undefined,inLanguage:'zh-Hant'}).replaceAll(seo.origin+'/software/'+slug,seo.origin+'/zh-hant/software/'+slug)))})}}/>}
     {preview&&<aside className={styles.preview}>本機草稿預覽，尚未核准發布。</aside>}
     {!localizedProductReady(original)&&<TranslationNotice english={'/software/'+slug}/>}
     <header className={styles.hero}><p className="eyebrow">值得進一步了解的軟體</p><h1>{p.name}</h1><p className={styles.positioning}>{workflowCopy?.description??p.description??"產品定位尚未查核。"}</p>
