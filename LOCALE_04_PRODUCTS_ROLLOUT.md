@@ -1,5 +1,7 @@
 # Locale-04: Traditional Chinese product details — #20 Phase 2
 
+> Superseded in part: untranslated changes no longer withhold the Chinese page. See [SEO_R02_PUBLICATION_CONTRACT.md](./SEO_R02_PUBLICATION_CONTRACT.md).
+
 Adds reviewed Traditional Chinese display copies for the 30 currently published products. English product evidence, publication eligibility, editorial order, values, source links/titles and verification dates remain shared. New or changed untranslated content withholds its Chinese equivalent rather than displaying stale claims. Product brand names and source titles remain original.
 
 Coverage: /zh-hant/software/[slug], bidirectional language navigation, Chinese comparison-to-product links, localized metadata and structured data, reciprocal hreflang, sitemap and v2 product/outbound collection. When all current products remain eligible, the sitemap contains 83 URLs. Discover/search and Hidden Gems localization remain Phase 3; do not close #20 yet.
