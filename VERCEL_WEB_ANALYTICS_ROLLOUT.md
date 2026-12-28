@@ -18,7 +18,7 @@ The three hand-written Notion guides were published after the allowlist was writ
 
 - Counting starts at the production release of this change. Earlier views cannot be recovered. Record the release date before comparing periods.
 - Pages opened after a guide can also show more views from that date, because those visits are now counted. That step is not growth.
-- Views with a query string, fragment or path in the referrer are still omitted, so counts are a lower bound.
+- Views are still omitted when the referrer has a query string or fragment, is another site's inner page, or is an unlisted ToolElse page. Counts are a lower bound.
 - First-party discovery analytics (v2) still does not record guides. Its database function accepts only registered comparison routes, so that needs a separate migration and owner approval.
 - Four other published URLs are still not listed: /escape/portable-personal-notes, /zh-hant/escape/portable-personal-notes, /escape/account-free-note-taking-apps and /software/standard-notes. A visit that starts there is not counted, even if it continues to a guide by an in-site link.
 - After release: open one guide, then check that it appears in the Vercel Web Analytics dashboard.
