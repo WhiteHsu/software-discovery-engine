@@ -33,3 +33,11 @@ test('both languages of each Notion guide have the same structure and no interna
     assert.equal(notionOfflineNote('simple-notion-alternatives', language), undefined);
   }
 });
+
+test('the offline note comes before the comparison table in both languages', () => {
+  for (const page of ['escape', 'zh-hant/escape']) {
+    const source = readFileSync(new URL(`../app/${page}/[slug]/page.tsx`, import.meta.url), 'utf8');
+    const note = source.indexOf('<NotionOfflineNote');
+    assert.ok(note > source.indexOf('</header>') && note < source.indexOf('<table>'), page);
+  }
+});

@@ -39,8 +39,8 @@ Each brief covers the English and Traditional Chinese page.
 ### 4. Offline fit: `/escape/offline-notion-alternatives`
 
 - Reader decision: do I need a different app to work offline, and which one?
-- Leading answer (unchanged): the comparison table.
-- Change: a section on when Notion itself is enough, with its limits.
+- Leading answer: whether Notion itself is enough, then the comparison table (unchanged).
+- Change: a section on when Notion itself is enough, with its limits. It comes before the comparison table, because it answers whether the reader needs another app at all.
 - Evidence: N1. Database-driven product claims on this page are not edited.
 
 ## Kept from earlier tests

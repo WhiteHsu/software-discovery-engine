@@ -1,4 +1,5 @@
 import NotionMoveLinks from '@/components/NotionMoveLinks';
+import NotionOfflineNote from '@/components/NotionOfflineNote';
 import {meditationGuideComparison} from "@/lib/discovery/meditation-guide-comparison";
 import {writingGuideComparison} from "@/lib/discovery/writing-guide-comparison";
 import {noteGuideComparison} from "@/lib/discovery/note-guide-comparison";
@@ -46,6 +47,7 @@ export default async function Escape({params}:Props){
     <DiscoveryTracker enabled={!preview&&pageTrackingEnabled()} surface="escape" slug={slug} products={qualified.filter(c=>c.product.status==="published").map((c,i)=>({slug:c.product.slug,position:i+1}))} />
     {preview&&<aside className={styles.notice}>Local draft preview · This route and its candidates have not been approved for publication.</aside>}
     <header><p className="eyebrow">Find a better fit</p><h1>{p.name}</h1><p>{p.description}</p><p>Route reviewed: <time dateTime={isoDate(p.lastVerifiedAt)??undefined}>{date(p.lastVerifiedAt)}</time></p></header>
+    <NotionOfflineNote slug={slug} language="en"/>
     <section><h2>Compare the candidates</h2>{!guide&&<><p>Only candidates with verified constraint fit and sufficient evidence confidence qualify. A small novelty advantage can reorder qualified candidates; popularity does not determine the order.</p><p>Not listed in this comparison does not necessarily mean unsupported. Evidence may be missing, insufficient or outside the reviewed scope.</p></>}
       {qualified.length?<div className={styles.tableWrap}><table><caption>Qualified candidates and documented limits</caption><thead><tr><th>Product</th><th>Constraint fit</th><th>{guide?.firstColumn ?? (showCustomComparison ? (isTodoistMigration ? 'How to move from Todoist' : 'What you can do without AI') : 'Pricing')}</th><th>{guide?.secondColumn ?? (showCustomComparison ? (isTodoistMigration ? 'What carries over and what to rebuild' : 'If you want to use AI') : 'Trade-offs')}</th><th>Latest claim check</th></tr></thead><tbody>{qualified.map(c=>{
         const attr=(slug:string)=>c.product.attributes.find(a=>a.slug===slug);
