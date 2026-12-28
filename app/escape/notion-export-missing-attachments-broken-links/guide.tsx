@@ -1,3 +1,4 @@
+import OfficialHelp from '@/components/OfficialHelp';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { notionExportFormatsPath } from '@/lib/discovery/notion-export-formats-path';
@@ -59,9 +60,15 @@ export function Guide({ locale }: { locale: Locale }) {
           </section>
         ))}
         <section>
+          <h2>{guide.limitsTitle}</h2>
+          <ul>{guide.limits.map(item => <li key={item}>{item}</li>)}</ul>
+          <OfficialHelp locale={locale} sources={['obsidianImport', 'notionExport']} />
+        </section>
+        <section>
           <h2>{guide.checklistTitle}</h2>
           <ol>{guide.checklist.map(item => <li key={item}>{item}</li>)}</ol>
         </section>
+        <p>{guide.testScope}</p>
         <p><Link href={(locale === 'en' ? '' : '/zh-hant') + notionMigrationPath}>{guide.comparisonLabel}</Link></p>
         <p>
           <Link href={(locale === 'en' ? '' : '/zh-hant') + notionExportFormatsPath}>

@@ -66,7 +66,9 @@
     "zipLink": "Check the exported ZIP",
     "resultsTitle": "What our Windows test found",
     "download": "Download the checklist (Markdown)",
-    "passLabel": "Pass when"
+    "passLabel": "Pass when",
+    "detailTitles": ["How we tested", "What failed, and what we did not test"],
+    "databases": "If your workspace relies on databases, plan for them separately. Obsidian’s help says its Notion ZIP import does not preserve databases and points to its API import instead. In Markdown & CSV format, Notion exports a full-page database as a CSV file with Markdown files for its subpages. We have not tested either."
   },
   "zh-Hant": {
     "title": "Notion 搬到 Obsidian 或 Joplin：連結、附件與子頁實測",
@@ -135,6 +137,8 @@
     "zipLink": "查看 ZIP 檢查步驟",
     "resultsTitle": "Windows 實測結果",
     "download": "下載驗收清單（Markdown）",
-    "passLabel": "通過條件"
+    "passLabel": "通過條件",
+    "detailTitles": ["測試方式", "失敗的情況與未測範圍"],
+    "databases": "如果你的工作區很依賴資料庫，請另外規劃。Obsidian 官方說明指出，用 ZIP 匯入 Notion 不會保留資料庫，建議改用 API 匯入。Notion 以 Markdown & CSV 匯出整頁資料庫時，會產生 CSV 檔，子頁則是 Markdown 檔。這兩種做法本站都還沒測過。"
   }
 }

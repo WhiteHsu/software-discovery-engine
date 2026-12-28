@@ -1,3 +1,4 @@
+import OfficialHelp from '@/components/OfficialHelp';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { languageAlternates, zhHome } from '@/lib/i18n/pilot';
@@ -72,7 +73,13 @@ export function ExportGuide({ locale }: { locale: Locale }) {
           <h2>{guide.layoutTitle}</h2>
           <p>{guide.sample}</p>
           <ComparisonTable label={guide.layoutTitle} headers={guide.layoutHeaders} rows={guide.layouts} />
+          <p>{guide.finding}</p>
           <p>{guide.evidence}</p>
+        </section>
+        <section>
+          <h2>{guide.folderTitle}</h2>
+          <p>{guide.folder}</p>
+          <OfficialHelp locale={locale} sources={['obsidianImport', 'notionExport']} />
         </section>
         <ul>
           <li><Link href={prefix + notionMigrationPath}>{guide.comparison}</Link></li>

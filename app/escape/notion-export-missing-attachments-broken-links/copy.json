@@ -31,23 +31,30 @@
         "title": "ZIP 裡找不到附件或連結",
         "paragraphs": [
           "從原本的 Notion 父頁確認子頁、附件和返回連結是否存在。確認匯出包含子頁，再另存一份 ZIP 比對。檢查連結時，可先解壓縮到測試資料夾，再用文字編輯器檢查來源筆記裡的連結與目標檔案。",
-          "在 #24 的三頁樣本中，第一份 HTML ZIP 的 Note B 沒有返回 A 的連結。重新匯出的 ZIP 裡出現了這條連結，匯入後也能跳轉。第一份 ZIP 為何缺少連結仍未確定。"
+          "在我們的三頁樣本中，第一份 HTML ZIP 的 Note B 沒有返回 A 的連結。重新匯出的 ZIP 裡出現了這條連結，匯入後也能跳轉。第一份 ZIP 為何缺少連結仍未確定。"
         ]
       },
       {
         "title": "ZIP 裡有附件，匯入後卻開不了",
         "paragraphs": [
           "記下實際選用的匯入方式，然後從筆記內點開附件。若開出空白筆記，先保留現況，再到匯入資料夾查找原始檔名與副檔名。重試時可用空白 vault 或獨立筆記本，以免混入上一次的結果。",
-          "在 #24，Obsidian 的通用 HTML 匯入曾讓 TXT 連結開出空白筆記。另一輪使用 Notion → File import，TXT 則能開啟，並與該輪來源 ZIP 的檔案逐位元組相同。"
+          "在我們的測試中，Obsidian 的通用 HTML 匯入曾讓 TXT 連結開出空白筆記。另一輪使用 Notion → File import，TXT 則能開啟，並與該輪來源 ZIP 的檔案逐位元組相同。"
         ]
       },
       {
         "title": "附件能讀，但變成筆記了",
         "paragraphs": [
-          "若你的需求是讀取文字，確認轉成的筆記有完整內容，並能從原筆記點開。若還要保留原始附件，請確認有獨立的 TXT，並與 ZIP 中的原檔比對。#24 的 Joplin Markdown 資料夾匯入把 TXT 內容存成可讀筆記，JEX 裡未見獨立 TXT 資源。"
+          "若你的需求是讀取文字，確認轉成的筆記有完整內容，並能從原筆記點開。若還要保留原始附件，請確認有獨立的 TXT，並與 ZIP 中的原檔比對。我們用 Joplin 匯入 Markdown 資料夾時，它把 TXT 內容存成可讀筆記，JEX 裡未見獨立 TXT 資源。"
         ]
       }
     ],
+    "limitsTitle": "重試前，先排除已知限制",
+    "limits": [
+      "ZIP 解壓縮失敗：如果 Windows 因為檔案路徑太長而無法解壓縮，Notion 建議改用 7-Zip 解壓縮，或關閉「建立子頁資料夾」再重新匯出。",
+      "分批匯入後連結失效：Obsidian 官方說明建議一次匯入全部內容，內部連結才能正確對應。",
+      "資料庫不見了：Obsidian 官方說明指出，ZIP 匯入不會保留 Notion 資料庫。"
+    ],
+    "testScope": "文中的實測結果來自 2026 年 11 月在 Windows 上使用的三頁範例筆記。版本與匯入設定列在完整實測中。官方限制來自說明文件，本站沒有另外重現。",
     "checklistTitle": "匯入後依序確認",
     "checklist": [
       "父頁能開啟每個子頁，子頁的返回連結也可用。",
@@ -89,23 +96,30 @@
         "title": "The attachment or link is missing from the ZIP",
         "paragraphs": [
           "Open the original parent page in Notion and check its child pages, attachments, and return links. Confirm that the export includes subpages, then save a fresh ZIP and compare it with the first one. To check a link, extract the ZIP to a test folder and inspect the source note and target file in a text editor.",
-          "In #24’s three-page sample, the first HTML export of Note B lacked its return link to A. The new ZIP contained the link, and it worked after import. The cause of the earlier omission remains unknown."
+          "In our three-page sample, the first HTML export of Note B lacked its return link to A. The new ZIP contained the link, and it worked after import. The cause of the earlier omission remains unknown."
         ]
       },
       {
         "title": "The attachment is in the ZIP but fails after import",
         "paragraphs": [
           "Record the import option you used and open the attachment from the imported note. If it opens an empty note, preserve that result and look for the original filename and extension in the import folder. Use an empty vault or a separate notebook for a rerun so you can identify what that import creates.",
-          "In #24, Obsidian’s generic HTML import produced an empty note when the TXT link was opened. In a separate run using Notion → File import, the TXT opened successfully and matched the file in that run’s source ZIP byte for byte."
+          "In our test, Obsidian’s generic HTML import produced an empty note when the TXT link was opened. In a separate run using Notion → File import, the TXT opened successfully and matched the file in that run’s source ZIP byte for byte."
         ]
       },
       {
         "title": "The attachment is readable as a note",
         "paragraphs": [
-          "If you need the text, check that the converted note contains the full content and opens from the source note. If you need the original attachment, look for a separate TXT and compare it with the original in the ZIP. In #24, Joplin’s Markdown directory import made the text readable as a note, and the JEX contained no separate TXT resource."
+          "If you need the text, check that the converted note contains the full content and opens from the source note. If you need the original attachment, look for a separate TXT and compare it with the original in the ZIP. In our test, Joplin’s Markdown directory import made the text readable as a note, and the JEX contained no separate TXT resource."
         ]
       }
     ],
+    "limitsTitle": "Rule out known limits before you retry",
+    "limits": [
+      "The ZIP will not extract: if Windows reports that file paths are too long, Notion suggests extracting it with 7-Zip or exporting again with Create folders for subpages turned off.",
+      "Links broke after importing in batches: Obsidian’s help recommends importing everything at once so internal links can be matched.",
+      "A database is missing: Obsidian’s help says the ZIP import does not preserve Notion databases."
+    ],
+    "testScope": "The test results in this guide come from a three-page sample on Windows in November 2026. App versions and import settings are in the full comparison. The known limits come from official help pages. We did not reproduce them.",
     "checklistTitle": "After importing, check that",
     "checklist": [
       "The parent opens each child page, and return links work.",
