@@ -1,34 +1,40 @@
 # SEO-R05: Notion guide discovery plan (#66)
 
-**Status: draft. Nothing has been posted, sent or submitted.** Each placement needs the owner's explicit approval of the final text, channel and time. This adds the Notion cohort to the experiment framework in #14 and does not start a second general campaign.
+**Status: draft. Nothing has been posted, sent or submitted.** On 2026-12-28 the owner chose the Joplin forum, after the day-14 reading on 2027-01-11. The final text and posting time still need the owner's approval, and the owner posts it personally. This adds the Notion cohort to the experiment framework in #14 and does not start a second general campaign.
 
-## Blocker: the guides are not measured today
+## Schedule
 
-Checked in the code on `main` on 2026-12-27:
+1. **2027-01-11:** record the day-14 reading first, before anything is posted.
+2. **After that reading:** the owner rechecks the forum rules, rewrites the draft in their own words and posts it. Do not deploy anything on the same day, including this document.
+3. **Seven days after posting:** fill in the placement log and decide whether to repeat, revise or stop.
+
+If the reading is late, the post waits for it. The day-30 reading on 2027-01-27 will then include any effect of the post. See Confounding.
+
+## Measurement status
+
+The guides were not recorded when this plan was first drafted. That was fixed in production on 2026-12-28 at 04:20 UTC (#73).
 
 | Landing page (both languages) | Supabase analytics | Vercel page views |
 |---|---|---|
-| `/escape/notion-to-obsidian-or-joplin` | Not recorded | Dropped, not on the allowlist |
-| `/escape/notion-export-html-vs-markdown` | Not recorded | Dropped, not on the allowlist |
-| `/escape/notion-export-missing-attachments-broken-links` | Not recorded | Dropped, not on the allowlist |
+| `/escape/notion-to-obsidian-or-joplin` | Not recorded | Allowed since 2026-12-28 |
+| `/escape/notion-export-html-vs-markdown` | Not recorded | Allowed since 2026-12-28 |
+| `/escape/notion-export-missing-attachments-broken-links` | Not recorded | Allowed since 2026-12-28 |
 | `/escape/offline-notion-alternatives` | Recorded | Allowed |
 
-A post that links to the migration guide would show no landing visits. **Recommendation: do not post until a separate, reviewed change measures the guides.** The smallest version adds the six guide paths to the Vercel page-view allowlist, with a test. It also needs a check that the privacy page still describes what is collected. That change is not part of this pull request.
-
-If the owner prefers to post without it, record the result as "landing visits not measured", not as zero.
+A check on the live site confirmed that each guide triggers a page view. No real visitor's guide view has been confirmed in the Vercel dashboard yet. Confirm one before posting. If that is not possible, record the result as "landing visits not verified", not as zero.
 
 ## Audience and channel
 
-| | First choice | Alternative, not in the same week |
+| | Chosen | Alternative, not in the same week |
 |---|---|---|
 | Audience | People moving notes from Notion to Joplin | People moving notes from Notion to Obsidian |
-| Channel | Joplin forum, one topic | Obsidian forum, one topic |
+| Channel | Joplin forum, one topic in the Support category | Obsidian forum, one topic |
 | Landing page | `/escape/notion-to-obsidian-or-joplin` | Same page |
 | Why it fits | The test covers Joplin's Markdown directory import and shows what happened to a TXT attachment | The test covers the Notion ZIP import and a failed run with the generic HTML importer |
 
 One placement, then a seven-day review before any second one. Posting the same text in both places is not planned.
 
-## Channel rules, read 2026-12-27
+## Channel rules, read 2026-12-27 and again 2026-12-28
 
 | Channel | What the rules say | What it means here |
 |---|---|---|
@@ -37,7 +43,7 @@ One placement, then a seven-day review before any second one. Posting the same t
 | [Obsidian code of conduct](https://obsidian.md/help/community-code-of-conduct) | Self-promotion is limited, must relate to Obsidian, and members should take part more than they promote. Repeating a request in several places is not allowed | Only suitable if the owner already takes part there. Otherwise skip it |
 | Reddit | Rules could not be read | Not selected |
 
-Read the rules again on the day of posting. Neither forum's rules mention AI-assisted text. The owner should check the draft against their own experience and rewrite it in their own words.
+Read the rules again on the day of posting. Neither forum's rules mention AI-assisted text. The owner should check the draft against their own experience and rewrite it in their own words. The drafts say "I". If someone else ran the test, say so instead.
 
 ## Drafts, not posted
 
@@ -74,12 +80,12 @@ Every statement in the drafts comes from the published migration guide or the li
 - **UTM tags do not work here.** Supabase events have no campaign field, and page query strings are removed before Vercel receives them. Use the plain URL.
 - **Referrer is hostname only.** Supabase analytics keeps the host, for example `discourse.joplinapp.org`. The browser may send none, and that visit counts as direct or unknown.
 - **Onward visits may be visible.** If a reader goes from the guide to a tracked comparison or product page in the same tab, that page can still record the forum's host. This is a lower bound, not a count of landing visits.
-- **Vercel** drops visits with a full external referrer path. The Joplin forum currently sends only its origin to other sites, so those visits would pass that check once the guide is on the allowlist.
+- **Vercel** drops visits with a full external referrer path. The Joplin forum currently sends only its origin to other sites, so those visits pass that check. Visitors who opt out, send Global Privacy Control or Do Not Track, or block the script are not counted, so the number is a lower bound.
 - A visit is not a Search Console impression. Search impressions, visits and outbound clicks are reported separately, and a change in one is not proof of an effect on another.
 
 ## Owner and QA traffic
 
-- Before opening a guide to check it, use a browser with Global Privacy Control or Do Not Track on. Both analytics systems skip those visits.
+- Before opening a guide to check it, use a browser with Global Privacy Control or Do Not Track on. Both analytics systems skip those visits. The one exception is the dashboard check above: the owner opens one guide once in a normal browser and notes the time, so that view can be left out of the results.
 - If a check has to be recorded, note its time and session ID, and add the ID to the QA list through the normal review.
 - Do not click the link from the live post. Compare the URL as text.
 
@@ -89,15 +95,15 @@ Keep this separate from the content deployment log. Public copies hold aggregate
 
 | Field | Value |
 |---|---|
-| Status | Not posted |
-| Owner approval, date and exact text | |
-| Channel, category and post URL | |
-| Landing page | |
+| Status | Not posted. Planned after the 2027-01-11 reading |
+| Owner approval, date and exact text | Channel and timing chosen 2026-12-28. Text not approved yet |
+| Channel, category and post URL | Joplin forum, Support |
+| Landing page | `/escape/notion-to-obsidian-or-joplin` |
 | Posted at (UTC) | |
 | Rules rechecked at | |
-| Landing page measured? | No, see the blocker above |
-| Production dates of R02, R03, R04 | |
-| Other changes or mentions in the window | |
+| Landing page measured? | Vercel page views since 2026-12-28 04:20 UTC. Dashboard check pending |
+| Production dates of R02, R03, R04 | 2026-12-28 at 01:20, 05:40 and 07:29 UTC |
+| Other changes or mentions in the window | Guide page views (04:20 UTC) and Next.js 16.5.3 (06:57 UTC), both 2026-12-28 |
 | Seven-day review due | |
 | Visits with the channel's host, unknown visits | |
 | Replies and corrections received | |
@@ -105,8 +111,9 @@ Keep this separate from the content deployment log. Public copies hold aggregate
 
 ## Confounding
 
-- Post at least seven days after the last of R02, R03 and R04 goes live, and not on the day of any other site change. If that is not possible, record it.
-- A forum link can itself help a page to be discovered. From the posting date, search changes on that page cannot be credited to R03 or R04 alone.
+- R02, R03 and R04 all went live on 2026-12-28, so their effects cannot be separated from each other. The planned date leaves at least 14 days after them. Do not post on the day of any other site change. If that is not possible, record it.
+- The 2027-01-11 reading comes before the post. The 2027-01-27 reading comes after it, so read the migration guide separately there. Pages it links to may also be affected.
+- A forum link can itself help a page to be discovered. From the posting date, search changes on that page cannot be credited to the site changes alone.
 - Record posts by other people if they are noticed.
 
 ## Cohort B stays frozen
@@ -119,5 +126,7 @@ Paid links, bulk or repeated posts, unsolicited messages, invented endorsements,
 
 ## Approval needed
 
-1. Measure the guides first, or accept an unmeasured post.
-2. The final text, channel and time of one placement.
+1. The final text, after the owner confirms it matches the test.
+2. The posting time, after the 2027-01-11 reading is recorded.
+
+The owner signs in and posts. Neither Claude nor Codex posts or replies.
